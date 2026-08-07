@@ -1,0 +1,91 @@
+{
+  "schema": "monitor-architecture-pilot-v1",
+  "generatedAt": "2026-07-31T06:36:22.587323+00:00",
+  "purpose": "program control copy for comparison with manual CAD layer cleanup",
+  "authoritativeDwg": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\06-T1-4F-P-01~T1-4F-P-10 K-T1楼 四层平面图.dwg",
+  "outputDxf": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\4f-single-line-automation\\architecture-pilot\\T1_4F_ARCHITECTURE_BASELINES_WORLD.dxf",
+  "disabledCandidateOutputDxf": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\4f-single-line-automation\\architecture-pilot\\T1_4F_ARCHITECTURE_DISABLED_CANDIDATES_WORLD.dxf",
+  "cameraControlOutputDxf": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\4f-single-line-automation\\architecture-pilot\\T1_4F_ARCHITECTURE_CAMERA_CONTROL_WORLD.dxf",
+  "units": "millimeters",
+  "coordinateFrame": "original CAD world coordinates",
+  "viewerTransform": {
+    "forward": "viewer_x=world_x-X0; viewer_y=Y1-world_y",
+    "X0": 12411.566359291439,
+    "Y1": 100751.79608900574
+  },
+  "sourceHashes": {
+    "wallCandidatesSha256": "74474b225c9af5362c71cdd2e40d4efbd90d7ce355c4e8d8311b6cd7953c386d",
+    "metaSha256": "3848b8401c8093d7d63517712df32f1c608c8b369e4c7ebdd82e11748b2e37a0",
+    "cameraSymbolsSha256": "f59364265f9eb06eae4cded32b8b1c39ba850d28184d6a63acd78b6621ebc7ae"
+  },
+  "layers": {
+    "MON-OUTER-WALL-BASELINE": {
+      "count": 12,
+      "source": "canonical 12-edge H outline",
+      "architectureAction": "convert to exterior walls"
+    },
+    "MON-INNER-WALL-CAD": {
+      "count": 89,
+      "source": "W-CENTER LINE wall positioning centerline",
+      "architectureAction": "convert to interior walls"
+    },
+    "MON-SLAB-BOUNDARY": {
+      "count": 1,
+      "source": "canonical closed H outline",
+      "architectureAction": "apply slab tool properties"
+    }
+  },
+  "disabledCandidateLayers": {
+    "MON-INNER-WALL-SUPPLEMENT": {
+      "count": 13,
+      "source": "connected supplements derived from S-S.WALL / S-FIN.LINE",
+      "architectureAction": "do not convert in first version"
+    },
+    "MON-GLASS-CANDIDATE": {
+      "count": 19,
+      "source": "S-WIN / S-CURTAIN WALL glass candidates",
+      "architectureAction": "do not convert in first version"
+    },
+    "MON-REFERENCE-OUTLINE": {
+      "count": 1,
+      "source": "canonical H outline for read-only overlay context",
+      "architectureAction": "reference only"
+    }
+  },
+  "architectureDefaults": {
+    "wallWidthMm": 200,
+    "pilotWallHeightsMm": [
+      2800
+    ],
+    "defaultWallHeightMm": 2800,
+    "wallJustification": "center",
+    "eraseLayoutGeometry": false,
+    "doorGeometry": "omitted; existing baseline gaps are preserved",
+    "glass": "excluded from the first pilot",
+    "slabThicknessMm": 150
+  },
+  "cameraControl": {
+    "pointLayer": "MON-CAMERA-CONTROL",
+    "labelLayer": "MON-CAMERA-LABEL",
+    "pointCount": 73,
+    "labelCount": 73,
+    "usage": "attach as read-only QA reference; never convert to walls or export to IFC",
+    "sensitiveFieldsIncluded": false
+  },
+  "acceptance": {
+    "expectedLayerCounts": {
+      "MON-OUTER-WALL-BASELINE": 12,
+      "MON-INNER-WALL-CAD": 89,
+      "MON-SLAB-BOUNDARY": 1
+    },
+    "expectedDisabledCandidateLayerCounts": {
+      "MON-INNER-WALL-SUPPLEMENT": 13,
+      "MON-GLASS-CANDIDATE": 19,
+      "MON-REFERENCE-OUTLINE": 1
+    },
+    "activeWallCount": 101,
+    "rejectedLegacyGlassFalsePositiveCount": 43,
+    "cameraCount": 73,
+    "cameraCoordinateMaxDeltaMm": 0.0
+  }
+}

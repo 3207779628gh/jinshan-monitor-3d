@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="icon" href="data:,"/>
+  <title>B · 导视粗黑 3D 字体</title>
+  <style>
+    :root{--accent:#ffca68;color-scheme:dark;font-synthesis:none}
+    *{box-sizing:border-box}
+    html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07111c}
+    body{font-family:"Noto Sans SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif;color:#fff6df}
+    #stage{position:absolute;inset:0}
+    .info{position:absolute;z-index:2;left:26px;top:24px;max-width:380px;text-shadow:0 2px 18px #07111c}
+    .kicker{font-size:11px;letter-spacing:.14em;color:var(--accent);font-weight:800}
+    h1{margin:8px 0 7px;font-size:24px;line-height:1.3;font-weight:800}
+    p{margin:0;color:#b9c3ca;font-size:13px;line-height:1.7}
+    .facts{display:flex;gap:9px;margin-top:14px;flex-wrap:wrap}
+    .facts span{border:1px solid color-mix(in srgb,var(--accent) 48%,transparent);padding:6px 9px;background:#07111caa;font-size:11px;color:#f6e5c2}
+    .tools{position:absolute;z-index:2;right:22px;top:22px;display:flex;gap:8px}
+    button{border:1px solid #5a4d32;background:#18140cd9;color:#ffefcc;padding:8px 11px;font:inherit;font-size:12px;cursor:pointer}
+    button:hover{border-color:var(--accent)}
+    #error{position:absolute;z-index:3;inset:40% 20%;display:grid;place-items:center;background:#2a1010;color:#ffd7d7;border:1px solid #8d4242}
+    #error[hidden]{display:none}
+  </style>
+  <script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/":"./three/addons/"}}</script>
+</head>
+<body data-variant="signal">
+  <!-- Assumption: labels are horizontal raised meshes on an outline-only floor; no internal walls exist. -->
+  <div id="stage"></div>
+  <section class="info">
+    <div class="kicker">1号楼 · 4F · 纯轮廓</div>
+    <h1 id="title">B · 导视粗黑</h1>
+    <p id="description">正在加载真实字形轮廓…</p>
+    <div class="facts"><span id="font-name">—</span><span id="depth">—</span><span>73 点 · 0.0 mm 偏移</span><span>内部墙线 0</span></div>
+  </section>
+  <div class="tools"><button id="iso">等轴测</button><button id="top">俯视</button></div>
+  <div id="error" hidden></div>
+  <script type="module" src="./4f_3d_typography.js"></script>
+</body>
+</html>

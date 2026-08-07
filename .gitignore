@@ -1,0 +1,60 @@
+# ── 大体积原料 / 中间产物（留在 code_1，需要时再生成/再拷）──
+*.rar
+*.zip
+dxf_out/
+dwg_in/
+dwg_in2/
+dwg_in_t1/
+arch_in/
+
+# ── 第三方 SDK（重接视频流时从 code_1 拿）──
+unisee_sdk/
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+
+# ── 系统 / 编辑器 ──
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# ── 2026-06-30 全量迁移新增:大目录不进 git(文件在磁盘上,只是 git 不追踪)──
+ffmpeg/
+go2rtc/
+rar/
+_dwg_in/
+_dwg_out/
+_dwg_t6_in/
+_dwg_t6_out/
+_dwg_p1_in/
+dxf_in/
+dxf_p1_out/
+pdf_pages/
+_docx_media/
+openapi_pro/
+_openapi_doc/
+跨浏览器SDK/
+qcad/
+*.dxf
+*.dwg
+
+# 工具临时目录
+.playwright-mcp/
+
+# 3D/CAD research caches and local converter runtimes. Rebuild or restore these
+# locally; source manifests and normalized JSON are the versioned evidence.
+building_model/research/**/source-cache/
+building_model/research/**/oda-portable/
+building_model/research/**/__pycache__/
+
+# 本地备份/回退点(不进库)
+*.bak_cloudfix
+*.bak_rebridge
+*.bak_3frev
+*.bak_crude
+# Windows 误建的 NUL 设备名文件
+NUL

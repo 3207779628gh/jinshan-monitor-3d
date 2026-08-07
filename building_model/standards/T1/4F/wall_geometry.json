@@ -1,0 +1,3086 @@
+{
+  "$schema": "../../schemas/wall_geometry.schema.json",
+  "activeGeometry": {
+    "wallCount": 101,
+    "walls": [
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-01",
+        "lengthMm": 21717.5,
+        "localMm": {
+          "x1": 55131.3,
+          "x2": 55131.3,
+          "y1": 55835.1,
+          "y2": 77552.6
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67542.9,
+          "x2": 67542.9,
+          "y1": 44916.7,
+          "y2": 23199.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-02",
+        "lengthMm": 22592.0,
+        "localMm": {
+          "x1": 55131.3,
+          "x2": 77723.3,
+          "y1": 77552.6,
+          "y2": 77552.6
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67542.9,
+          "x2": 90134.9,
+          "y1": 23199.2,
+          "y2": 23199.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-03",
+        "lengthMm": 72123.2,
+        "localMm": {
+          "x1": 77723.3,
+          "x2": 77723.3,
+          "y1": 77552.6,
+          "y2": 5429.4
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 90134.9,
+          "x2": 90134.9,
+          "y1": 23199.2,
+          "y2": 95322.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-04",
+        "lengthMm": 22592.0,
+        "localMm": {
+          "x1": 77723.3,
+          "x2": 55131.3,
+          "y1": 5429.4,
+          "y2": 5429.4
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 90134.9,
+          "x2": 67542.9,
+          "y1": 95322.4,
+          "y2": 95322.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-05",
+        "lengthMm": 21052.0,
+        "localMm": {
+          "x1": 55131.3,
+          "x2": 55131.3,
+          "y1": 5429.4,
+          "y2": 26481.4
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67542.9,
+          "x2": 67542.9,
+          "y1": 95322.4,
+          "y2": 74270.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-06",
+        "lengthMm": 26007.0,
+        "localMm": {
+          "x1": 55131.3,
+          "x2": 29124.3,
+          "y1": 26481.4,
+          "y2": 26481.4
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67542.9,
+          "x2": 41535.9,
+          "y1": 74270.4,
+          "y2": 74270.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-07",
+        "lengthMm": 21052.0,
+        "localMm": {
+          "x1": 29124.3,
+          "x2": 29124.3,
+          "y1": 26481.4,
+          "y2": 5429.4
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 41535.9,
+          "x2": 41535.9,
+          "y1": 74270.4,
+          "y2": 95322.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-08",
+        "lengthMm": 22784.5,
+        "localMm": {
+          "x1": 29124.3,
+          "x2": 6339.8,
+          "y1": 5429.4,
+          "y2": 5429.4
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 41535.9,
+          "x2": 18751.4,
+          "y1": 95322.4,
+          "y2": 95322.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-09",
+        "lengthMm": 72123.2,
+        "localMm": {
+          "x1": 6339.8,
+          "x2": 6339.8,
+          "y1": 5429.4,
+          "y2": 77552.6
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 18751.4,
+          "x2": 18751.4,
+          "y1": 95322.4,
+          "y2": 23199.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-10",
+        "lengthMm": 22784.5,
+        "localMm": {
+          "x1": 6339.8,
+          "x2": 29124.3,
+          "y1": 77552.6,
+          "y2": 77552.6
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 18751.4,
+          "x2": 41535.9,
+          "y1": 23199.2,
+          "y2": 23199.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-11",
+        "lengthMm": 21717.5,
+        "localMm": {
+          "x1": 29124.3,
+          "x2": 29124.3,
+          "y1": 77552.6,
+          "y2": 55835.1
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 41535.9,
+          "x2": 41535.9,
+          "y1": 23199.2,
+          "y2": 44916.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "outer-12",
+        "lengthMm": 26007.0,
+        "localMm": {
+          "x1": 29124.3,
+          "x2": 55131.3,
+          "y1": 55835.1,
+          "y2": 55835.1
+        },
+        "role": "outer_wall",
+        "source": "canonical_h_outline",
+        "sourceLayer": "CANONICAL-H-OUTLINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 41535.9,
+          "x2": 67542.9,
+          "y1": 44916.7,
+          "y2": 44916.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-a8c7be11f5",
+        "lengthMm": 4745.2,
+        "localMm": {
+          "x1": 70452.9,
+          "x2": 70452.9,
+          "y1": 5573.4,
+          "y2": 10318.6
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82864.5,
+          "x2": 82864.5,
+          "y1": 95178.4,
+          "y2": 90433.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-9c13c42028",
+        "lengthMm": 4685.7,
+        "localMm": {
+          "x1": 63916.9,
+          "x2": 63916.9,
+          "y1": 5593.3,
+          "y2": 10279.0
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76328.5,
+          "x2": 76328.5,
+          "y1": 95158.5,
+          "y2": 90472.8
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-72846cde04",
+        "lengthMm": 510.0,
+        "localMm": {
+          "x1": 63699.0,
+          "x2": 64209.0,
+          "y1": 5861.1,
+          "y2": 5861.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76110.6,
+          "x2": 76620.6,
+          "y1": 94890.7,
+          "y2": 94890.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-c2f552ecad",
+        "lengthMm": 1276.7,
+        "localMm": {
+          "x1": 69395.2,
+          "x2": 70671.9,
+          "y1": 5861.1,
+          "y2": 5861.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 81806.8,
+          "x2": 83083.5,
+          "y1": 94890.7,
+          "y2": 94890.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-04e9d02600",
+        "lengthMm": 1561.6,
+        "localMm": {
+          "x1": 57140.7,
+          "x2": 58702.3,
+          "y1": 9906.3,
+          "y2": 9906.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 69552.3,
+          "x2": 71113.9,
+          "y1": 90845.5,
+          "y2": 90845.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-fd6bff2361",
+        "lengthMm": 1208.3,
+        "localMm": {
+          "x1": 63157.6,
+          "x2": 64365.9,
+          "y1": 9906.3,
+          "y2": 9906.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 75569.2,
+          "x2": 76777.5,
+          "y1": 90845.5,
+          "y2": 90845.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-efdb1b882f",
+        "lengthMm": 1208.6,
+        "localMm": {
+          "x1": 70139.6,
+          "x2": 71348.2,
+          "y1": 9906.3,
+          "y2": 9906.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82551.2,
+          "x2": 83759.8,
+          "y1": 90845.5,
+          "y2": 90845.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-4e09258fdc",
+        "lengthMm": 1561.6,
+        "localMm": {
+          "x1": 75713.5,
+          "x2": 77275.1,
+          "y1": 9906.3,
+          "y2": 9906.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 88125.1,
+          "x2": 89686.7,
+          "y1": 90845.5,
+          "y2": 90845.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-2bf753e4de",
+        "lengthMm": 3999.6,
+        "localMm": {
+          "x1": 14810.5,
+          "x2": 18810.1,
+          "y1": 10056.5,
+          "y2": 10056.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 27222.1,
+          "x2": 31221.7,
+          "y1": 90695.3,
+          "y2": 90695.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-647b47bda2",
+        "lengthMm": 5920.7,
+        "localMm": {
+          "x1": 27667.2,
+          "x2": 27667.2,
+          "y1": 26647.8,
+          "y2": 32568.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 40078.8,
+          "x2": 40078.8,
+          "y1": 74104.0,
+          "y2": 68183.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-8083f12081",
+        "lengthMm": 1261.4,
+        "localMm": {
+          "x1": 55547.4,
+          "x2": 56808.8,
+          "y1": 27081.5,
+          "y2": 27081.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67959.0,
+          "x2": 69220.4,
+          "y1": 73670.3,
+          "y2": 73670.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-f9ea2415af",
+        "lengthMm": 5353.9,
+        "localMm": {
+          "x1": 11187.2,
+          "x2": 11187.2,
+          "y1": 27318.5,
+          "y2": 32672.4
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 23598.8,
+          "x2": 23598.8,
+          "y1": 73433.3,
+          "y2": 68079.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-905a5ceb98",
+        "lengthMm": 1706.2,
+        "localMm": {
+          "x1": 66008.9,
+          "x2": 67715.1,
+          "y1": 27331.5,
+          "y2": 27331.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 78420.5,
+          "x2": 80126.7,
+          "y1": 73420.3,
+          "y2": 73420.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-1c9a07a006",
+        "lengthMm": 5174.8,
+        "localMm": {
+          "x1": 23035.8,
+          "x2": 23035.8,
+          "y1": 27400.5,
+          "y2": 32575.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 35447.4,
+          "x2": 35447.4,
+          "y1": 73351.3,
+          "y2": 68176.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-69b7be14d0",
+        "lengthMm": 5647.2,
+        "localMm": {
+          "x1": 6626.9,
+          "x2": 12274.1,
+          "y1": 27717.4,
+          "y2": 27717.4
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19038.5,
+          "x2": 24685.7,
+          "y1": 73034.4,
+          "y2": 73034.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-68ffb9e331",
+        "lengthMm": 3001.6,
+        "localMm": {
+          "x1": 22640.8,
+          "x2": 25642.4,
+          "y1": 27717.4,
+          "y2": 27717.4
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 35052.4,
+          "x2": 38054.0,
+          "y1": 73034.4,
+          "y2": 73034.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-d529aa88b6",
+        "lengthMm": 4416.8,
+        "localMm": {
+          "x1": 73176.6,
+          "x2": 77593.4,
+          "y1": 27717.4,
+          "y2": 27717.4
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 85588.2,
+          "x2": 90005.0,
+          "y1": 73034.4,
+          "y2": 73034.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-abe64de306",
+        "lengthMm": 4519.3,
+        "localMm": {
+          "x1": 25386.8,
+          "x2": 25386.8,
+          "y1": 28060.8,
+          "y2": 32580.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 37798.4,
+          "x2": 37798.4,
+          "y1": 72691.0,
+          "y2": 68171.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-501330d9cd",
+        "lengthMm": 864.5,
+        "localMm": {
+          "x1": 27187.2,
+          "x2": 28051.7,
+          "y1": 28081.5,
+          "y2": 28081.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 39598.8,
+          "x2": 40463.3,
+          "y1": 72670.3,
+          "y2": 72670.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-4908b5e996",
+        "lengthMm": 3799.9,
+        "localMm": {
+          "x1": 72882.2,
+          "x2": 72882.2,
+          "y1": 28125.9,
+          "y2": 31925.8
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 85293.8,
+          "x2": 85293.8,
+          "y1": 72625.9,
+          "y2": 68826.0
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-811e7eff46",
+        "lengthMm": 1261.4,
+        "localMm": {
+          "x1": 55546.9,
+          "x2": 56808.3,
+          "y1": 29681.5,
+          "y2": 29681.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67958.5,
+          "x2": 69219.9,
+          "y1": 71070.3,
+          "y2": 71070.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-1d2a0e0ba3",
+        "lengthMm": 1637.4,
+        "localMm": {
+          "x1": 65288.8,
+          "x2": 65288.8,
+          "y1": 30901.8,
+          "y2": 32539.2
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 77700.4,
+          "x2": 77700.4,
+          "y1": 69850.0,
+          "y2": 68212.6
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-be446f9a09",
+        "lengthMm": 1637.4,
+        "localMm": {
+          "x1": 70452.9,
+          "x2": 70452.9,
+          "y1": 30927.1,
+          "y2": 32564.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82864.5,
+          "x2": 82864.5,
+          "y1": 69824.7,
+          "y2": 68187.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-78e8d4e5d2",
+        "lengthMm": 1433.2,
+        "localMm": {
+          "x1": 10915.8,
+          "x2": 12349.0,
+          "y1": 32231.7,
+          "y2": 32231.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 23327.4,
+          "x2": 24760.6,
+          "y1": 68520.1,
+          "y2": 68520.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-642f319402",
+        "lengthMm": 6244.4,
+        "localMm": {
+          "x1": 22636.8,
+          "x2": 28881.2,
+          "y1": 32231.7,
+          "y2": 32231.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 35048.4,
+          "x2": 41292.8,
+          "y1": 68520.1,
+          "y2": 68520.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-e3353c47c4",
+        "lengthMm": 1261.4,
+        "localMm": {
+          "x1": 55547.4,
+          "x2": 56808.8,
+          "y1": 32231.7,
+          "y2": 32231.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67959.0,
+          "x2": 69220.4,
+          "y1": 68520.1,
+          "y2": 68520.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-00f2a9c9dc",
+        "lengthMm": 6395.3,
+        "localMm": {
+          "x1": 64350.8,
+          "x2": 70746.1,
+          "y1": 32231.7,
+          "y2": 32231.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76762.4,
+          "x2": 83157.7,
+          "y1": 68520.1,
+          "y2": 68520.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-8d74e1379c",
+        "lengthMm": 4351.8,
+        "localMm": {
+          "x1": 73176.6,
+          "x2": 77528.4,
+          "y1": 32231.7,
+          "y2": 32231.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 85588.2,
+          "x2": 89940.0,
+          "y1": 68520.1,
+          "y2": 68520.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-df21d30421",
+        "lengthMm": 14474.3,
+        "localMm": {
+          "x1": 70086.6,
+          "x2": 70086.6,
+          "y1": 33744.6,
+          "y2": 48218.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82498.2,
+          "x2": 82498.2,
+          "y1": 67007.2,
+          "y2": 52532.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-583daff760",
+        "lengthMm": 563.1,
+        "localMm": {
+          "x1": 6791.6,
+          "x2": 6791.6,
+          "y1": 34157.0,
+          "y2": 34720.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19203.2,
+          "x2": 19203.2,
+          "y1": 66594.8,
+          "y2": 66031.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-32f7f125c9",
+        "lengthMm": 13639.6,
+        "localMm": {
+          "x1": 14036.6,
+          "x2": 14036.6,
+          "y1": 34371.5,
+          "y2": 48011.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 26448.2,
+          "x2": 26448.2,
+          "y1": 66380.3,
+          "y2": 52740.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-251e22b847",
+        "lengthMm": 7527.5,
+        "localMm": {
+          "x1": 6509.1,
+          "x2": 14036.6,
+          "y1": 34385.6,
+          "y2": 34385.6
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 18920.7,
+          "x2": 26448.2,
+          "y1": 66366.2,
+          "y2": 66366.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-422249b8c9",
+        "lengthMm": 6667.6,
+        "localMm": {
+          "x1": 69783.1,
+          "x2": 76450.7,
+          "y1": 34385.6,
+          "y2": 34385.6
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82194.7,
+          "x2": 88862.3,
+          "y1": 66366.2,
+          "y2": 66366.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-ca57bf698f",
+        "lengthMm": 2525.6,
+        "localMm": {
+          "x1": 31151.0,
+          "x2": 33676.6,
+          "y1": 34630.3,
+          "y2": 34630.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 43562.6,
+          "x2": 46088.2,
+          "y1": 66121.5,
+          "y2": 66121.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-a5a9d3b6b0",
+        "lengthMm": 2525.6,
+        "localMm": {
+          "x1": 50526.0,
+          "x2": 53051.6,
+          "y1": 34630.3,
+          "y2": 34630.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 62937.6,
+          "x2": 65463.2,
+          "y1": 66121.5,
+          "y2": 66121.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-1c185ccd13",
+        "lengthMm": 1809.6,
+        "localMm": {
+          "x1": 75726.8,
+          "x2": 77536.4,
+          "y1": 34851.3,
+          "y2": 34851.3
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 88138.4,
+          "x2": 89948.0,
+          "y1": 65900.5,
+          "y2": 65900.5
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-30054c7454",
+        "lengthMm": 1076.4,
+        "localMm": {
+          "x1": 41837.6,
+          "x2": 41837.6,
+          "y1": 35130.5,
+          "y2": 36206.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 54249.2,
+          "x2": 54249.2,
+          "y1": 65621.3,
+          "y2": 64544.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-2f6e19b1c0",
+        "lengthMm": 1076.2,
+        "localMm": {
+          "x1": 42237.6,
+          "x2": 42237.6,
+          "y1": 35130.5,
+          "y2": 36206.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 54649.2,
+          "x2": 54649.2,
+          "y1": 65621.3,
+          "y2": 64545.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-d0df7c26bf",
+        "lengthMm": 19938.2,
+        "localMm": {
+          "x1": 33837.2,
+          "x2": 33837.2,
+          "y1": 35396.9,
+          "y2": 55335.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 46248.8,
+          "x2": 46248.8,
+          "y1": 65354.9,
+          "y2": 45416.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-218ae9f904",
+        "lengthMm": 19895.5,
+        "localMm": {
+          "x1": 50237.2,
+          "x2": 50237.2,
+          "y1": 35435.5,
+          "y2": 55331.0
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 62648.8,
+          "x2": 62648.8,
+          "y1": 65316.3,
+          "y2": 45420.8
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-66ab44c3a1",
+        "lengthMm": 12006.8,
+        "localMm": {
+          "x1": 36072.3,
+          "x2": 48079.1,
+          "y1": 35831.5,
+          "y2": 35831.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 48483.9,
+          "x2": 60490.7,
+          "y1": 64920.3,
+          "y2": 64920.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-d3c661967d",
+        "lengthMm": 8392.8,
+        "localMm": {
+          "x1": 6676.2,
+          "x2": 15069.0,
+          "y1": 38986.6,
+          "y2": 38986.6
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19087.8,
+          "x2": 27480.6,
+          "y1": 61765.2,
+          "y2": 61765.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-15950b5f48",
+        "lengthMm": 8392.8,
+        "localMm": {
+          "x1": 69054.1,
+          "x2": 77446.9,
+          "y1": 38986.6,
+          "y2": 38986.6
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 81465.7,
+          "x2": 89858.5,
+          "y1": 61765.2,
+          "y2": 61765.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-ef3017e0da",
+        "lengthMm": 1218.3,
+        "localMm": {
+          "x1": 13101.2,
+          "x2": 14319.5,
+          "y1": 45951.5,
+          "y2": 45951.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 25512.8,
+          "x2": 26731.1,
+          "y1": 54800.3,
+          "y2": 54800.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-159fd46e25",
+        "lengthMm": 1546.4,
+        "localMm": {
+          "x1": 6699.9,
+          "x2": 8246.3,
+          "y1": 47231.5,
+          "y2": 47231.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19111.5,
+          "x2": 20657.9,
+          "y1": 53520.3,
+          "y2": 53520.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-e3bf5b6c0f",
+        "lengthMm": 4592.1,
+        "localMm": {
+          "x1": 47587.2,
+          "x2": 47587.2,
+          "y1": 47323.4,
+          "y2": 51915.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 59998.8,
+          "x2": 59998.8,
+          "y1": 53428.4,
+          "y2": 48836.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-0e52f6ac19",
+        "lengthMm": 4477.5,
+        "localMm": {
+          "x1": 36487.2,
+          "x2": 36487.2,
+          "y1": 47359.9,
+          "y2": 51837.4
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 48898.8,
+          "x2": 48898.8,
+          "y1": 53391.9,
+          "y2": 48914.4
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-24bbf39705",
+        "lengthMm": 2960.5,
+        "localMm": {
+          "x1": 30867.8,
+          "x2": 33828.3,
+          "y1": 47664.7,
+          "y2": 47664.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 43279.4,
+          "x2": 46239.9,
+          "y1": 53087.1,
+          "y2": 53087.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-40fea90301",
+        "lengthMm": 11660.3,
+        "localMm": {
+          "x1": 36225.9,
+          "x2": 47886.2,
+          "y1": 47664.7,
+          "y2": 47664.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 48637.5,
+          "x2": 60297.8,
+          "y1": 53087.1,
+          "y2": 53087.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-79a93d8df1",
+        "lengthMm": 2960.5,
+        "localMm": {
+          "x1": 49920.7,
+          "x2": 52881.2,
+          "y1": 47664.7,
+          "y2": 47664.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 62332.3,
+          "x2": 65292.8,
+          "y1": 53087.1,
+          "y2": 53087.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-ab229573d0",
+        "lengthMm": 6485.3,
+        "localMm": {
+          "x1": 7702.4,
+          "x2": 14187.7,
+          "y1": 47861.5,
+          "y2": 47861.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 20114.0,
+          "x2": 26599.3,
+          "y1": 52890.3,
+          "y2": 52890.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-f0017cda7a",
+        "lengthMm": 7647.4,
+        "localMm": {
+          "x1": 69789.4,
+          "x2": 77436.8,
+          "y1": 47861.5,
+          "y2": 47861.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82201.0,
+          "x2": 89848.4,
+          "y1": 52890.3,
+          "y2": 52890.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-05e389da6f",
+        "lengthMm": 950.7,
+        "localMm": {
+          "x1": 7017.4,
+          "x2": 7017.4,
+          "y1": 49323.9,
+          "y2": 50274.6
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19429.0,
+          "x2": 19429.0,
+          "y1": 51427.9,
+          "y2": 50477.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-5f87981613",
+        "lengthMm": 741.2,
+        "localMm": {
+          "x1": 6497.7,
+          "x2": 7238.9,
+          "y1": 49531.7,
+          "y2": 49531.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 18909.3,
+          "x2": 19650.5,
+          "y1": 51220.1,
+          "y2": 51220.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-900e66d11d",
+        "lengthMm": 5127.6,
+        "localMm": {
+          "x1": 11187.2,
+          "x2": 11187.2,
+          "y1": 49706.4,
+          "y2": 54834.0
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 23598.8,
+          "x2": 23598.8,
+          "y1": 51045.4,
+          "y2": 45917.8
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-85233a76d5",
+        "lengthMm": 4663.3,
+        "localMm": {
+          "x1": 27837.2,
+          "x2": 27837.2,
+          "y1": 49714.7,
+          "y2": 54378.0
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 40248.8,
+          "x2": 40248.8,
+          "y1": 51037.1,
+          "y2": 46373.8
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-31fee5102c",
+        "lengthMm": 5243.8,
+        "localMm": {
+          "x1": 24836.1,
+          "x2": 24836.1,
+          "y1": 49722.8,
+          "y2": 54966.6
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 37247.7,
+          "x2": 37247.7,
+          "y1": 51029.0,
+          "y2": 45785.2
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-ac9dcf807f",
+        "lengthMm": 5844.6,
+        "localMm": {
+          "x1": 56236.9,
+          "x2": 56236.9,
+          "y1": 49759.6,
+          "y2": 55604.2
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 68648.5,
+          "x2": 68648.5,
+          "y1": 50992.2,
+          "y2": 45147.6
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-d9767ed886",
+        "lengthMm": 4700.1,
+        "localMm": {
+          "x1": 59238.2,
+          "x2": 59238.2,
+          "y1": 49931.4,
+          "y2": 54631.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 71649.8,
+          "x2": 71649.8,
+          "y1": 50820.4,
+          "y2": 46120.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-20692ac8b4",
+        "lengthMm": 5706.5,
+        "localMm": {
+          "x1": 6695.1,
+          "x2": 12401.6,
+          "y1": 50003.9,
+          "y2": 50003.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19106.7,
+          "x2": 24813.2,
+          "y1": 50747.9,
+          "y2": 50747.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-19d2536358",
+        "lengthMm": 4644.1,
+        "localMm": {
+          "x1": 23661.5,
+          "x2": 28305.6,
+          "y1": 50003.9,
+          "y2": 50003.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 36073.1,
+          "x2": 40717.2,
+          "y1": 50747.9,
+          "y2": 50747.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-7038dcefb0",
+        "lengthMm": 3370.3,
+        "localMm": {
+          "x1": 55926.5,
+          "x2": 59296.8,
+          "y1": 50003.9,
+          "y2": 50003.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 68338.1,
+          "x2": 71708.4,
+          "y1": 50747.9,
+          "y2": 50747.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-572876a332",
+        "lengthMm": 6048.3,
+        "localMm": {
+          "x1": 71437.9,
+          "x2": 77486.2,
+          "y1": 50003.9,
+          "y2": 50003.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 83849.5,
+          "x2": 89897.8,
+          "y1": 50747.9,
+          "y2": 50747.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-5346b4bc5d",
+        "lengthMm": 4299.9,
+        "localMm": {
+          "x1": 72882.2,
+          "x2": 72882.2,
+          "y1": 50131.6,
+          "y2": 54431.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 85293.8,
+          "x2": 85293.8,
+          "y1": 50620.2,
+          "y2": 46320.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-67b20367ec",
+        "lengthMm": 4378.4,
+        "localMm": {
+          "x1": 42071.7,
+          "x2": 42071.7,
+          "y1": 51356.7,
+          "y2": 55735.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 54483.3,
+          "x2": 54483.3,
+          "y1": 49395.1,
+          "y2": 45016.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-55749ad941",
+        "lengthMm": 1751.7,
+        "localMm": {
+          "x1": 35237.2,
+          "x2": 35237.2,
+          "y1": 51359.3,
+          "y2": 53111.0
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 47648.8,
+          "x2": 47648.8,
+          "y1": 49392.5,
+          "y2": 47640.8
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-ac11cc982c",
+        "lengthMm": 1826.0,
+        "localMm": {
+          "x1": 39427.3,
+          "x2": 39427.3,
+          "y1": 51364.9,
+          "y2": 53190.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 51838.9,
+          "x2": 51838.9,
+          "y1": 49386.9,
+          "y2": 47560.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-f7a89808a5",
+        "lengthMm": 1680.5,
+        "localMm": {
+          "x1": 38157.3,
+          "x2": 38157.3,
+          "y1": 51371.6,
+          "y2": 53052.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 50568.9,
+          "x2": 50568.9,
+          "y1": 49380.2,
+          "y2": 47699.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-589a28aaa7",
+        "lengthMm": 17285.2,
+        "localMm": {
+          "x1": 33435.1,
+          "x2": 50720.3,
+          "y1": 51581.5,
+          "y2": 51581.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 45846.7,
+          "x2": 63131.9,
+          "y1": 49170.3,
+          "y2": 49170.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-3441a8b53e",
+        "lengthMm": 3049.6,
+        "localMm": {
+          "x1": 37801.4,
+          "x2": 37801.4,
+          "y1": 52685.5,
+          "y2": 55735.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 50213.0,
+          "x2": 50213.0,
+          "y1": 48066.3,
+          "y2": 45016.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-df94fe43e0",
+        "lengthMm": 3382.0,
+        "localMm": {
+          "x1": 35052.4,
+          "x2": 38434.4,
+          "y1": 52881.5,
+          "y2": 52881.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 47464.0,
+          "x2": 50846.0,
+          "y1": 47870.3,
+          "y2": 47870.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-843f8198c0",
+        "lengthMm": 1459.5,
+        "localMm": {
+          "x1": 7017.4,
+          "x2": 7017.4,
+          "y1": 53489.2,
+          "y2": 54948.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19429.0,
+          "x2": 19429.0,
+          "y1": 47262.6,
+          "y2": 45803.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-7ff3ddc61f",
+        "lengthMm": 747.8,
+        "localMm": {
+          "x1": 6524.1,
+          "x2": 7271.9,
+          "y1": 53731.7,
+          "y2": 53731.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 18935.7,
+          "x2": 19683.5,
+          "y1": 47020.1,
+          "y2": 47020.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-65ffabf60c",
+        "lengthMm": 1346.2,
+        "localMm": {
+          "x1": 27411.7,
+          "x2": 27411.7,
+          "y1": 54060.5,
+          "y2": 55406.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 39823.3,
+          "x2": 39823.3,
+          "y1": 46691.3,
+          "y2": 45345.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-1544e82944",
+        "lengthMm": 918.6,
+        "localMm": {
+          "x1": 27233.3,
+          "x2": 28151.9,
+          "y1": 54226.5,
+          "y2": 54226.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 39644.9,
+          "x2": 40563.5,
+          "y1": 46525.3,
+          "y2": 46525.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-e93906a99f",
+        "lengthMm": 5613.8,
+        "localMm": {
+          "x1": 6749.2,
+          "x2": 12363.0,
+          "y1": 54546.9,
+          "y2": 54546.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 19160.8,
+          "x2": 24774.6,
+          "y1": 46204.9,
+          "y2": 46204.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-29a34a9315",
+        "lengthMm": 6048.3,
+        "localMm": {
+          "x1": 71437.9,
+          "x2": 77486.2,
+          "y1": 54546.9,
+          "y2": 54546.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 83849.5,
+          "x2": 89897.8,
+          "y1": 46204.9,
+          "y2": 46204.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-18bc7a3214",
+        "lengthMm": 1179.6,
+        "localMm": {
+          "x1": 50401.7,
+          "x2": 50401.7,
+          "y1": 54555.5,
+          "y2": 55735.1
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 62813.3,
+          "x2": 62813.3,
+          "y1": 46196.3,
+          "y2": 45016.7
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-18e17afe8f",
+        "lengthMm": 677.7,
+        "localMm": {
+          "x1": 33671.7,
+          "x2": 33671.7,
+          "y1": 55026.2,
+          "y2": 55703.9
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 46083.3,
+          "x2": 46083.3,
+          "y1": 45725.6,
+          "y2": 45047.9
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-0e2fa1e861",
+        "lengthMm": 1149.4,
+        "localMm": {
+          "x1": 55838.1,
+          "x2": 56987.5,
+          "y1": 55376.5,
+          "y2": 55376.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 68249.7,
+          "x2": 69399.1,
+          "y1": 45375.3,
+          "y2": 45375.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-a9d3264feb",
+        "lengthMm": 1688.6,
+        "localMm": {
+          "x1": 25347.2,
+          "x2": 27035.8,
+          "y1": 55831.5,
+          "y2": 55831.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 37758.8,
+          "x2": 39447.4,
+          "y1": 44920.3,
+          "y2": 44920.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-e42016b980",
+        "lengthMm": 1688.6,
+        "localMm": {
+          "x1": 57057.4,
+          "x2": 58746.0,
+          "y1": 55831.5,
+          "y2": 55831.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 69469.0,
+          "x2": 71157.6,
+          "y1": 44920.3,
+          "y2": 44920.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-2d0e705d89",
+        "lengthMm": 4638.4,
+        "localMm": {
+          "x1": 63916.9,
+          "x2": 63916.9,
+          "y1": 72062.3,
+          "y2": 76700.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76328.5,
+          "x2": 76328.5,
+          "y1": 28689.5,
+          "y2": 24051.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-27e835969f",
+        "lengthMm": 4638.4,
+        "localMm": {
+          "x1": 70452.9,
+          "x2": 70452.9,
+          "y1": 72062.3,
+          "y2": 76700.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82864.5,
+          "x2": 82864.5,
+          "y1": 28689.5,
+          "y2": 24051.1
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-0eff6d8751",
+        "lengthMm": 1751.6,
+        "localMm": {
+          "x1": 56929.7,
+          "x2": 58681.3,
+          "y1": 72356.5,
+          "y2": 72356.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 69341.3,
+          "x2": 71092.9,
+          "y1": 28395.3,
+          "y2": 28395.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-a2f964ff8b",
+        "lengthMm": 981.6,
+        "localMm": {
+          "x1": 63202.6,
+          "x2": 64184.2,
+          "y1": 72356.5,
+          "y2": 72356.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 75614.2,
+          "x2": 76595.8,
+          "y1": 28395.3,
+          "y2": 28395.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-cef628d6ea",
+        "lengthMm": 1259.9,
+        "localMm": {
+          "x1": 69849.8,
+          "x2": 71109.7,
+          "y1": 72356.5,
+          "y2": 72356.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 82261.4,
+          "x2": 83521.3,
+          "y1": 28395.3,
+          "y2": 28395.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-5817355d4b",
+        "lengthMm": 1453.0,
+        "localMm": {
+          "x1": 75839.3,
+          "x2": 77292.3,
+          "y1": 72356.5,
+          "y2": 72356.5
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 88250.9,
+          "x2": 89703.9,
+          "y1": 28395.3,
+          "y2": 28395.3
+        }
+      },
+      {
+        "active": true,
+        "heightMm": 2800.0,
+        "id": "cad_centerline-51eb7d42e0",
+        "lengthMm": 1569.6,
+        "localMm": {
+          "x1": 63594.6,
+          "x2": 65164.2,
+          "y1": 76401.7,
+          "y2": 76401.7
+        },
+        "role": "internal_wall",
+        "source": "cad_centerline",
+        "sourceLayer": "W-CENTER LINE 墙体定位中线",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76006.2,
+          "x2": 77575.8,
+          "y1": 24350.1,
+          "y2": 24350.1
+        }
+      }
+    ]
+  },
+  "contract": {
+    "activeWallCount": 101,
+    "cadInternalWallCount": 89,
+    "cameraCoordinateMaxDeltaMm": 0.0,
+    "defaultWallHeightMm": 2800,
+    "disabledGlassCount": 19,
+    "disabledSupplementCount": 13,
+    "doorsRendered": false,
+    "furnitureRendered": false,
+    "glassRendered": false,
+    "manualCameraCalibration": false,
+    "outerWallCount": 12,
+    "rejectedLegacyGlassFalsePositiveCount": 43,
+    "supplementsRendered": false,
+    "wallThicknessMm": 200
+  },
+  "coordinateFrames": {
+    "cadWorldMm": {
+      "description": "authoritative DWG model-space coordinates"
+    },
+    "floorLocalMm": {
+      "X0": 12411.566359291439,
+      "Y1": 100751.79608900574,
+      "description": "viewer_x=world_x-X0; viewer_y=Y1-world_y"
+    }
+  },
+  "disabledCandidates": {
+    "glass": [
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-511b0fbf7b",
+        "lengthMm": 7968.7,
+        "localMm": {
+          "x1": 57158.6,
+          "x2": 57158.6,
+          "y1": 5712.5,
+          "y2": 13681.2
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 69570.2,
+          "x2": 69570.2,
+          "y1": 95039.3,
+          "y2": 87070.6
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-522a947941",
+        "lengthMm": 2200.6,
+        "localMm": {
+          "x1": 61166.6,
+          "x2": 63367.2,
+          "y1": 9986.3,
+          "y2": 9986.3
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 73578.2,
+          "x2": 75778.8,
+          "y1": 90765.5,
+          "y2": 90765.5
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-7d316a9660",
+        "lengthMm": 2260.0,
+        "localMm": {
+          "x1": 71006.6,
+          "x2": 73266.6,
+          "y1": 9986.3,
+          "y2": 9986.3
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 83418.2,
+          "x2": 85678.2,
+          "y1": 90765.5,
+          "y2": 90765.5
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-c33e25071c",
+        "lengthMm": 1870.1,
+        "localMm": {
+          "x1": 56911.6,
+          "x2": 56911.6,
+          "y1": 24371.5,
+          "y2": 26241.6
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 69323.2,
+          "x2": 69323.2,
+          "y1": 76380.3,
+          "y2": 74510.2
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-b794dd6ff9",
+        "lengthMm": 1869.8,
+        "localMm": {
+          "x1": 27526.6,
+          "x2": 29396.4,
+          "y1": 26606.6,
+          "y2": 26606.6
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 39938.2,
+          "x2": 41808.0,
+          "y1": 74145.2,
+          "y2": 74145.2
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-4f1c7cb94b",
+        "lengthMm": 1869.9,
+        "localMm": {
+          "x1": 54676.7,
+          "x2": 56546.6,
+          "y1": 55656.5,
+          "y2": 55656.5
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 67088.3,
+          "x2": 68958.2,
+          "y1": 45095.3,
+          "y2": 45095.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-8713e7bdca",
+        "lengthMm": 2159.3,
+        "localMm": {
+          "x1": 61207.2,
+          "x2": 63366.5,
+          "y1": 72276.5,
+          "y2": 72276.5
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 73618.8,
+          "x2": 75778.1,
+          "y1": 28475.3,
+          "y2": 28475.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-d78c0dd04a",
+        "lengthMm": 2324.4,
+        "localMm": {
+          "x1": 67631.6,
+          "x2": 69956.0,
+          "y1": 72276.5,
+          "y2": 72276.5
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 80043.2,
+          "x2": 82367.6,
+          "y1": 28475.3,
+          "y2": 28475.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-521becaf8c",
+        "lengthMm": 2260.5,
+        "localMm": {
+          "x1": 71006.0,
+          "x2": 73266.5,
+          "y1": 72276.5,
+          "y2": 72276.5
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 83417.6,
+          "x2": 85678.1,
+          "y1": 28475.3,
+          "y2": 28475.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-18b3da39d6",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 8476.6,
+          "x2": 10346.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 20888.2,
+          "x2": 22758.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-d75018eb78",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 12676.6,
+          "x2": 14546.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 25088.2,
+          "x2": 26958.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-56e5812a6b",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 16876.6,
+          "x2": 18746.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 29288.2,
+          "x2": 31158.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-52226672c1",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 21076.6,
+          "x2": 22946.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 33488.2,
+          "x2": 35358.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-9ae28ce185",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 58876.6,
+          "x2": 60746.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 71288.2,
+          "x2": 73158.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-ca9d45d1f4",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 63076.6,
+          "x2": 64946.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 75488.2,
+          "x2": 77358.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-2c028c0833",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 67276.6,
+          "x2": 69146.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 79688.2,
+          "x2": 81558.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-98d6e71bab",
+        "lengthMm": 1870.0,
+        "localMm": {
+          "x1": 71476.6,
+          "x2": 73346.6,
+          "y1": 76656.7,
+          "y2": 76656.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 83888.2,
+          "x2": 85758.2,
+          "y1": 24095.1,
+          "y2": 24095.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-586782c0bd",
+        "lengthMm": 1932.5,
+        "localMm": {
+          "x1": 8445.3,
+          "x2": 10377.8,
+          "y1": 76771.7,
+          "y2": 76771.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 20856.9,
+          "x2": 22789.4,
+          "y1": 23980.1,
+          "y2": 23980.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_glass_faces-756c9ec7ed",
+        "lengthMm": 1932.5,
+        "localMm": {
+          "x1": 58845.3,
+          "x2": 60777.8,
+          "y1": 76771.7,
+          "y2": 76771.7
+        },
+        "role": "glass_candidate",
+        "source": "derived_glass_faces",
+        "sourceLayer": "S-WIN / S-CURTAIN WALL",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 71256.9,
+          "x2": 73189.4,
+          "y1": 23980.1,
+          "y2": 23980.1
+        }
+      }
+    ],
+    "wallFaceSupplements": [
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-a561aaf40e",
+        "lengthMm": 2495.7,
+        "localMm": {
+          "x1": 64365.9,
+          "x2": 66861.6,
+          "y1": 9906.3,
+          "y2": 9906.3
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76777.5,
+          "x2": 79273.2,
+          "y1": 90845.5,
+          "y2": 90845.5
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-09c89ece59",
+        "lengthMm": 2137.5,
+        "localMm": {
+          "x1": 67715.1,
+          "x2": 69852.6,
+          "y1": 27371.5,
+          "y2": 27371.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 80126.7,
+          "x2": 82264.2,
+          "y1": 73380.3,
+          "y2": 73380.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-c6b5de0a26",
+        "lengthMm": 1344.2,
+        "localMm": {
+          "x1": 25642.4,
+          "x2": 26986.6,
+          "y1": 27727.8,
+          "y2": 27727.8
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 38054.0,
+          "x2": 39398.2,
+          "y1": 73024.0,
+          "y2": 73024.0
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-fd00575e90",
+        "lengthMm": 2199.0,
+        "localMm": {
+          "x1": 33987.6,
+          "x2": 36186.6,
+          "y1": 35417.7,
+          "y2": 35417.7
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 46399.2,
+          "x2": 48598.2,
+          "y1": 65334.1,
+          "y2": 65334.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-d75bb41ea4",
+        "lengthMm": 2199.0,
+        "localMm": {
+          "x1": 47886.6,
+          "x2": 50085.6,
+          "y1": 35417.7,
+          "y2": 35417.7
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 60298.2,
+          "x2": 62497.2,
+          "y1": 65334.1,
+          "y2": 65334.1
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-94c3314335",
+        "lengthMm": 1300.0,
+        "localMm": {
+          "x1": 64786.6,
+          "x2": 64786.6,
+          "y1": 40431.5,
+          "y2": 41731.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 77198.2,
+          "x2": 77198.2,
+          "y1": 60320.3,
+          "y2": 59020.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-e84897a9eb",
+        "lengthMm": 2100.0,
+        "localMm": {
+          "x1": 64561.6,
+          "x2": 64561.6,
+          "y1": 41931.5,
+          "y2": 44031.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76973.2,
+          "x2": 76973.2,
+          "y1": 58820.3,
+          "y2": 56720.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-63eba57ca5",
+        "lengthMm": 1500.0,
+        "localMm": {
+          "x1": 64786.6,
+          "x2": 66286.6,
+          "y1": 43881.5,
+          "y2": 43881.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 77198.2,
+          "x2": 78698.2,
+          "y1": 56870.3,
+          "y2": 56870.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-66ab6fcfbe",
+        "lengthMm": 1400.0,
+        "localMm": {
+          "x1": 64561.6,
+          "x2": 64561.6,
+          "y1": 44231.5,
+          "y2": 45631.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 76973.2,
+          "x2": 76973.2,
+          "y1": 56520.3,
+          "y2": 55120.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-3e59359bbb",
+        "lengthMm": 1500.0,
+        "localMm": {
+          "x1": 64786.6,
+          "x2": 66286.6,
+          "y1": 44381.5,
+          "y2": 44381.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 77198.2,
+          "x2": 78698.2,
+          "y1": 56370.3,
+          "y2": 56370.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-c36de86b74",
+        "lengthMm": 1500.0,
+        "localMm": {
+          "x1": 64786.6,
+          "x2": 66286.6,
+          "y1": 45481.5,
+          "y2": 45481.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 77198.2,
+          "x2": 78698.2,
+          "y1": 55270.3,
+          "y2": 55270.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-73b9ad7a99",
+        "lengthMm": 923.5,
+        "localMm": {
+          "x1": 27852.0,
+          "x2": 27852.0,
+          "y1": 54378.0,
+          "y2": 55301.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 40263.6,
+          "x2": 40263.6,
+          "y1": 46373.8,
+          "y2": 45450.3
+        }
+      },
+      {
+        "active": false,
+        "heightMm": 2800.0,
+        "id": "derived_wall_faces-319840001a",
+        "lengthMm": 923.5,
+        "localMm": {
+          "x1": 27997.2,
+          "x2": 27997.2,
+          "y1": 54378.0,
+          "y2": 55301.5
+        },
+        "role": "wall_supplement_candidate",
+        "source": "derived_wall_faces",
+        "sourceLayer": "S-S.WALL / S-FIN.LINE",
+        "widthMm": 200.0,
+        "worldMm": {
+          "x1": 40408.8,
+          "x2": 40408.8,
+          "y1": 46373.8,
+          "y2": 45450.3
+        }
+      }
+    ]
+  },
+  "floor": "1号楼 4F",
+  "outline": {
+    "mode": "canonical_12_vertex_orthogonal_h",
+    "vertexCount": 12,
+    "verticesLocalMm": [
+      [
+        55131.3,
+        55835.1
+      ],
+      [
+        55131.3,
+        77552.6
+      ],
+      [
+        77723.3,
+        77552.6
+      ],
+      [
+        77723.3,
+        5429.4
+      ],
+      [
+        55131.3,
+        5429.4
+      ],
+      [
+        55131.3,
+        26481.4
+      ],
+      [
+        29124.3,
+        26481.4
+      ],
+      [
+        29124.3,
+        5429.4
+      ],
+      [
+        6339.8,
+        5429.4
+      ],
+      [
+        6339.8,
+        77552.6
+      ],
+      [
+        29124.3,
+        77552.6
+      ],
+      [
+        29124.3,
+        55835.1
+      ]
+    ],
+    "verticesWorldMm": [
+      [
+        67542.9,
+        44916.7
+      ],
+      [
+        67542.9,
+        23199.2
+      ],
+      [
+        90134.9,
+        23199.2
+      ],
+      [
+        90134.9,
+        95322.4
+      ],
+      [
+        67542.9,
+        95322.4
+      ],
+      [
+        67542.9,
+        74270.4
+      ],
+      [
+        41535.9,
+        74270.4
+      ],
+      [
+        41535.9,
+        95322.4
+      ],
+      [
+        18751.4,
+        95322.4
+      ],
+      [
+        18751.4,
+        23199.2
+      ],
+      [
+        41535.9,
+        23199.2
+      ],
+      [
+        41535.9,
+        44916.7
+      ]
+    ]
+  },
+  "rejectedFalsePositives": {
+    "count": 43,
+    "legacyCandidateCount": 62,
+    "reason": "broad keyword matching on 窗 was removed",
+    "sourceLayer": "F-DRAPERY 窗帘",
+    "validCandidateCount": 19
+  },
+  "schemaVersion": "1.0.0",
+  "sourceStandardIds": {
+    "semanticMapping": "T1-4F-semantic-v1",
+    "source": "T1-4F-source-v1"
+  },
+  "standardId": "T1-4F-wall-geometry-v1",
+  "status": "approved",
+  "units": "millimeters"
+}

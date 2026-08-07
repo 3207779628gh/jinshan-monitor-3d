@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="icon" href="data:,"/>
+  <title>1号楼 4F · 真实墙线 3D 试验</title>
+  <style>
+    :root{--accent:#79c9ff;color-scheme:dark;font-synthesis:none}
+    *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07111c}
+    body{font-family:"HarmonyOS Sans SC","Microsoft YaHei",sans-serif;color:#edf7ff}
+    #stage{position:absolute;inset:0}.info{position:absolute;z-index:2;left:24px;top:22px;max-width:390px;text-shadow:0 2px 16px #07111c}
+    .kicker{font-size:11px;letter-spacing:.13em;color:var(--accent);font-weight:800}h1{font-size:23px;margin:7px 0}
+    p{font-size:12px;line-height:1.65;color:#afc0cd;margin:0}.facts{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}
+    .facts span{border:1px solid #41617a;padding:6px 8px;background:#07111cbf;font-size:10px;color:#d9e9f5}
+    .tools{position:absolute;z-index:2;right:18px;top:18px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:420px}
+    button{border:1px solid #39556c;background:#0b1b29e6;color:#dcebf5;padding:8px 10px;font:inherit;font-size:11px;cursor:pointer}
+    button[aria-pressed="true"]{border-color:var(--accent);color:#fff;background:#164b70}
+    #error{position:absolute;z-index:3;inset:40% 18%;display:grid;place-items:center;background:#2a1010;color:#ffd7d7;border:1px solid #8d4242}
+    #error[hidden]{display:none}
+  </style>
+  <script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/":"./three/addons/"}}</script>
+</head>
+<body>
+  <div id="stage"></div>
+  <section class="info">
+    <div class="kicker">墙线自动化试验 · 未替换正式页</div>
+    <h1>101 面启用墙 · 候选隔离</h1>
+    <p>12 段 H 型外墙 + 89 段 CAD 中线，统一 200 mm 墙厚、2.8 m 全高。13 段补线与 19 段合法玻璃候选均不进入首版；43 段旧“窗帘=玻璃”误判已拒绝。</p>
+    <div class="facts"><span id="wall-count">—</span><span>73 点 · 0.0 mm 偏移</span><span>门扇/家具不渲染</span><span>玻璃默认关闭</span></div>
+  </section>
+  <div class="tools">
+    <button id="full-wall" aria-pressed="true">2.8m 全墙（首版）</button>
+    <button id="glass-toggle" aria-pressed="false">玻璃候选</button>
+    <button id="iso">等轴测</button><button id="top">俯视</button>
+  </div>
+  <div id="error" hidden></div>
+  <script type="module" src="./4f_wall_trial.js?v=20260731-101walls-v1"></script>
+</body>
+</html>

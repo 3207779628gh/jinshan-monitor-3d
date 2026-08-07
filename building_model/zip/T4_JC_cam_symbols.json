@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "floor": "JC",
+  "tower": "T4",
+  "building": "2#",
+  "count": 3,
+  "numbered": true,
+  "draft": false,
+  "note": "2026-07-10 A类合法重桥: 01监控点编号 图层确有编号文字(编号文字多在INSERT块内,需递归套变换矩阵)。符号--<=4500mm-->编号文字(全对距离升序贪心一对一)--精确匹配-->台账2# 施工点位编号。",
+  "online": 3,
+  "offline": 0,
+  "withgb": 3,
+  "frame": {
+   "X0": 1870339.0711205658,
+   "Y1": -3164028.859056078,
+   "W": 43400.000913689844,
+   "H": 43400.00096749328
+  },
+  "full": 3
+ },
+ "cameras": [
+  {
+   "n": 1,
+   "x": 28358.6,
+   "y": 28521.1,
+   "rot": 315.0,
+   "dir": 315.0,
+   "state": "online",
+   "status": "online",
+   "place": "夹层-YY-01",
+   "gb": "42011100001320022038",
+   "label": "夹层-YY-01",
+   "ip": "10.209.22.39",
+   "type": "fisheye",
+   "reserved": false,
+   "d": "",
+   "matchdist": 0,
+   "draft": false
+  },
+  {
+   "n": 2,
+   "x": 28439.1,
+   "y": 24454.5,
+   "rot": 45.0,
+   "dir": 45.0,
+   "state": "online",
+   "status": "online",
+   "place": "夹层-QX-02",
+   "gb": "42011100001320022037",
+   "label": "夹层-QX-02",
+   "ip": "10.209.22.38",
+   "type": "bullet",
+   "reserved": false,
+   "d": "",
+   "matchdist": 0,
+   "draft": false
+  },
+  {
+   "n": 3,
+   "x": 22145.9,
+   "y": 23988.9,
+   "rot": 135.0,
+   "dir": 135.0,
+   "state": "online",
+   "status": "online",
+   "place": "夹层-QX-01",
+   "gb": "42011100001320022036",
+   "label": "夹层-QX-01",
+   "ip": "10.209.22.37",
+   "type": "bullet",
+   "reserved": false,
+   "d": "",
+   "matchdist": 0,
+   "draft": false
+  }
+ ]
+}

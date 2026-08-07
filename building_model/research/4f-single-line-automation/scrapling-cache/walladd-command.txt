@@ -1,0 +1,29 @@
+WALLADD (Command)
+Adds a wall object of the same style as the last one added.
+Find
+You can change the style of wall to be added using the options below. Or, you can click Tools to display the tool palettes set, which includes tools pre-configured for creating walls of various styles.
+The following prompts are displayed.
+Style
+Controls the appearance of the wall objects.
+Group
+Specifies the group name.
+Width
+Specifies the thickness of the wall.
+Height
+Specifies the height of the wall from the floor to the ceiling.
+Offset
+Offsets the location of the wall from the points you specify.
+Flip
+Flips the wall segment orientation.
+Justify
+Specifies the wall justification whether it is left, right or center.
+Match
+Selects a wall to match.
+Arc
+Draws an arc shaped wall segment.
+Related Concepts
+About Walls
+Related Tasks
+To Draw Walls
+Related Reference
+AutoCAD Architecture 2026 Toolset Frequently Used Commands

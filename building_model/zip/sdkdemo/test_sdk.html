@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>PlaybackSDK Test</title>
+<style>
+  body{ font-family:system-ui,"Microsoft YaHei"; padding:16px; }
+  #box{ width:640px; height:400px; background:#000; margin-top:12px; position:relative; }
+  button{ padding:8px 14px; margin:4px; font-size:14px; cursor:pointer; }
+  #log{ margin-top:10px; font-family:Consolas,monospace; font-size:12px; white-space:pre-wrap;
+        background:#f4f5f7; padding:10px; border-radius:6px; max-height:240px; overflow:auto; }
+  input{ padding:5px; font-family:Consolas,monospace; }
+</style>
+</head>
+<body>
+<h3>imosPlayer 管理器自测(验证 /api/viid_token + playback_sdk.js)</h3>
+<div>
+  资源编码: <input id="cam" value="42011100001320020194" size="26" />
+  日期: <input type="date" id="d" />
+</div>
+<div>
+  <button onclick="step1()">① 初始化(拿token+加载SDK+init)</button>
+  <button onclick="step2()">② 建窗格</button>
+  <button onclick="step3()">③ 播放回放(当天全天)</button>
+  <button onclick="step4()">检索录像段</button>
+  <button onclick="step5()">切播放/暂停</button>
+</div>
+<div id="box"></div>
+<div id="log"></div>
+
+<script src="../playback_sdk.js"></script>
+<script>
+  const L = (m)=>{ const el=document.getElementById('log'); el.textContent += m+"\n"; el.scrollTop=el.scrollHeight; console.log(m); };
+  const d = new Date();
+  document.getElementById('d').value = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  let cellId = null;
+
+  async function step1(){
+    try { L('初始化中…'); await PlaybackSDK.init(); L('✅ init 成功 (SDK 已加载并初始化)'); }
+    catch(e){ L('❌ init 失败: '+(e.message||e)); }
+  }
+  async function step2(){
+    try {
+      const box = document.getElementById('box');
+      cellId = await PlaybackSDK.createCell(box, 'pbtest_0');
+      L('✅ 建窗格成功 id='+cellId+'（若是黑的/有下载按钮 → 装 WEBPlayer 插件）');
+    } catch(e){ L('❌ 建窗格失败: '+(e.message||e)); }
+  }
+  function dateRange(){
+    const ds = document.getElementById('d').value;
+    return [ new Date(ds+' 00:00:00'), new Date(ds+' 23:59:59') ];
+  }
+  async function step3(){
+    if(!cellId){ L('先点②建窗格'); return; }
+    try {
+      const cam = document.getElementById('cam').value; const [s,e]=dateRange();
+      const r = await PlaybackSDK.playRecord(cellId, cam, s, e);
+      L('playRecord 返回: '+JSON.stringify(r));
+      PlaybackSDK.onProgress(cellId, (p)=>console.log('进度', p));
+    } catch(e){ L('❌ 播放回放失败: '+(e.message||e)); }
+  }
+  async function step4(){
+    try {
+      const cam = document.getElementById('cam').value; const [s,e]=dateRange();
+      const r = await PlaybackSDK.searchRecord(cam, s, e);
+      L('检索录像段返回: '+JSON.stringify(r));
+    } catch(e){ L('❌ 检索失败: '+(e.message||e)); }
+  }
+  async function step5(){ if(cellId){ const r=await PlaybackSDK.togglePlay(cellId); L('切换播放/暂停: '+JSON.stringify(r)); } }
+</script>
+</body>
+</html>

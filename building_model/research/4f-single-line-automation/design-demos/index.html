@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="icon" href="data:,"/>
+  <title>1号楼4F · 纯轮廓房名密度对照</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;background:#dfe9f1;font-family:"HarmonyOS Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow:hidden}
+    header{height:58px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;color:#1d3348}
+    h1{margin:0;font-size:18px} p{margin:0;font-size:12px;color:#607487}
+    .grid{height:calc(100vh - 58px);display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 10px 10px}
+    iframe{width:100%;height:100%;border:0;border-radius:14px;background:#fff;box-shadow:0 12px 34px rgba(30,55,76,.12)}
+  </style>
+</head>
+<body>
+  <!-- Assumptions: both frames use the same enforced orthogonal-H footprint and identical camera coordinates. -->
+  <header><h1>1号楼 4F · 纯轮廓两版对照</h1><p>0 条内部墙线 · 两边监控点坐标完全一致 · 只比较房名密度</p></header>
+  <div class="grid">
+    <iframe src="4f_precision.html" title="A 几何保真版"></iframe>
+    <iframe src="4f_monitor_clean.html" title="B 监控清晰版"></iframe>
+  </div>
+</body>
+</html>

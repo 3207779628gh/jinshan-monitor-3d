@@ -1,0 +1,223 @@
+{
+  "$schema": "../../schemas/semantic_mapping.schema.json",
+  "schemaVersion": "1.0.0",
+  "standardId": "T1-4F-semantic-v1",
+  "status": "approved",
+  "scope": {
+    "building": "T1",
+    "ownerBuildingName": "1号楼",
+    "floor": "4F"
+  },
+  "authority": {
+    "source": "CAD_DWG",
+    "sourceManifest": "source-manifest.json",
+    "mappingMethod": "exact_layer_name_first",
+    "keywordGuessingAllowedForActiveWalls": false
+  },
+  "layerMappings": [
+    {
+      "layer": "W-CENTER LINE 墙体定位中线",
+      "semantic": "wall_center",
+      "disposition": "active_geometry",
+      "extractAs": "wall_center",
+      "notes": "首版 89 段内墙的唯一权威 CAD 图层。"
+    },
+    {
+      "layer": "S-S.WALL 墙（原有）",
+      "semantic": "existing_wall_face",
+      "disposition": "reference_only",
+      "extractAs": "wall",
+      "notes": "只用于生成禁用补线候选，不进入首版。"
+    },
+    {
+      "layer": "S-S.WALL 墙（新建）",
+      "semantic": "new_wall_face",
+      "disposition": "reference_only",
+      "extractAs": "wall",
+      "notes": "只用于生成禁用补线候选，不进入首版。"
+    },
+    {
+      "layer": "S-FIN.LINE 装饰完成面",
+      "semantic": "finish_face",
+      "disposition": "reference_only",
+      "extractAs": "partition",
+      "notes": "装饰面不是墙中心线，只用于禁用候选。"
+    },
+    {
+      "layer": "F-DOOR 门",
+      "semantic": "door",
+      "disposition": "exclude",
+      "extractAs": "door",
+      "notes": "不渲染门扇；保留中线原有缺口。"
+    },
+    {
+      "layer": "S-DOOR FRAME 门套",
+      "semantic": "door_frame",
+      "disposition": "exclude",
+      "extractAs": "door",
+      "notes": "门套不生成监控 3D 几何。"
+    },
+    {
+      "layer": "F-FURN 活动家具",
+      "semantic": "movable_furniture",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "桌椅等活动家具全部省略。"
+    },
+    {
+      "layer": "F-FURN-H 高固定家具",
+      "semantic": "high_fixed_furniture",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "固定家具不作为墙。"
+    },
+    {
+      "layer": "F-FURN-A 矮固定家具",
+      "semantic": "low_fixed_furniture",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "固定家具不作为墙。"
+    },
+    {
+      "layer": "F-SAN FIT 洁具",
+      "semantic": "sanitary_fixture",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "洁具全部省略。"
+    },
+    {
+      "layer": "F-SAN FIT-A 固定洁具",
+      "semantic": "fixed_sanitary_fixture",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "洁具全部省略。"
+    },
+    {
+      "layer": "S-WIN 玻璃隔断",
+      "semantic": "glass_partition",
+      "disposition": "disabled_candidate",
+      "extractAs": "glass",
+      "notes": "只进入关闭状态的玻璃候选。"
+    },
+    {
+      "layer": "S-WIN 窗",
+      "semantic": "window",
+      "disposition": "disabled_candidate",
+      "extractAs": "glass",
+      "notes": "首版关闭。"
+    },
+    {
+      "layer": "S-CURTAIN WALL 幕墙",
+      "semantic": "curtain_wall",
+      "disposition": "disabled_candidate",
+      "extractAs": "glass",
+      "notes": "首版关闭。"
+    },
+    {
+      "layer": "WINDOW",
+      "semantic": "window",
+      "disposition": "disabled_candidate",
+      "extractAs": "glass",
+      "notes": "首版关闭。"
+    },
+    {
+      "layer": "F-ZB 中庭玻璃",
+      "semantic": "atrium_glass",
+      "disposition": "disabled_candidate",
+      "extractAs": "glass",
+      "notes": "首版关闭。"
+    },
+    {
+      "layer": "F-DRAPERY 窗帘",
+      "semantic": "drapery",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "窗帘含“窗”字但不是玻璃；这是已确认的关键词误判陷阱。"
+    },
+    {
+      "layer": "S-STAIRS 楼梯、散水",
+      "semantic": "stair_and_apron",
+      "disposition": "reference_only",
+      "extractAs": "stair",
+      "notes": "可作方向参照，不生成墙。"
+    },
+    {
+      "layer": "S-STAIRS 电梯",
+      "semantic": "elevator",
+      "disposition": "reference_only",
+      "extractAs": "stair",
+      "notes": "可作方向参照，不生成墙。"
+    },
+    {
+      "layer": "S-STEPS 地台、地面造型线",
+      "semantic": "floor_step",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "地面造型线不是墙。"
+    },
+    {
+      "layer": "楼梯转弯半径",
+      "semantic": "stair_turn_radius",
+      "disposition": "exclude",
+      "extractAs": null,
+      "notes": "辅助线不是墙。"
+    },
+    {
+      "layer": "W-TEXT 房间名",
+      "semantic": "room_label",
+      "disposition": "text_source",
+      "extractAs": null,
+      "notes": "房间名、坐标、角度、原始字高直接从 CAD 读取。"
+    },
+    {
+      "layer": "W-区域文字",
+      "semantic": "room_label",
+      "disposition": "text_source",
+      "extractAs": null,
+      "notes": "区域文字直接从 CAD 读取，不人工重排。"
+    }
+  ],
+  "roomText": {
+    "sourceLayers": [
+      "W-TEXT 房间名",
+      "W-区域文字"
+    ],
+    "excludedTerms": [
+      "排风井",
+      "空调风井",
+      "加压井",
+      "交换机房",
+      "冷媒井",
+      "排烟井",
+      "水暖井",
+      "强电井",
+      "弱电井",
+      "管井",
+      "移动收纳",
+      "活动家具",
+      "家具",
+      "橱窗",
+      "茶水柜"
+    ],
+    "semanticSizeTiers": false,
+    "sizePolicy": "cad_text_height_times_one_global_display_scale",
+    "densityBasedSizing": false,
+    "manualTextRepositioning": false
+  },
+  "firstVersionContract": {
+    "outerWallSource": "canonical_12_vertex_orthogonal_h",
+    "internalWallSource": "W-CENTER LINE 墙体定位中线",
+    "outerWallCount": 12,
+    "internalWallCount": 89,
+    "activeWallCount": 101,
+    "wallHeightMm": 2800,
+    "wallThicknessMm": 200,
+    "wallFaceSupplementCount": 13,
+    "glassCandidateCount": 19,
+    "rejectedLegacyGlassFalsePositiveCount": 43,
+    "rejectedLegacyGlassFalsePositiveLayer": "F-DRAPERY 窗帘",
+    "supplementsEnabled": false,
+    "glassEnabled": false
+  },
+  "unknownLayerPolicy": "report_only"
+}

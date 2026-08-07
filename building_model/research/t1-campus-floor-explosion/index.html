@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="金山软件园园区总览与1号楼五层炸开交互验收页"
+    />
+    <title>园区总览｜1号楼楼层炸开验收</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css?v=20260805-t1-explosion-v1" />
+  </head>
+  <body>
+    <main class="app-shell" id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">监</span>
+          <div>
+            <strong>金山软件园 · 三维监控</strong>
+            <span>园区与楼层导航验收</span>
+          </div>
+        </div>
+        <div class="mode-switch" role="group" aria-label="炸开动效">
+          <button type="button" data-motion="compact">紧凑</button>
+          <button type="button" data-motion="showcase">展演</button>
+        </div>
+        <div class="top-status">
+          <span class="status-dot"></span>
+          <span>1号楼 · 1F / 4F / 5F 已接入</span>
+        </div>
+      </header>
+
+      <section class="campus-layout" aria-label="园区三维总览">
+        <div class="campus-stage">
+          <div class="stage-heading">
+            <div>
+              <span class="eyebrow">CAMPUS OVERVIEW</span>
+              <h1>武汉 · 11号地块</h1>
+            </div>
+            <p>将鼠标移到 1号楼，查看五层楼层栈</p>
+          </div>
+          <svg
+            id="campus-svg"
+            viewBox="0 0 1000 650"
+            role="img"
+            aria-label="六栋楼园区等轴测总览"
+          ></svg>
+          <div class="stage-legend">
+            <span><i class="legend-ready"></i>可进入权威 3D</span>
+            <span><i class="legend-pending"></i>敬请期待</span>
+          </div>
+        </div>
+
+        <aside class="info-panel" aria-live="polite">
+          <div class="info-head">
+            <span class="eyebrow">BUILDING FOCUS</span>
+            <h2 id="focus-title">1号楼</h2>
+            <p id="focus-subtitle">办公 · 5层楼层栈</p>
+          </div>
+          <div class="summary-grid">
+            <article><strong>5</strong><span>总楼层</span></article>
+            <article><strong>3</strong><span>已接入</span></article>
+            <article><strong>2</strong><span>待建设</span></article>
+          </div>
+          <section class="floor-list" aria-label="1号楼楼层">
+            <h3>1号楼 · 楼层</h3>
+            <div id="floor-list"></div>
+          </section>
+          <section class="instruction">
+            <h3>操作</h3>
+            <p>悬停 1号楼自动炸开；点击 1F、4F、5F 时，其他楼层先隐去，再进入对应 3D。</p>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <section class="floor-detail" id="floor-detail" hidden aria-label="楼层三维详情">
+      <header class="detail-bar">
+        <div>
+          <span class="eyebrow">1号楼 · 权威 CAD 3D</span>
+          <strong id="detail-title">—</strong>
+        </div>
+        <nav aria-label="详情返回">
+          <button type="button" id="back-building">← 返回1号楼楼层总览</button>
+          <button type="button" id="back-campus">返回园区</button>
+        </nav>
+      </header>
+      <iframe id="floor-frame" title="1号楼楼层三维视图"></iframe>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="assertive"></div>
+    <script src="./app.js?v=20260805-t1-explosion-v1"></script>
+  </body>
+</html>

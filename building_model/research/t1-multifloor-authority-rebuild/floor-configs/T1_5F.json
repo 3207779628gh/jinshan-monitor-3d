@@ -1,0 +1,18 @@
+{
+  "building": "1号楼",
+  "drawingCode": "T1",
+  "floor": "5F",
+  "architectureAuthority": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\07-T1-5F-P-01~T1-5F-P-10 K-T1楼 五层平面图.dwg",
+  "securityAuthority": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\2-secu-安防平面-T1.dwg",
+  "architectureBounds": [50000.0, 135000.0, 0.0, 75000.0],
+  "securityBounds": [145000.0, 226000.0, -145000.0, -65000.0],
+  "roomTextSource": {
+    "mode": "model_space",
+    "layerPrefixes": ["W-TEXT", "W-区域文字"]
+  },
+  "expectedCameraCount": 69,
+  "maxExteriorCameraDistanceMm": 3500.0,
+  "allowNonOrthogonalWalls": false,
+  "wallHeightM": 2.8,
+  "wallThicknessM": 0.2
+}

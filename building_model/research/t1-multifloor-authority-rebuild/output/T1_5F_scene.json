@@ -1,0 +1,7553 @@
+{
+  "schema": "t1-multifloor-authority-scene/v1",
+  "generated_at": "2026-08-05T04:27:47.653648+00:00",
+  "building": {
+    "owner_number": "1号楼",
+    "drawing_code": "T1",
+    "floor": "5F"
+  },
+  "authority_sources": {
+    "architecture": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\07-T1-5F-P-01~T1-5F-P-10 K-T1楼 五层平面图.dwg",
+      "role": "walls and CAD room/area labels",
+      "size_bytes": 4986144,
+      "last_write_time_local": "2026-06-17T10:14:05.017843+08:00",
+      "sha256": "714058d51637b7e98a3dcc8f0d907b8ed05f35432b1f68e83580eaa641576bd8"
+    },
+    "security": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\2-secu-安防平面-T1.dwg",
+      "role": "camera symbols and printed camera IDs",
+      "size_bytes": 18706972,
+      "last_write_time_local": "2025-07-08T17:24:45+08:00",
+      "sha256": "1a4c017be49a099a5be26e6639516f1b39e151378e751f210b71908b92792d98"
+    }
+  },
+  "source_conversion": {
+    "architecture": {
+      "method": "ODA_ACAD2018_DXF",
+      "converter": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\4f-single-line-automation\\architecture-pilot\\oda-portable\\runtime\\ODAFileConverter.exe",
+      "cache_reused": true,
+      "path": "C:\\Temp\\codext1-multifloor\\07-T1-5F-P-01~T1-5F-P-10 K-T1楼 五层平面图.dxf",
+      "sha256": "c3e305aef8dec671e3507c66ab0891fb9e7d403733287f479539a3fc890abbe4"
+    },
+    "security": {
+      "method": "ODA_ACAD2018_DXF",
+      "converter": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\4f-single-line-automation\\architecture-pilot\\oda-portable\\runtime\\ODAFileConverter.exe",
+      "cache_reused": true,
+      "path": "C:\\Temp\\codext1-multifloor\\2-secu-安防平面-T1.dxf",
+      "sha256": "4de62165851f05d6863a2a8dc46cb0d3e5789bc991b8ada8df1c39dd4bfca293"
+    }
+  },
+  "prohibited_inputs": [
+    "historical PNG floor image",
+    "legacy JSON camera coordinates",
+    "legacy GLB geometry",
+    "hand-positioned labels or cameras"
+  ],
+  "alignment": {
+    "method": "dominant_shared_CAD_text_translation_consensus",
+    "security_minus_architecture_mm": [
+      93146.77695633107,
+      -137597.60015240827
+    ],
+    "quantized_mode_mm": [
+      93150.0,
+      -137600.0
+    ],
+    "mode_support": 103,
+    "consensus_count": 104,
+    "distinct_anchor_texts": [
+      "100寸内嵌TV",
+      "55寸内嵌TV",
+      "75寸半嵌TV",
+      "77寸会议屏(内嵌)",
+      "86寸半嵌TV",
+      "DL05",
+      "K1D-01",
+      "K1D-02",
+      "K1D-03",
+      "K1D-04",
+      "K1D-05",
+      "K1D-06",
+      "K1L-01",
+      "K1L-02",
+      "K1L-03",
+      "K1L-04",
+      "K1W-02",
+      "互动娱乐区",
+      "交换机房",
+      "企业文化展示墙",
+      "休闲区",
+      "信息发布屏",
+      "信息发布屏75寸(半嵌)",
+      "冰箱",
+      "冷媒井",
+      "加压井",
+      "动捕室上空",
+      "卫生间",
+      "吊顶墙面发光字体，详见灯具表",
+      "吧台",
+      "品牌LOGO预留电源",
+      "墙面发光字体，详见灯具表",
+      "备用间（非储藏功能）",
+      "大会议室(56人)",
+      "库房",
+      "弱电间",
+      "成品艺术造型，需预留电源",
+      "成品金属电动百叶帘",
+      "打印区",
+      "排气井",
+      "排烟井",
+      "排风井",
+      "此处为空腔",
+      "水吧",
+      "水暖井",
+      "活动沙发",
+      "洽谈区",
+      "消防联动，断电自动开启",
+      "淋浴",
+      "清洁间",
+      "电梯厅",
+      "直饮水机",
+      "空调水管井",
+      "空调风井",
+      "艺术装置",
+      "茶水区",
+      "雕塑",
+      "需贴膜处理",
+      "高管办公室"
+    ],
+    "max_consensus_residual_mm": 16.018202869498054,
+    "anchors": [
+      {
+        "text": "需贴膜处理",
+        "architecture_handle": "3099D5",
+        "security_handle": "2FAB5",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "需贴膜处理",
+        "architecture_handle": "3099D7",
+        "security_handle": "2FAB7",
+        "offset_mm": [
+          93146.77695633101,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "需贴膜处理",
+        "architecture_handle": "30A40F",
+        "security_handle": "2FAB9",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "需贴膜处理",
+        "architecture_handle": "30A411",
+        "security_handle": "2FABB",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "品牌LOGO预留电源",
+        "architecture_handle": "2322CC",
+        "security_handle": "2F17E",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "品牌LOGO预留电源",
+        "architecture_handle": "2322CE",
+        "security_handle": "2F180",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D839E",
+        "security_handle": "2F72D",
+        "offset_mm": [
+          93146.77695633101,
+          -137597.60015240833
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D8511",
+        "security_handle": "2F886",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240833
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D8552",
+        "security_handle": "2F8C7",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D8635",
+        "security_handle": "2F9A7",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D863B",
+        "security_handle": "2F9AD",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D863B",
+        "security_handle": "2F9E6",
+        "offset_mm": [
+          93146.77695633096,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D867B",
+        "security_handle": "2F9AD",
+        "offset_mm": [
+          93146.77695633117,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排烟井",
+        "architecture_handle": "2D867B",
+        "security_handle": "2F9E6",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "茶水区",
+        "architecture_handle": "5459D",
+        "security_handle": "2EB10",
+        "offset_mm": [
+          93146.776956331,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "茶水区",
+        "architecture_handle": "54B94",
+        "security_handle": "2EB61",
+        "offset_mm": [
+          93146.776956331,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "茶水区",
+        "architecture_handle": "54BA5",
+        "security_handle": "2EB62",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "吊顶墙面发光字体，详见灯具表",
+        "architecture_handle": "9B341",
+        "security_handle": "2ED5C",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "K1D-06",
+        "architecture_handle": "2D8814",
+        "security_handle": "2F6C6",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排气井",
+        "architecture_handle": "2D8564",
+        "security_handle": "2F8D9",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "备用间（非储藏功能）",
+        "architecture_handle": "54432",
+        "security_handle": "2EADC",
+        "offset_mm": [
+          93146.776956331,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "备用间（非储藏功能）",
+        "architecture_handle": "5455E",
+        "security_handle": "2EB0C",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "备用间（非储藏功能）",
+        "architecture_handle": "54DE3",
+        "security_handle": "2EB7A",
+        "offset_mm": [
+          93146.77695633106,
+          -137597.60015240835
+        ]
+      },
+      {
+        "text": "休闲区",
+        "architecture_handle": "54AF4",
+        "security_handle": "2EB5C",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "此处为空腔",
+        "architecture_handle": "3B80F2",
+        "security_handle": "2FB42",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "洽谈区",
+        "architecture_handle": "54DCD",
+        "security_handle": "2EB73",
+        "offset_mm": [
+          93162.79515920057,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "K1D-04",
+        "architecture_handle": "2D8812",
+        "security_handle": "2F6C4",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "86寸半嵌TV",
+        "architecture_handle": "217F21",
+        "security_handle": "2F162",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "86寸半嵌TV",
+        "architecture_handle": "2B9C88",
+        "security_handle": "2F5C2",
+        "offset_mm": [
+          93146.77695633098,
+          -137597.6001524082
+        ]
+      },
+      {
+        "text": "86寸半嵌TV",
+        "architecture_handle": "2B9C89",
+        "security_handle": "2F5C3",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524082
+        ]
+      },
+      {
+        "text": "大会议室(56人)",
+        "architecture_handle": "54327",
+        "security_handle": "2EAC6",
+        "offset_mm": [
+          93146.77695633122,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "水暖井",
+        "architecture_handle": "2D843D",
+        "security_handle": "2F7C6",
+        "offset_mm": [
+          93146.776956331,
+          -137597.6001524082
+        ]
+      },
+      {
+        "text": "水暖井",
+        "architecture_handle": "2D85A4",
+        "security_handle": "2F916",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "75寸半嵌TV",
+        "architecture_handle": "217C6B",
+        "security_handle": "2F158",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "75寸半嵌TV",
+        "architecture_handle": "217C6D",
+        "security_handle": "2E93B",
+        "offset_mm": [
+          93146.77695633101,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "75寸半嵌TV",
+        "architecture_handle": "217C6E",
+        "security_handle": "2F159",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "75寸半嵌TV",
+        "architecture_handle": "217C6F",
+        "security_handle": "2F15A",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "电梯厅",
+        "architecture_handle": "59ADC",
+        "security_handle": "2EBCD",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "电梯厅",
+        "architecture_handle": "59AE4",
+        "security_handle": "2EBD1",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "K1L-03",
+        "architecture_handle": "2D8810",
+        "security_handle": "2F6C2",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "成品艺术造型，需预留电源",
+        "architecture_handle": "2B3BDC",
+        "security_handle": "2F1A0",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "55寸内嵌TV",
+        "architecture_handle": "217F26",
+        "security_handle": "2F164",
+        "offset_mm": [
+          93146.77695633098,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "55寸内嵌TV",
+        "architecture_handle": "217F28",
+        "security_handle": "2F166",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.6001524082
+        ]
+      },
+      {
+        "text": "雕塑",
+        "architecture_handle": "2A4BAF",
+        "security_handle": "2EB76",
+        "offset_mm": [
+          93146.77695633103,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "高管办公室",
+        "architecture_handle": "54347",
+        "security_handle": "2EAC7",
+        "offset_mm": [
+          93146.77695633112,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "水吧",
+        "architecture_handle": "54A07",
+        "security_handle": "2EB46",
+        "offset_mm": [
+          93146.77695633103,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "艺术装置",
+        "architecture_handle": "22BAFA",
+        "security_handle": "2F17C",
+        "offset_mm": [
+          93146.776956331,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "艺术装置",
+        "architecture_handle": "22BBCE",
+        "security_handle": "2F17D",
+        "offset_mm": [
+          93146.776956331,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "K1D-02",
+        "architecture_handle": "2D880C",
+        "security_handle": "2F6BE",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "打印区",
+        "architecture_handle": "54B1F",
+        "security_handle": "2EB5E",
+        "offset_mm": [
+          93146.776956331,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "墙面发光字体，详见灯具表",
+        "architecture_handle": "9B318",
+        "security_handle": "2ED59",
+        "offset_mm": [
+          93146.77695633098,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "交换机房",
+        "architecture_handle": "2D8646",
+        "security_handle": "2F9B8",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "K1W-02",
+        "architecture_handle": "2D8816",
+        "security_handle": "2F6C7",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "空调风井",
+        "architecture_handle": "2D8399",
+        "security_handle": "2F728",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "空调风井",
+        "architecture_handle": "2D842E",
+        "security_handle": "2F7B7",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "空调风井",
+        "architecture_handle": "2D850C",
+        "security_handle": "2F881",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "空调风井",
+        "architecture_handle": "2D8595",
+        "security_handle": "2F907",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "K1L-04",
+        "architecture_handle": "2D8811",
+        "security_handle": "2F6C3",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "77寸会议屏(内嵌)",
+        "architecture_handle": "217C7B",
+        "security_handle": "2F15F",
+        "offset_mm": [
+          93146.77695633112,
+          -137597.60015240833
+        ]
+      },
+      {
+        "text": "77寸会议屏(内嵌)",
+        "architecture_handle": "217C7C",
+        "security_handle": "2F160",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "K1L-01",
+        "architecture_handle": "2D880E",
+        "security_handle": "2F6C0",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "冰箱",
+        "architecture_handle": "2B9B4C",
+        "security_handle": "2F58D",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "DL05",
+        "architecture_handle": "4185D2",
+        "security_handle": "2FCD3",
+        "offset_mm": [
+          93146.77695633142,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "DL05",
+        "architecture_handle": "4185D3",
+        "security_handle": "2FCD4",
+        "offset_mm": [
+          93146.77695633142,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "K1L-02",
+        "architecture_handle": "2D880F",
+        "security_handle": "2F6C1",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "清洁间",
+        "architecture_handle": "174AB6",
+        "security_handle": "2F0FD",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "动捕室上空",
+        "architecture_handle": "2D8645",
+        "security_handle": "2F9B7",
+        "offset_mm": [
+          93146.77695633112,
+          -137597.60015240833
+        ]
+      },
+      {
+        "text": "冷媒井",
+        "architecture_handle": "2D8726",
+        "security_handle": "2FA0B",
+        "offset_mm": [
+          93146.77695633113,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "淋浴",
+        "architecture_handle": "41B13C",
+        "security_handle": "2EB42",
+        "offset_mm": [
+          93146.77695633101,
+          -137597.60015240833
+        ]
+      },
+      {
+        "text": "成品金属电动百叶帘",
+        "architecture_handle": "224152",
+        "security_handle": "2F167",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.60015240833
+        ]
+      },
+      {
+        "text": "卫生间",
+        "architecture_handle": "41B13A",
+        "security_handle": "2EB40",
+        "offset_mm": [
+          93146.776956331,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "库房",
+        "architecture_handle": "54CBF",
+        "security_handle": "2EB69",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "库房",
+        "architecture_handle": "54D32",
+        "security_handle": "2EB6B",
+        "offset_mm": [
+          93146.77695633109,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "K1D-05",
+        "architecture_handle": "2D8813",
+        "security_handle": "2F6C5",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "弱电间",
+        "architecture_handle": "2D854A",
+        "security_handle": "2F8BF",
+        "offset_mm": [
+          93146.77695633113,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "空调水管井",
+        "architecture_handle": "2D8553",
+        "security_handle": "2F8C8",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "互动娱乐区",
+        "architecture_handle": "54DE5",
+        "security_handle": "2EB7B",
+        "offset_mm": [
+          93146.776956331,
+          -137597.60015240835
+        ]
+      },
+      {
+        "text": "吧台",
+        "architecture_handle": "6E1BF",
+        "security_handle": "2EBEB",
+        "offset_mm": [
+          93146.77695633103,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "K1D-01",
+        "architecture_handle": "2D880B",
+        "security_handle": "2F6BD",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "活动沙发",
+        "architecture_handle": "3099BF",
+        "security_handle": "2FAB2",
+        "offset_mm": [
+          93146.776956331,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "信息发布屏75寸(半嵌)",
+        "architecture_handle": "217C70",
+        "security_handle": "2F15B",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "信息发布屏75寸(半嵌)",
+        "architecture_handle": "217C71",
+        "security_handle": "2F15C",
+        "offset_mm": [
+          93146.77695633113,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "信息发布屏75寸(半嵌)",
+        "architecture_handle": "37C78B",
+        "security_handle": "2FAFD",
+        "offset_mm": [
+          93146.77695633101,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "直饮水机",
+        "architecture_handle": "37EA0A",
+        "security_handle": "2FB07",
+        "offset_mm": [
+          93146.77695633107,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排风井",
+        "architecture_handle": "2D8551",
+        "security_handle": "2F8C6",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排风井",
+        "architecture_handle": "2D8647",
+        "security_handle": "2F9B9",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "排风井",
+        "architecture_handle": "2D864E",
+        "security_handle": "2F9C0",
+        "offset_mm": [
+          93146.77695633113,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "排风井",
+        "architecture_handle": "2D8656",
+        "security_handle": "2F9C5",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "排风井",
+        "architecture_handle": "2D8673",
+        "security_handle": "2F9DE",
+        "offset_mm": [
+          93146.77695633112,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "K1D-03",
+        "architecture_handle": "2D880D",
+        "security_handle": "2F6BF",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "消防联动，断电自动开启",
+        "architecture_handle": "54DDE",
+        "security_handle": "2EB78",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "消防联动，断电自动开启",
+        "architecture_handle": "54DE0",
+        "security_handle": "2EB79",
+        "offset_mm": [
+          93146.77695633098,
+          -137597.60015240833
+        ]
+      },
+      {
+        "text": "消防联动，断电自动开启",
+        "architecture_handle": "8965F",
+        "security_handle": "2ECDE",
+        "offset_mm": [
+          93146.77695633103,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "消防联动，断电自动开启",
+        "architecture_handle": "896A8",
+        "security_handle": "2ECDF",
+        "offset_mm": [
+          93146.77695633103,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "信息发布屏",
+        "architecture_handle": "217C72",
+        "security_handle": "2F15D",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "信息发布屏",
+        "architecture_handle": "217C73",
+        "security_handle": "2F15E",
+        "offset_mm": [
+          93146.776956331,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "企业文化展示墙",
+        "architecture_handle": "54513",
+        "security_handle": "2EAE9",
+        "offset_mm": [
+          93146.77695633101,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "企业文化展示墙",
+        "architecture_handle": "54DD1",
+        "security_handle": "2EB74",
+        "offset_mm": [
+          93146.776956331,
+          -137597.60015240824
+        ]
+      },
+      {
+        "text": "100寸内嵌TV",
+        "architecture_handle": "217F20",
+        "security_handle": "2F161",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.60015240827
+        ]
+      },
+      {
+        "text": "100寸内嵌TV",
+        "architecture_handle": "217F22",
+        "security_handle": "2F163",
+        "offset_mm": [
+          93146.7769563311,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "加压井",
+        "architecture_handle": "2D8378",
+        "security_handle": "2F707",
+        "offset_mm": [
+          93146.77695633112,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "加压井",
+        "architecture_handle": "2D8379",
+        "security_handle": "2F708",
+        "offset_mm": [
+          93146.77695633112,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "加压井",
+        "architecture_handle": "2D84ED",
+        "security_handle": "2F862",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.6001524083
+        ]
+      },
+      {
+        "text": "加压井",
+        "architecture_handle": "2D84EE",
+        "security_handle": "2F863",
+        "offset_mm": [
+          93146.77695633104,
+          -137597.6001524083
+        ]
+      }
+    ],
+    "manual_coordinate_calibration": false
+  },
+  "dimensions": {
+    "wall_height_m": 2.8,
+    "wall_thickness_m": 0.2,
+    "runtime_wall_geometry": "single_vertical_plane"
+  },
+  "door_policy": {
+    "mode": "closed_wall_no_runtime_doors",
+    "render_doors": false,
+    "cut_wall_openings": false,
+    "review_markers": false,
+    "source_door_entities_read_only": 36,
+    "door_gap_closures": 6,
+    "description": "CAD door evidence closes small collinear wall gaps; no door object enters runtime data."
+  },
+  "footprint": {
+    "source": "authority architecture CAD",
+    "source_layer": "S-CURTAIN WALL 幕墙",
+    "points": [
+      {
+        "index": 1,
+        "x_mm": 57580.0,
+        "y_mm": 960.0,
+        "scene": [
+          -35.635,
+          33.945
+        ]
+      },
+      {
+        "index": 2,
+        "x_mm": 78450.0,
+        "y_mm": 960.0,
+        "scene": [
+          -14.765,
+          33.945
+        ]
+      },
+      {
+        "index": 3,
+        "x_mm": 78450.0,
+        "y_mm": 18560.0,
+        "scene": [
+          -14.765,
+          16.345
+        ]
+      },
+      {
+        "index": 4,
+        "x_mm": 107980.0,
+        "y_mm": 18560.0,
+        "scene": [
+          14.765,
+          16.345
+        ]
+      },
+      {
+        "index": 5,
+        "x_mm": 107980.0,
+        "y_mm": 960.0,
+        "scene": [
+          14.765,
+          33.945
+        ]
+      },
+      {
+        "index": 6,
+        "x_mm": 128850.0,
+        "y_mm": 960.0,
+        "scene": [
+          35.635,
+          33.945
+        ]
+      },
+      {
+        "index": 7,
+        "x_mm": 128850.0,
+        "y_mm": 68850.0,
+        "scene": [
+          35.635,
+          -33.945
+        ]
+      },
+      {
+        "index": 8,
+        "x_mm": 107980.0,
+        "y_mm": 68850.0,
+        "scene": [
+          14.765,
+          -33.945
+        ]
+      },
+      {
+        "index": 9,
+        "x_mm": 107980.0,
+        "y_mm": 47850.0,
+        "scene": [
+          14.765,
+          -12.945
+        ]
+      },
+      {
+        "index": 10,
+        "x_mm": 78450.0,
+        "y_mm": 47850.0,
+        "scene": [
+          -14.765,
+          -12.945
+        ]
+      },
+      {
+        "index": 11,
+        "x_mm": 78450.0,
+        "y_mm": 68850.0,
+        "scene": [
+          -14.765,
+          -33.945
+        ]
+      },
+      {
+        "index": 12,
+        "x_mm": 57580.0,
+        "y_mm": 68850.0,
+        "scene": [
+          -35.635,
+          -33.945
+        ]
+      }
+    ],
+    "derivation": {
+      "method": "weighted_dominant_collinear_axes_from_authority_curtain_entities",
+      "x_axis_clusters": [
+        {
+          "axis_mm": 57580.0,
+          "support_mm": 557887.057720853,
+          "min_mm": 57510.0,
+          "max_mm": 58040.0
+        },
+        {
+          "axis_mm": 78450.0,
+          "support_mm": 341842.40642246767,
+          "min_mm": 77980.0,
+          "max_mm": 78510.0
+        },
+        {
+          "axis_mm": 107980.0,
+          "support_mm": 335217.35636735184,
+          "min_mm": 107910.0,
+          "max_mm": 108440.0
+        },
+        {
+          "axis_mm": 128850.0,
+          "support_mm": 552020.5655518684,
+          "min_mm": 128380.0,
+          "max_mm": 128910.0
+        }
+      ],
+      "y_axis_clusters": [
+        {
+          "axis_mm": 960.0,
+          "support_mm": 90936.63066795973,
+          "min_mm": 880.0,
+          "max_mm": 1160.0
+        },
+        {
+          "axis_mm": 18560.0,
+          "support_mm": 376174.0848915733,
+          "min_mm": 16350.0,
+          "max_mm": 19030.0
+        },
+        {
+          "axis_mm": 47850.0,
+          "support_mm": 215239.92450072392,
+          "min_mm": 47370.0,
+          "max_mm": 47900.0
+        },
+        {
+          "axis_mm": 68850.0,
+          "support_mm": 318400.0941362265,
+          "min_mm": 68370.0,
+          "max_mm": 68900.0
+        }
+      ]
+    }
+  },
+  "walls": [
+    {
+      "x1_mm": 57580.0,
+      "y1_mm": 960.0,
+      "x2_mm": 78450.0,
+      "y2_mm": 960.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-033e8849158c",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.635,
+        33.945
+      ],
+      "scene_end": [
+        -14.765,
+        33.945
+      ]
+    },
+    {
+      "x1_mm": 78450.0,
+      "y1_mm": 960.0,
+      "x2_mm": 78450.0,
+      "y2_mm": 18560.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-cb338a63164e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.765,
+        33.945
+      ],
+      "scene_end": [
+        -14.765,
+        16.345
+      ]
+    },
+    {
+      "x1_mm": 78450.0,
+      "y1_mm": 18560.0,
+      "x2_mm": 107980.0,
+      "y2_mm": 18560.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-63dc550933a2",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.765,
+        16.345
+      ],
+      "scene_end": [
+        14.765,
+        16.345
+      ]
+    },
+    {
+      "x1_mm": 107980.0,
+      "y1_mm": 18560.0,
+      "x2_mm": 107980.0,
+      "y2_mm": 960.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-edfc817c5b9f",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.765,
+        16.345
+      ],
+      "scene_end": [
+        14.765,
+        33.945
+      ]
+    },
+    {
+      "x1_mm": 107980.0,
+      "y1_mm": 960.0,
+      "x2_mm": 128850.0,
+      "y2_mm": 960.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-af1cc44413c1",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.765,
+        33.945
+      ],
+      "scene_end": [
+        35.635,
+        33.945
+      ]
+    },
+    {
+      "x1_mm": 128850.0,
+      "y1_mm": 960.0,
+      "x2_mm": 128850.0,
+      "y2_mm": 68850.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-7da7f05b47e9",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        35.635,
+        33.945
+      ],
+      "scene_end": [
+        35.635,
+        -33.945
+      ]
+    },
+    {
+      "x1_mm": 128850.0,
+      "y1_mm": 68850.0,
+      "x2_mm": 107980.0,
+      "y2_mm": 68850.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-b9a0d338304e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        35.635,
+        -33.945
+      ],
+      "scene_end": [
+        14.765,
+        -33.945
+      ]
+    },
+    {
+      "x1_mm": 107980.0,
+      "y1_mm": 68850.0,
+      "x2_mm": 107980.0,
+      "y2_mm": 47850.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-a2e9276cc6f1",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.765,
+        -33.945
+      ],
+      "scene_end": [
+        14.765,
+        -12.945
+      ]
+    },
+    {
+      "x1_mm": 107980.0,
+      "y1_mm": 47850.0,
+      "x2_mm": 78450.0,
+      "y2_mm": 47850.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-7079fdc057c2",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.765,
+        -12.945
+      ],
+      "scene_end": [
+        -14.765,
+        -12.945
+      ]
+    },
+    {
+      "x1_mm": 78450.0,
+      "y1_mm": 47850.0,
+      "x2_mm": 78450.0,
+      "y2_mm": 68850.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-cc1c7cac1788",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.765,
+        -12.945
+      ],
+      "scene_end": [
+        -14.765,
+        -33.945
+      ]
+    },
+    {
+      "x1_mm": 78450.0,
+      "y1_mm": 68850.0,
+      "x2_mm": 57580.0,
+      "y2_mm": 68850.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-24b36ff74856",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.765,
+        -33.945
+      ],
+      "scene_end": [
+        -35.635,
+        -33.945
+      ]
+    },
+    {
+      "x1_mm": 57580.0,
+      "y1_mm": 68850.0,
+      "x2_mm": 57580.0,
+      "y2_mm": 960.0,
+      "source_layer": "S-CURTAIN WALL 幕墙",
+      "method": "dominant_authority_curtain_axis",
+      "outer": true,
+      "id": "wall-outer-49682b7cfccb",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.635,
+        -33.945
+      ],
+      "scene_end": [
+        -35.635,
+        33.945
+      ]
+    },
+    {
+      "x1_mm": 115750.0,
+      "y1_mm": 26503.73392775445,
+      "x2_mm": 115750.0,
+      "y2_mm": 33903.73392775469,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-9f4d3e8a8c26",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        22.535,
+        8.401266072245551
+      ],
+      "scene_end": [
+        22.535,
+        1.0012660722453075
+      ]
+    },
+    {
+      "x1_mm": 70500.0,
+      "y1_mm": 26503.73392773103,
+      "x2_mm": 70500.0,
+      "y2_mm": 33903.73392773116,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-52f51661f6f6",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -22.715,
+        8.40126607226897
+      ],
+      "scene_end": [
+        -22.715,
+        1.0012660722688378
+      ]
+    },
+    {
+      "x1_mm": 115812.9774561882,
+      "y1_mm": 28575.0,
+      "x2_mm": 118612.9774561882,
+      "y2_mm": 28575.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3ccf4657c2f2",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        22.597977456188193,
+        6.33
+      ],
+      "scene_end": [
+        25.397977456188194,
+        6.33
+      ]
+    },
+    {
+      "x1_mm": 78112.97226695211,
+      "y1_mm": 30250.0,
+      "x2_mm": 79012.97226695211,
+      "y2_mm": 30250.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-bdefa5de65f2",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -15.102027733047885,
+        4.655
+      ],
+      "scene_end": [
+        -14.202027733047887,
+        4.655
+      ]
+    },
+    {
+      "x1_mm": 107412.9774561878,
+      "y1_mm": 30250.0,
+      "x2_mm": 108312.977456189,
+      "y2_mm": 30250.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-74ae06ac471b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.1979774561878,
+        4.655
+      ],
+      "scene_end": [
+        15.097977456188994,
+        4.655
+      ]
+    },
+    {
+      "x1_mm": 115962.977456187,
+      "y1_mm": 30250.0,
+      "x2_mm": 118612.977456188,
+      "y2_mm": 30250.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0df468f48277",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        22.747977456187,
+        4.655
+      ],
+      "scene_end": [
+        25.397977456188006,
+        4.655
+      ]
+    },
+    {
+      "x1_mm": 67612.9722669515,
+      "y1_mm": 39650.0,
+      "x2_mm": 79012.97226695155,
+      "y2_mm": 39650.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2bd37b7b3102",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.602027733048498,
+        -4.745
+      ],
+      "scene_end": [
+        -14.202027733048453,
+        -4.745
+      ]
+    },
+    {
+      "x1_mm": 84512.97226695565,
+      "y1_mm": 39650.0,
+      "x2_mm": 101912.9722669477,
+      "y2_mm": 39650.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-cf34901a81dd",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -8.70202773304435,
+        -4.745
+      ],
+      "scene_end": [
+        8.697972266947705,
+        -4.745
+      ]
+    },
+    {
+      "x1_mm": 107412.9774561878,
+      "y1_mm": 39650.0,
+      "x2_mm": 118812.9774561879,
+      "y2_mm": 39650.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3d64d99e2f89",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.1979774561878,
+        -4.745
+      ],
+      "scene_end": [
+        25.597977456187902,
+        -4.745
+      ]
+    },
+    {
+      "x1_mm": 108125.0,
+      "y1_mm": 42003.73392774005,
+      "x2_mm": 108125.0,
+      "y2_mm": 47293.73911670586,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-61c1c7b18cb2",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.91,
+        -7.098733927740053
+      ],
+      "scene_end": [
+        14.91,
+        -12.38873911670586
+      ]
+    },
+    {
+      "x1_mm": 115775.0,
+      "y1_mm": 28703.73392775444,
+      "x2_mm": 115775.0,
+      "y2_mm": 30103.73392775488,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-7a974438c9c2",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        22.56,
+        6.201266072245558
+      ],
+      "scene_end": [
+        22.56,
+        4.801266072245118
+      ]
+    },
+    {
+      "x1_mm": 108442.972302067,
+      "y1_mm": 14275.0,
+      "x2_mm": 118812.97223142257,
+      "y2_mm": 14275.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-4f50743e8713",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        15.227972302067005,
+        20.63
+      ],
+      "scene_end": [
+        25.597972231422567,
+        20.63
+      ]
+    },
+    {
+      "x1_mm": 114950.0,
+      "y1_mm": 9803.73911763179,
+      "x2_mm": 114950.0,
+      "y2_mm": 14193.7286703196,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-cbbd6f8e8ac0",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        21.735,
+        25.10126088236821
+      ],
+      "scene_end": [
+        21.735,
+        20.7112713296804
+      ]
+    },
+    {
+      "x1_mm": 108442.9722670451,
+      "y1_mm": 18700.0,
+      "x2_mm": 109762.97226695169,
+      "y2_mm": 18700.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ab547567d4cf",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        15.227972267045102,
+        16.205
+      ],
+      "scene_end": [
+        16.547972266951692,
+        16.205
+      ]
+    },
+    {
+      "x1_mm": 76662.97226695158,
+      "y1_mm": 47050.0,
+      "x2_mm": 78362.97226694098,
+      "y2_mm": 47050.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2bdc27ec9a4d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -16.552027733048423,
+        -12.145
+      ],
+      "scene_end": [
+        -14.852027733059018,
+        -12.145
+      ]
+    },
+    {
+      "x1_mm": 108102.9722669304,
+      "y1_mm": 46450.0,
+      "x2_mm": 110262.9722669307,
+      "y2_mm": 46450.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-50b531ab51cb",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.887972266930403,
+        -11.545
+      ],
+      "scene_end": [
+        17.047972266930692,
+        -11.545
+      ]
+    },
+    {
+      "x1_mm": 84712.97226696752,
+      "y1_mm": 38600.0,
+      "x2_mm": 87562.97226696112,
+      "y2_mm": 38600.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-45c9d0f568a5",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -8.502027733032476,
+        -3.695
+      ],
+      "scene_end": [
+        -5.652027733038878,
+        -3.695
+      ]
+    },
+    {
+      "x1_mm": 98862.97226694098,
+      "y1_mm": 38600.0,
+      "x2_mm": 101712.9722669731,
+      "y2_mm": 38600.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-8bc9c07f63fe",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        5.647972266940982,
+        -3.695
+      ],
+      "scene_end": [
+        8.497972266973099,
+        -3.695
+      ]
+    },
+    {
+      "x1_mm": 78775.0,
+      "y1_mm": 33378.73392773116,
+      "x2_mm": 78775.0,
+      "y2_mm": 34828.73392773116,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0ca078fdb58f",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.44,
+        1.526266072268838
+      ],
+      "scene_end": [
+        -14.44,
+        0.07626607226883789
+      ]
+    },
+    {
+      "x1_mm": 78775.0,
+      "y1_mm": 36128.73392773116,
+      "x2_mm": 78775.0,
+      "y2_mm": 37528.73392773114,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-03126ef5f80e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.44,
+        -1.223733927731162
+      ],
+      "scene_end": [
+        -14.44,
+        -2.6237339277311404
+      ]
+    },
+    {
+      "x1_mm": 107625.0,
+      "y1_mm": 33378.73392775444,
+      "x2_mm": 107625.0,
+      "y2_mm": 34828.73392775444,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-64e0a9cbfd00",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.41,
+        1.526266072245562
+      ],
+      "scene_end": [
+        14.41,
+        0.0762660722455621
+      ]
+    },
+    {
+      "x1_mm": 107625.0,
+      "y1_mm": 36128.73392775444,
+      "x2_mm": 107625.0,
+      "y2_mm": 37528.73392775604,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d2a3bcf800c0",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.41,
+        -1.223733927754438
+      ],
+      "scene_end": [
+        14.41,
+        -2.6237339277560388
+      ]
+    },
+    {
+      "x1_mm": 118600.0,
+      "y1_mm": 14393.72866999969,
+      "x2_mm": 118600.0,
+      "y2_mm": 16893.728670335957,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f26cc739f418",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        25.385,
+        20.51127133000031
+      ],
+      "scene_end": [
+        25.385,
+        18.011271329664044
+      ]
+    },
+    {
+      "x1_mm": 67750.0,
+      "y1_mm": 29703.73392773116,
+      "x2_mm": 67750.0,
+      "y2_mm": 34403.73392773235,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "door_gap_closed_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a9e043294e56",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.465,
+        5.201266072268842
+      ],
+      "scene_end": [
+        -25.465,
+        0.5012660722676519
+      ]
+    },
+    {
+      "x1_mm": 110200.0,
+      "y1_mm": 31253.73392775454,
+      "x2_mm": 110200.0,
+      "y2_mm": 39603.73392775515,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3f6429024f45",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        16.985,
+        3.6512660722454604
+      ],
+      "scene_end": [
+        16.985,
+        -4.698733927755151
+      ]
+    },
+    {
+      "x1_mm": 76200.0,
+      "y1_mm": 31253.73392773113,
+      "x2_mm": 76200.0,
+      "y2_mm": 39603.7339277314,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-c012dd06dc80",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -17.015,
+        3.6512660722688706
+      ],
+      "scene_end": [
+        -17.015,
+        -4.698733927731403
+      ]
+    },
+    {
+      "x1_mm": 67812.97226695112,
+      "y1_mm": 28550.0,
+      "x2_mm": 70712.97226695127,
+      "y2_mm": 28550.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d531a4009cf3",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.402027733048875,
+        6.355
+      ],
+      "scene_end": [
+        -22.50202773304873,
+        6.355
+      ]
+    },
+    {
+      "x1_mm": 67612.97226695126,
+      "y1_mm": 26725.0,
+      "x2_mm": 70362.97226695612,
+      "y2_mm": 26725.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a7b68a35d1b1",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.602027733048743,
+        8.18
+      ],
+      "scene_end": [
+        -22.852027733043883,
+        8.18
+      ]
+    },
+    {
+      "x1_mm": 107312.9826499522,
+      "y1_mm": 26725.0,
+      "x2_mm": 110452.9764519153,
+      "y2_mm": 26725.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-5acb03da8634",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.097982649952202,
+        8.18
+      ],
+      "scene_end": [
+        17.237976451915294,
+        8.18
+      ]
+    },
+    {
+      "x1_mm": 116062.9774561653,
+      "y1_mm": 26725.0,
+      "x2_mm": 118812.9774561882,
+      "y2_mm": 26725.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-56ca5f044f7e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        22.847977456165303,
+        8.18
+      ],
+      "scene_end": [
+        25.597977456188193,
+        8.18
+      ]
+    },
+    {
+      "x1_mm": 118650.0,
+      "y1_mm": 26503.73392775469,
+      "x2_mm": 118650.0,
+      "y2_mm": 34403.73392775444,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "door_gap_closed_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d5ba214030b3",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        25.435,
+        8.401266072245312
+      ],
+      "scene_end": [
+        25.435,
+        0.5012660722455621
+      ]
+    },
+    {
+      "x1_mm": 69175.0,
+      "y1_mm": 56003.73392774197,
+      "x2_mm": 69175.0,
+      "y2_mm": 57003.73392770675,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-8437ad85cd14",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -24.04,
+        -21.098733927741968
+      ],
+      "scene_end": [
+        -24.04,
+        -22.09873392770675
+      ]
+    },
+    {
+      "x1_mm": 110262.9774561821,
+      "y1_mm": 33950.0,
+      "x2_mm": 118612.9774561884,
+      "y2_mm": 33950.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f1ece59a3090",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.047977456182096,
+        0.955
+      ],
+      "scene_end": [
+        25.397977456188396,
+        0.955
+      ]
+    },
+    {
+      "x1_mm": 101450.0,
+      "y1_mm": 19103.73911673107,
+      "x2_mm": 101450.0,
+      "y2_mm": 38403.73392773766,
+      "source_layer": "S-S.WALL 墙（原有）|S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-538084987811",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        8.235,
+        15.80126088326893
+      ],
+      "scene_end": [
+        8.235,
+        -3.4987339277376597
+      ]
+    },
+    {
+      "x1_mm": 107550.0,
+      "y1_mm": 31453.73392775454,
+      "x2_mm": 107550.0,
+      "y2_mm": 32078.73392775444,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-e04e175df30e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.335,
+        3.4512660722454602
+      ],
+      "scene_end": [
+        14.335,
+        2.8262660722455584
+      ]
+    },
+    {
+      "x1_mm": 107550.0,
+      "y1_mm": 38828.73392775443,
+      "x2_mm": 107550.0,
+      "y2_mm": 39903.73392775415,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-bbcbc38cda6f",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.335,
+        -3.9237339277544305
+      ],
+      "scene_end": [
+        14.335,
+        -4.998733927754147
+      ]
+    },
+    {
+      "x1_mm": 108325.0,
+      "y1_mm": 840.0,
+      "x2_mm": 108325.0,
+      "y2_mm": 5753.587400522432,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a0b880eeb39b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        15.11,
+        34.065
+      ],
+      "scene_end": [
+        15.11,
+        29.151412599477567
+      ]
+    },
+    {
+      "x1_mm": 108325.0,
+      "y1_mm": 60778.91723944218,
+      "x2_mm": 108325.0,
+      "y2_mm": 68553.73392773164,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-99ea2ed4b580",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        15.11,
+        -25.873917239442175
+      ],
+      "scene_end": [
+        15.11,
+        -33.648733927731634
+      ]
+    },
+    {
+      "x1_mm": 128475.0,
+      "y1_mm": 840.0,
+      "x2_mm": 128475.0,
+      "y2_mm": 5628.917240332346,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d0a86da3f39e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        35.26,
+        34.065
+      ],
+      "scene_end": [
+        35.26,
+        29.276082759667652
+      ]
+    },
+    {
+      "x1_mm": 128475.0,
+      "y1_mm": 60653.733927853464,
+      "x2_mm": 128475.0,
+      "y2_mm": 68303.73392866104,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-5cf8977f510e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        35.26,
+        -25.748733927853465
+      ],
+      "scene_end": [
+        35.26,
+        -33.39873392866104
+      ]
+    },
+    {
+      "x1_mm": 78075.0,
+      "y1_mm": 840.0,
+      "x2_mm": 78075.0,
+      "y2_mm": 5628.733927664929,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-8c6cbeeb54fb",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -15.14,
+        34.065
+      ],
+      "scene_end": [
+        -15.14,
+        29.27626607233507
+      ]
+    },
+    {
+      "x1_mm": 78075.0,
+      "y1_mm": 60653.91724040668,
+      "x2_mm": 78075.0,
+      "y2_mm": 68303.73392782937,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-816e95a769d9",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -15.14,
+        -25.748917240406676
+      ],
+      "scene_end": [
+        -15.14,
+        -33.39873392782937
+      ]
+    },
+    {
+      "x1_mm": 57925.0,
+      "y1_mm": 840.0,
+      "x2_mm": 57925.0,
+      "y2_mm": 5753.587400522432,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a9face9895a1",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.29,
+        34.065
+      ],
+      "scene_end": [
+        -35.29,
+        29.151412599477567
+      ]
+    },
+    {
+      "x1_mm": 57925.0,
+      "y1_mm": 60778.55061420117,
+      "x2_mm": 57925.0,
+      "y2_mm": 68553.73392773164,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2009c05888f2",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.29,
+        -25.87355061420117
+      ],
+      "scene_end": [
+        -35.29,
+        -33.648733927731634
+      ]
+    },
+    {
+      "x1_mm": 127062.9722669516,
+      "y1_mm": 39350.0,
+      "x2_mm": 128382.9723020352,
+      "y2_mm": 39350.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-1d36e222abbb",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        33.84797226695161,
+        -4.445
+      ],
+      "scene_end": [
+        35.167972302035196,
+        -4.445
+      ]
+    },
+    {
+      "x1_mm": 106863.54133760351,
+      "y1_mm": 42050.0,
+      "x2_mm": 107902.972266949,
+      "y2_mm": 42050.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-494c1a0584ec",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        13.648541337603515,
+        -7.145
+      ],
+      "scene_end": [
+        14.687972266949,
+        -7.145
+      ]
+    },
+    {
+      "x1_mm": 67812.9722669515,
+      "y1_mm": 36900.0,
+      "x2_mm": 74512.97226695194,
+      "y2_mm": 36900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d8df3c8b02a5",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.402027733048495,
+        -1.995
+      ],
+      "scene_end": [
+        -18.70202773304806,
+        -1.995
+      ]
+    },
+    {
+      "x1_mm": 74712.97226695194,
+      "y1_mm": 36900.0,
+      "x2_mm": 76162.97226695385,
+      "y2_mm": 36900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ef1a50b33bf3",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.50202773304806,
+        -1.995
+      ],
+      "scene_end": [
+        -17.052027733046152,
+        -1.995
+      ]
+    },
+    {
+      "x1_mm": 110262.9774561821,
+      "y1_mm": 36900.0,
+      "x2_mm": 118612.9774561885,
+      "y2_mm": 36900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-978d51cfd91e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.047977456182096,
+        -1.995
+      ],
+      "scene_end": [
+        25.3979774561885,
+        -1.995
+      ]
+    },
+    {
+      "x1_mm": 117400.0,
+      "y1_mm": 26803.7339277548,
+      "x2_mm": 117400.0,
+      "y2_mm": 28503.7339277548,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-91c9e593f064",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        24.185,
+        8.101266072245199
+      ],
+      "scene_end": [
+        24.185,
+        6.401266072245198
+      ]
+    },
+    {
+      "x1_mm": 74600.0,
+      "y1_mm": 34103.73392773116,
+      "x2_mm": 74600.0,
+      "y2_mm": 36053.73392771566,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-142913101fc1",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.615,
+        0.8012660722688378
+      ],
+      "scene_end": [
+        -18.615,
+        -1.148733927715657
+      ]
+    },
+    {
+      "x1_mm": 74600.0,
+      "y1_mm": 37703.73392773472,
+      "x2_mm": 74600.0,
+      "y2_mm": 39603.73392773123,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-da0b14ea9ad0",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.615,
+        -2.79873392773472
+      ],
+      "scene_end": [
+        -18.615,
+        -4.698733927731228
+      ]
+    },
+    {
+      "x1_mm": 74712.97226695134,
+      "y1_mm": 35900.0,
+      "x2_mm": 76162.97226695195,
+      "y2_mm": 35900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-840980f68ebe",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.502027733048656,
+        -0.995
+      ],
+      "scene_end": [
+        -17.052027733048046,
+        -0.995
+      ]
+    },
+    {
+      "x1_mm": 110262.9774561881,
+      "y1_mm": 35900.0,
+      "x2_mm": 111712.9774561881,
+      "y2_mm": 35900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-e77defd2e29f",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.047977456188107,
+        -0.995
+      ],
+      "scene_end": [
+        18.497977456188107,
+        -0.995
+      ]
+    },
+    {
+      "x1_mm": 85112.97226694539,
+      "y1_mm": 19375.0,
+      "x2_mm": 92912.97226695204,
+      "y2_mm": 19375.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-79baa0b4230f",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -8.102027733054609,
+        15.53
+      ],
+      "scene_end": [
+        -0.3020277330479585,
+        15.53
+      ]
+    },
+    {
+      "x1_mm": 93512.97226694493,
+      "y1_mm": 19375.0,
+      "x2_mm": 101312.9722669516,
+      "y2_mm": 19375.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-23c50b16942b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        0.2979722669449256,
+        15.53
+      ],
+      "scene_end": [
+        8.097972266951604,
+        15.53
+      ]
+    },
+    {
+      "x1_mm": 76362.97226695174,
+      "y1_mm": 34100.0,
+      "x2_mm": 78712.97226695177,
+      "y2_mm": 34100.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-59cb95e544e8",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -16.852027733048264,
+        0.805
+      ],
+      "scene_end": [
+        -14.502027733048235,
+        0.805
+      ]
+    },
+    {
+      "x1_mm": 107712.9774561878,
+      "y1_mm": 34100.0,
+      "x2_mm": 110062.9774561884,
+      "y2_mm": 34100.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d05ba918a4c5",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.497977456187801,
+        0.805
+      ],
+      "scene_end": [
+        16.847977456188396,
+        0.805
+      ]
+    },
+    {
+      "x1_mm": 74712.97226695178,
+      "y1_mm": 37900.0,
+      "x2_mm": 76162.97226695194,
+      "y2_mm": 37900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0be98893178d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.50202773304822,
+        -2.995
+      ],
+      "scene_end": [
+        -17.05202773304806,
+        -2.995
+      ]
+    },
+    {
+      "x1_mm": 110262.9774561879,
+      "y1_mm": 37900.0,
+      "x2_mm": 111712.9774561897,
+      "y2_mm": 37900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-45f982cdbb2d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.0479774561879,
+        -2.995
+      ],
+      "scene_end": [
+        18.497977456189705,
+        -2.995
+      ]
+    },
+    {
+      "x1_mm": 76362.97226695184,
+      "y1_mm": 36850.0,
+      "x2_mm": 78712.97226695188,
+      "y2_mm": 36850.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-35a2cf7939db",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -16.85202773304816,
+        -1.945
+      ],
+      "scene_end": [
+        -14.502027733048118,
+        -1.945
+      ]
+    },
+    {
+      "x1_mm": 107712.9774561883,
+      "y1_mm": 36850.0,
+      "x2_mm": 110062.9774561881,
+      "y2_mm": 36850.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0258f929a83d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.497977456188295,
+        -1.945
+      ],
+      "scene_end": [
+        16.847977456188104,
+        -1.945
+      ]
+    },
+    {
+      "x1_mm": 116300.0,
+      "y1_mm": 32603.73392775444,
+      "x2_mm": 116300.0,
+      "y2_mm": 33903.73392775524,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-49f931793cd3",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        23.085,
+        2.3012660722455585
+      ],
+      "scene_end": [
+        23.085,
+        1.0012660722447617
+      ]
+    },
+    {
+      "x1_mm": 85000.0,
+      "y1_mm": 19553.73392773103,
+      "x2_mm": 85000.0,
+      "y2_mm": 38403.73392778609,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-1e01cd76028c",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -8.215,
+        15.351266072268968
+      ],
+      "scene_end": [
+        -8.215,
+        -3.4987339277860885
+      ]
+    },
+    {
+      "x1_mm": 67812.97226695194,
+      "y1_mm": 31000.0,
+      "x2_mm": 68312.97226695194,
+      "y2_mm": 31000.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2fb96f75c7ab",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.40202773304806,
+        3.905
+      ],
+      "scene_end": [
+        -24.90202773304806,
+        3.905
+      ]
+    },
+    {
+      "x1_mm": 68512.97226695194,
+      "y1_mm": 31000.0,
+      "x2_mm": 70712.97226695162,
+      "y2_mm": 31000.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-94b408e9bd8b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -24.70202773304806,
+        3.905
+      ],
+      "scene_end": [
+        -22.50202773304838,
+        3.905
+      ]
+    },
+    {
+      "x1_mm": 78850.0,
+      "y1_mm": 31453.73392773116,
+      "x2_mm": 78850.0,
+      "y2_mm": 32078.73392773116,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-4a57d6a7681b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.365,
+        3.4512660722688415
+      ],
+      "scene_end": [
+        -14.365,
+        2.8262660722688415
+      ]
+    },
+    {
+      "x1_mm": 78850.0,
+      "y1_mm": 38828.73392773114,
+      "x2_mm": 78850.0,
+      "y2_mm": 39903.73392773103,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ad711d73a8b7",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.365,
+        -3.9237339277311403
+      ],
+      "scene_end": [
+        -14.365,
+        -4.998733927731031
+      ]
+    },
+    {
+      "x1_mm": 69000.0,
+      "y1_mm": 26803.73392773063,
+      "x2_mm": 69000.0,
+      "y2_mm": 28503.73392773152,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f6ea61c5836e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -24.215,
+        8.10126607226937
+      ],
+      "scene_end": [
+        -24.215,
+        6.4012660722684815
+      ]
+    },
+    {
+      "x1_mm": 118700.0,
+      "y1_mm": 35703.73392775444,
+      "x2_mm": 118700.0,
+      "y2_mm": 37053.73392775444,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-b98c40434bfa",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        25.485,
+        -0.7987339277544379
+      ],
+      "scene_end": [
+        25.485,
+        -2.1487339277544377
+      ]
+    },
+    {
+      "x1_mm": 118700.0,
+      "y1_mm": 38353.73392775444,
+      "x2_mm": 118700.0,
+      "y2_mm": 39903.73392775451,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-5a83ba3e4672",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        25.485,
+        -3.448733927754438
+      ],
+      "scene_end": [
+        25.485,
+        -4.998733927754511
+      ]
+    },
+    {
+      "x1_mm": 62400.0,
+      "y1_mm": 19803.73664510389,
+      "x2_mm": 62400.0,
+      "y2_mm": 24203.79454324109,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a9874563478c",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -30.815,
+        15.10126335489611
+      ],
+      "scene_end": [
+        -30.815,
+        10.701205456758911
+      ]
+    },
+    {
+      "x1_mm": 62400.0,
+      "y1_mm": 42203.49267806263,
+      "x2_mm": 62400.0,
+      "y2_mm": 46603.55057722045,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f86661347cf9",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -30.815,
+        -7.298492678062627
+      ],
+      "scene_end": [
+        -30.815,
+        -11.698550577220448
+      ]
+    },
+    {
+      "x1_mm": 111275.0,
+      "y1_mm": 42203.67602947182,
+      "x2_mm": 111275.0,
+      "y2_mm": 46603.73392772017,
+      "source_layer": "S-S.WALL 墙（原有）|S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-e2be07c65924",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.06,
+        -7.298676029471819
+      ],
+      "scene_end": [
+        18.06,
+        -11.698733927720168
+      ]
+    },
+    {
+      "x1_mm": 66232.97269361837,
+      "y1_mm": 2050.0,
+      "x2_mm": 69792.97269361577,
+      "y2_mm": 2050.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-e1c51f63b035",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -26.982027306381628,
+        32.855
+      ],
+      "scene_end": [
+        -23.422027306384233,
+        32.855
+      ]
+    },
+    {
+      "x1_mm": 57922.97223191436,
+      "y1_mm": 19650.0,
+      "x2_mm": 61062.97494238769,
+      "y2_mm": 19650.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f197dcecb14d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.29202776808564,
+        15.255
+      ],
+      "scene_end": [
+        -32.152025057612306,
+        15.255
+      ]
+    },
+    {
+      "x1_mm": 121382.9746739745,
+      "y1_mm": 39850.0,
+      "x2_mm": 127062.9722669518,
+      "y2_mm": 39850.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-8257ef17563d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        28.167974673974502,
+        -4.945
+      ],
+      "scene_end": [
+        33.84797226695179,
+        -4.945
+      ]
+    },
+    {
+      "x1_mm": 111500.0,
+      "y1_mm": 14393.7286701821,
+      "x2_mm": 111500.0,
+      "y2_mm": 16793.728599968974,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-550c9f58ee8a",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.285,
+        20.5112713298179
+      ],
+      "scene_end": [
+        18.285,
+        18.111271400031026
+      ]
+    },
+    {
+      "x1_mm": 76111.95926884902,
+      "y1_mm": 24350.0,
+      "x2_mm": 77913.0280330634,
+      "y2_mm": 24350.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-e8defd267bc3",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -17.103040731150976,
+        10.555
+      ],
+      "scene_end": [
+        -15.301971966936602,
+        10.555
+      ]
+    },
+    {
+      "x1_mm": 126450.0,
+      "y1_mm": 62703.73854119026,
+      "x2_mm": 126450.0,
+      "y2_mm": 64203.73493865912,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ba90afc26aeb",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        33.235,
+        -27.798738541190257
+      ],
+      "scene_end": [
+        33.235,
+        -29.298734938659123
+      ]
+    },
+    {
+      "x1_mm": 108442.97230221647,
+      "y1_mm": 9750.0,
+      "x2_mm": 109712.97226697858,
+      "y2_mm": 9750.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-894c64b1a11c",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        15.227972302216468,
+        25.155
+      ],
+      "scene_end": [
+        16.497972266978586,
+        25.155
+      ]
+    },
+    {
+      "x1_mm": 117150.0,
+      "y1_mm": 18453.733927736146,
+      "x2_mm": 117150.0,
+      "y2_mm": 19603.84809835014,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-058faf08c3f5",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        23.935,
+        16.451266072263852
+      ],
+      "scene_end": [
+        23.935,
+        15.301151901649861
+      ]
+    },
+    {
+      "x1_mm": 107902.9722669984,
+      "y1_mm": 47150.0,
+      "x2_mm": 110262.972266953,
+      "y2_mm": 47150.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-8cf22019a303",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.687972266998404,
+        -12.245
+      ],
+      "scene_end": [
+        17.047972266953003,
+        -12.245
+      ]
+    },
+    {
+      "x1_mm": 76162.97226694098,
+      "y1_mm": 46250.0,
+      "x2_mm": 78362.97226694098,
+      "y2_mm": 46250.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-709052ae6c37",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -17.052027733059017,
+        -11.345
+      ],
+      "scene_end": [
+        -14.852027733059018,
+        -11.345
+      ]
+    },
+    {
+      "x1_mm": 57917.97223194329,
+      "y1_mm": 42100.0,
+      "x2_mm": 62262.97226695169,
+      "y2_mm": 42100.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-11710723fc59",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.29702776805671,
+        -7.195
+      ],
+      "scene_end": [
+        -30.952027733048308,
+        -7.195
+      ]
+    },
+    {
+      "x1_mm": 74511.97400515838,
+      "y1_mm": 42100.0,
+      "x2_mm": 79712.96846967765,
+      "y2_mm": 42100.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "door_gap_closed_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-6663ce86ef33",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.70302599484162,
+        -7.195
+      ],
+      "scene_end": [
+        -13.502031530322347,
+        -7.195
+      ]
+    },
+    {
+      "x1_mm": 109302.972266941,
+      "y1_mm": 42100.0,
+      "x2_mm": 111312.9722669435,
+      "y2_mm": 42100.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-4adb0802dce9",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        16.087972266940998,
+        -7.195
+      ],
+      "scene_end": [
+        18.0979722669435,
+        -7.195
+      ]
+    },
+    {
+      "x1_mm": 120617.4680137885,
+      "y1_mm": 42100.0,
+      "x2_mm": 121217.43252374961,
+      "y2_mm": 42100.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-352174c00a32",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        27.4024680137885,
+        -7.195
+      ],
+      "scene_end": [
+        28.002432523749608,
+        -7.195
+      ]
+    },
+    {
+      "x1_mm": 108400.0,
+      "y1_mm": 26803.73392775498,
+      "x2_mm": 108400.0,
+      "y2_mm": 28703.73392775427,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-fce143ea052e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        15.185,
+        8.10126607224502
+      ],
+      "scene_end": [
+        15.185,
+        6.20126607224573
+      ]
+    },
+    {
+      "x1_mm": 57975.0,
+      "y1_mm": 19703.73918597777,
+      "x2_mm": 57975.0,
+      "y2_mm": 20653.73392677598,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-c4da8833f731",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.24,
+        15.201260814022229
+      ],
+      "scene_end": [
+        -35.24,
+        14.251266073224018
+      ]
+    },
+    {
+      "x1_mm": 57975.0,
+      "y1_mm": 42203.55058771655,
+      "x2_mm": 57975.0,
+      "y2_mm": 42612.51673704639,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0fc9238df461",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.24,
+        -7.298550587716549
+      ],
+      "scene_end": [
+        -35.24,
+        -7.707516737046389
+      ]
+    },
+    {
+      "x1_mm": 59400.0,
+      "y1_mm": 25838.733925837605,
+      "x2_mm": 59400.0,
+      "y2_mm": 26653.739116730867,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-e3cf1dfd28fb",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -33.815,
+        9.066266074162394
+      ],
+      "scene_end": [
+        -33.815,
+        8.251260883269133
+      ]
+    },
+    {
+      "x1_mm": 121475.0,
+      "y1_mm": 38495.69391916856,
+      "x2_mm": 121475.0,
+      "y2_mm": 39963.73488971592,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-c05c3ad3f4ab",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        28.26,
+        -3.59069391916856
+      ],
+      "scene_end": [
+        28.26,
+        -5.058734889715917
+      ]
+    },
+    {
+      "x1_mm": 111800.0,
+      "y1_mm": 18453.73392773615,
+      "x2_mm": 111800.0,
+      "y2_mm": 19603.7339277266,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-87a953e6c041",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.585,
+        16.45126607226385
+      ],
+      "scene_end": [
+        18.585,
+        15.3012660722734
+      ]
+    },
+    {
+      "x1_mm": 111800.0,
+      "y1_mm": 34103.733927754,
+      "x2_mm": 111800.0,
+      "y2_mm": 36103.73392774491,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3ce6c894e5da",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.585,
+        0.8012660722459987
+      ],
+      "scene_end": [
+        18.585,
+        -1.1987339277449065
+      ]
+    },
+    {
+      "x1_mm": 111800.0,
+      "y1_mm": 37703.7339277592,
+      "x2_mm": 111800.0,
+      "y2_mm": 39603.73392775515,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-01a52095c941",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.585,
+        -2.7987339277591965
+      ],
+      "scene_end": [
+        18.585,
+        -4.698733927755151
+      ]
+    },
+    {
+      "x1_mm": 101800.0,
+      "y1_mm": 38403.73392773766,
+      "x2_mm": 101800.0,
+      "y2_mm": 39703.73392773161,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3452b35a8420",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        8.585,
+        -3.4987339277376597
+      ],
+      "scene_end": [
+        8.585,
+        -4.798733927731613
+      ]
+    },
+    {
+      "x1_mm": 68400.0,
+      "y1_mm": 29903.73392773047,
+      "x2_mm": 68400.0,
+      "y2_mm": 30903.73392773319,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ff3704f8a99a",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -24.815,
+        5.001266072269529
+      ],
+      "scene_end": [
+        -24.815,
+        4.001266072266811
+      ]
+    },
+    {
+      "x1_mm": 68400.0,
+      "y1_mm": 31103.73392773049,
+      "x2_mm": 68400.0,
+      "y2_mm": 32403.73392773049,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-7d735e62ce18",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -24.815,
+        3.801266072269511
+      ],
+      "scene_end": [
+        -24.815,
+        2.501266072269511
+      ]
+    },
+    {
+      "x1_mm": 84600.0,
+      "y1_mm": 38403.73392778609,
+      "x2_mm": 84600.0,
+      "y2_mm": 39653.73392773103,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-4244bdd54705",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -8.615,
+        -3.4987339277860885
+      ],
+      "scene_end": [
+        -8.615,
+        -4.748733927731031
+      ]
+    },
+    {
+      "x1_mm": 98950.0,
+      "y1_mm": 38403.73392772858,
+      "x2_mm": 98950.0,
+      "y2_mm": 39603.73392773301,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ae3939872596",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        5.735,
+        -3.498733927728579
+      ],
+      "scene_end": [
+        5.735,
+        -4.69873392773301
+      ]
+    },
+    {
+      "x1_mm": 87450.0,
+      "y1_mm": 38403.73392773941,
+      "x2_mm": 87450.0,
+      "y2_mm": 39603.73392773871,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-27780134a9b8",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -5.765,
+        -3.498733927739413
+      ],
+      "scene_end": [
+        -5.765,
+        -4.698733927738707
+      ]
+    },
+    {
+      "x1_mm": 115962.9774561879,
+      "y1_mm": 32500.0,
+      "x2_mm": 118612.9774561884,
+      "y2_mm": 32500.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ea0e75d173d9",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        22.7479774561879,
+        2.405
+      ],
+      "scene_end": [
+        25.397977456188396,
+        2.405
+      ]
+    },
+    {
+      "x1_mm": 76162.97226695168,
+      "y1_mm": 31350.0,
+      "x2_mm": 79012.97226695124,
+      "y2_mm": 31350.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0d0c0f3ff3a8",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -17.052027733048323,
+        3.555
+      ],
+      "scene_end": [
+        -14.202027733048759,
+        3.555
+      ]
+    },
+    {
+      "x1_mm": 107312.9774561873,
+      "y1_mm": 31350.0,
+      "x2_mm": 110262.9774561878,
+      "y2_mm": 31350.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-54fe283c195b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.097977456187305,
+        3.555
+      ],
+      "scene_end": [
+        17.0479774561878,
+        3.555
+      ]
+    },
+    {
+      "x1_mm": 78150.0,
+      "y1_mm": 30153.7339277317,
+      "x2_mm": 78150.0,
+      "y2_mm": 31253.73392773129,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a468b9a6bda8",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -15.065,
+        4.751266072268299
+      ],
+      "scene_end": [
+        -15.065,
+        3.6512660722687107
+      ]
+    },
+    {
+      "x1_mm": 108250.0,
+      "y1_mm": 30153.73392775498,
+      "x2_mm": 108250.0,
+      "y2_mm": 31253.73392775457,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ca9c3f1c818b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        15.035,
+        4.75126607224502
+      ],
+      "scene_end": [
+        15.035,
+        3.651266072245431
+      ]
+    },
+    {
+      "x1_mm": 67700.0,
+      "y1_mm": 26503.73392773078,
+      "x2_mm": 67700.0,
+      "y2_mm": 28803.73392773116,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a17ff8e58e60",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.515,
+        8.40126607226922
+      ],
+      "scene_end": [
+        -25.515,
+        6.101266072268841
+      ]
+    },
+    {
+      "x1_mm": 67700.0,
+      "y1_mm": 35703.73392773116,
+      "x2_mm": 67700.0,
+      "y2_mm": 37053.73392773116,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-362a5363c113",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.515,
+        -0.7987339277311621
+      ],
+      "scene_end": [
+        -25.515,
+        -2.148733927731162
+      ]
+    },
+    {
+      "x1_mm": 67700.0,
+      "y1_mm": 38353.73392773116,
+      "x2_mm": 67700.0,
+      "y2_mm": 39903.73392773122,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-c76bec36bf07",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.515,
+        -3.448733927731162
+      ],
+      "scene_end": [
+        -25.515,
+        -4.99873392773122
+      ]
+    },
+    {
+      "x1_mm": 74537.9722669191,
+      "y1_mm": 18550.0,
+      "x2_mm": 76662.97226690885,
+      "y2_mm": 18550.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ddb7e00200f4",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.677027733080905,
+        16.355
+      ],
+      "scene_end": [
+        -16.552027733091148,
+        16.355
+      ]
+    },
+    {
+      "x1_mm": 109762.9722669731,
+      "y1_mm": 18550.0,
+      "x2_mm": 111887.9722669283,
+      "y2_mm": 18550.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d80b595622c4",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        16.547972266973098,
+        16.355
+      ],
+      "scene_end": [
+        18.672972266928294,
+        16.355
+      ]
+    },
+    {
+      "x1_mm": 74537.9722669191,
+      "y1_mm": 19500.0,
+      "x2_mm": 76662.97226695146,
+      "y2_mm": 19500.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-9e4cfe9399b8",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.677027733080905,
+        15.405
+      ],
+      "scene_end": [
+        -16.55202773304854,
+        15.405
+      ]
+    },
+    {
+      "x1_mm": 109762.9722669519,
+      "y1_mm": 19500.0,
+      "x2_mm": 111887.9722669283,
+      "y2_mm": 19500.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a34edeff5e4e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        16.547972266951895,
+        15.405
+      ],
+      "scene_end": [
+        18.672972266928294,
+        15.405
+      ]
+    },
+    {
+      "x1_mm": 121633.6512001945,
+      "y1_mm": 19500.0,
+      "x2_mm": 126562.97226695158,
+      "y2_mm": 19500.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-17054c531188",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        28.418651200194493,
+        15.405
+      ],
+      "scene_end": [
+        33.34797226695157,
+        15.405
+      ]
+    },
+    {
+      "x1_mm": 58912.97230212628,
+      "y1_mm": 25900.0,
+      "x2_mm": 59438.39130210649,
+      "y2_mm": 25900.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f99f2ca61b14",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -34.30202769787372,
+        9.005
+      ],
+      "scene_end": [
+        -33.776608697893515,
+        9.005
+      ]
+    },
+    {
+      "x1_mm": 110262.9722669307,
+      "y1_mm": 46650.0,
+      "x2_mm": 111312.9722669435,
+      "y2_mm": 46650.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-dee8297ee4e5",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.047972266930692,
+        -11.745
+      ],
+      "scene_end": [
+        18.0979722669435,
+        -11.745
+      ]
+    },
+    {
+      "x1_mm": 118000.0,
+      "y1_mm": 30303.73392775376,
+      "x2_mm": 118000.0,
+      "y2_mm": 31303.73392775376,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2bd7632cb41e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        24.785,
+        4.601266072246239
+      ],
+      "scene_end": [
+        24.785,
+        3.6012660722462386
+      ]
+    },
+    {
+      "x1_mm": 118200.0,
+      "y1_mm": 18453.733927736146,
+      "x2_mm": 118200.0,
+      "y2_mm": 18903.739116731103,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-69847b909a01",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        24.985,
+        16.451266072263852
+      ],
+      "scene_end": [
+        24.985,
+        16.0012608832689
+      ]
+    },
+    {
+      "x1_mm": 118750.0,
+      "y1_mm": 18453.733927736146,
+      "x2_mm": 118750.0,
+      "y2_mm": 18903.739116731103,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-1be74393e7ee",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        25.535,
+        16.451266072263852
+      ],
+      "scene_end": [
+        25.535,
+        16.0012608832689
+      ]
+    },
+    {
+      "x1_mm": 111445.82930246991,
+      "y1_mm": 16850.0,
+      "x2_mm": 111895.82937277229,
+      "y2_mm": 16850.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0b8aed455da0",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.23082930246991,
+        18.055
+      ],
+      "scene_end": [
+        18.68082937277229,
+        18.055
+      ]
+    },
+    {
+      "x1_mm": 118163.1395045174,
+      "y1_mm": 16850.0,
+      "x2_mm": 118613.13957481978,
+      "y2_mm": 16850.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-06c473687966",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        24.9481395045174,
+        18.055
+      ],
+      "scene_end": [
+        25.398139574819783,
+        18.055
+      ]
+    },
+    {
+      "x1_mm": 78000.0,
+      "y1_mm": 26503.73392773114,
+      "x2_mm": 78000.0,
+      "y2_mm": 28703.73392773126,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-62df7eeae0a7",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -15.215,
+        8.401266072268859
+      ],
+      "scene_end": [
+        -15.215,
+        6.20126607226874
+      ]
+    },
+    {
+      "x1_mm": 67712.9722669631,
+      "y1_mm": 56900.0,
+      "x2_mm": 69362.97226701735,
+      "y2_mm": 56900.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-42990fac9089",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.5020277330369,
+        -21.995
+      ],
+      "scene_end": [
+        -23.85202773298265,
+        -21.995
+      ]
+    },
+    {
+      "x1_mm": 67712.9722669631,
+      "y1_mm": 56100.0,
+      "x2_mm": 68512.9722669411,
+      "y2_mm": 56100.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3bcc7d0bb4c6",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.5020277330369,
+        -21.195
+      ],
+      "scene_end": [
+        -24.7020277330589,
+        -21.195
+      ]
+    },
+    {
+      "x1_mm": 76550.0,
+      "y1_mm": 18453.73392773161,
+      "x2_mm": 76550.0,
+      "y2_mm": 19503.73392773149,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ed5441428e87",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -16.665,
+        16.45126607226839
+      ],
+      "scene_end": [
+        -16.665,
+        15.40126607226851
+      ]
+    },
+    {
+      "x1_mm": 117912.9774561878,
+      "y1_mm": 31200.0,
+      "x2_mm": 118612.9774561879,
+      "y2_mm": 31200.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-8e5d16b81fc0",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        24.6979774561878,
+        3.705
+      ],
+      "scene_end": [
+        25.397977456187903,
+        3.705
+      ]
+    },
+    {
+      "x1_mm": 67812.97226695112,
+      "y1_mm": 30000.0,
+      "x2_mm": 68512.97226695194,
+      "y2_mm": 30000.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0a98f045b531",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.402027733048875,
+        4.905
+      ],
+      "scene_end": [
+        -24.70202773304806,
+        4.905
+      ]
+    },
+    {
+      "x1_mm": 67812.97226695104,
+      "y1_mm": 32300.0,
+      "x2_mm": 68512.97226695238,
+      "y2_mm": 32300.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a1d8f05ca2ba",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.402027733048964,
+        2.605
+      ],
+      "scene_end": [
+        -24.702027733047625,
+        2.605
+      ]
+    },
+    {
+      "x1_mm": 109850.0,
+      "y1_mm": 18453.73392773661,
+      "x2_mm": 109850.0,
+      "y2_mm": 19503.73392773149,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3819d8534a0e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        16.635,
+        16.451266072263387
+      ],
+      "scene_end": [
+        16.635,
+        15.40126607226851
+      ]
+    },
+    {
+      "x1_mm": 77912.97226695178,
+      "y1_mm": 28600.0,
+      "x2_mm": 79012.97226695211,
+      "y2_mm": 28600.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-e33effc9bb7b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -15.30202773304822,
+        6.305
+      ],
+      "scene_end": [
+        -14.202027733047887,
+        6.305
+      ]
+    },
+    {
+      "x1_mm": 107412.9774561878,
+      "y1_mm": 28600.0,
+      "x2_mm": 108512.9774561872,
+      "y2_mm": 28600.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-b0d247b1f033",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.1979774561878,
+        6.305
+      ],
+      "scene_end": [
+        15.297977456187203,
+        6.305
+      ]
+    },
+    {
+      "x1_mm": 118513.1395045211,
+      "y1_mm": 15350.0,
+      "x2_mm": 118813.1395747539,
+      "y2_mm": 15350.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f7e00b582b5d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        25.298139504521096,
+        19.555
+      ],
+      "scene_end": [
+        25.598139574753905,
+        19.555
+      ]
+    },
+    {
+      "x1_mm": 74650.0,
+      "y1_mm": 18453.73392773103,
+      "x2_mm": 74650.0,
+      "y2_mm": 19603.73392773626,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-def01e08ef94",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.565,
+        16.451266072268968
+      ],
+      "scene_end": [
+        -18.565,
+        15.301266072263742
+      ]
+    },
+    {
+      "x1_mm": 70362.97226695226,
+      "y1_mm": 26650.0,
+      "x2_mm": 70912.9722669512,
+      "y2_mm": 26650.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ae74cedd7653",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -22.85202773304774,
+        8.255
+      ],
+      "scene_end": [
+        -22.302027733048803,
+        8.255
+      ]
+    },
+    {
+      "x1_mm": 75972.9722232915,
+      "y1_mm": 26650.0,
+      "x2_mm": 79112.97226695178,
+      "y2_mm": 26650.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-7176ecd5ec30",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -17.242027776708508,
+        8.255
+      ],
+      "scene_end": [
+        -14.10202773304822,
+        8.255
+      ]
+    },
+    {
+      "x1_mm": 115512.9774561872,
+      "y1_mm": 26650.0,
+      "x2_mm": 116062.9774561884,
+      "y2_mm": 26650.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2754b76d58c1",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        22.297977456187205,
+        8.255
+      ],
+      "scene_end": [
+        22.847977456188396,
+        8.255
+      ]
+    },
+    {
+      "x1_mm": 78250.0,
+      "y1_mm": 46153.73392772124,
+      "x2_mm": 78250.0,
+      "y2_mm": 47253.73392771903,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-90dcfa5914d6",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.965,
+        -11.248733927721238
+      ],
+      "scene_end": [
+        -14.965,
+        -12.348733927719033
+      ]
+    },
+    {
+      "x1_mm": 76250.0,
+      "y1_mm": 46153.73392772124,
+      "x2_mm": 76250.0,
+      "y2_mm": 47153.73392773102,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-93a2e402cbff",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -16.965,
+        -11.248733927721238
+      ],
+      "scene_end": [
+        -16.965,
+        -12.248733927731017
+      ]
+    },
+    {
+      "x1_mm": 110150.0,
+      "y1_mm": 46353.73392772183,
+      "x2_mm": 110150.0,
+      "y2_mm": 47253.73392773102,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-eb775257b1f4",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        16.935,
+        -11.448733927721827
+      ],
+      "scene_end": [
+        16.935,
+        -12.348733927731017
+      ]
+    },
+    {
+      "x1_mm": 67800.0,
+      "y1_mm": 28803.7339277365,
+      "x2_mm": 67800.0,
+      "y2_mm": 29903.73392773047,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-5554a9ebe945",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.415,
+        6.101266072263501
+      ],
+      "scene_end": [
+        -25.415,
+        5.001266072269529
+      ]
+    },
+    {
+      "x1_mm": 67800.0,
+      "y1_mm": 56003.73392774197,
+      "x2_mm": 67800.0,
+      "y2_mm": 57003.73392770669,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-df56b8f2e69b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.415,
+        -21.098733927741968
+      ],
+      "scene_end": [
+        -25.415,
+        -22.098733927706693
+      ]
+    },
+    {
+      "x1_mm": 67812.97226695104,
+      "y1_mm": 34000.0,
+      "x2_mm": 76162.97226695385,
+      "y2_mm": 34000.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-6809ea2f8986",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -25.402027733048964,
+        0.905
+      ],
+      "scene_end": [
+        -17.052027733046152,
+        0.905
+      ]
+    },
+    {
+      "x1_mm": 79050.0,
+      "y1_mm": 31103.73392765963,
+      "x2_mm": 79050.0,
+      "y2_mm": 31453.73392773276,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3cca58fd5432",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.165,
+        3.8012660723403715
+      ],
+      "scene_end": [
+        -14.165,
+        3.451266072267241
+      ]
+    },
+    {
+      "x1_mm": 107350.0,
+      "y1_mm": 31103.73392775921,
+      "x2_mm": 107350.0,
+      "y2_mm": 31453.73392775498,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-18853d929239",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.135,
+        3.801266072240789
+      ],
+      "scene_end": [
+        14.135,
+        3.45126607224502
+      ]
+    },
+    {
+      "x1_mm": 78975.0,
+      "y1_mm": 26503.73392773116,
+      "x2_mm": 78975.0,
+      "y2_mm": 30503.73392765963,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-02467cfc69f1",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.24,
+        8.401266072268841
+      ],
+      "scene_end": [
+        -14.24,
+        4.401266072340372
+      ]
+    },
+    {
+      "x1_mm": 107425.0,
+      "y1_mm": 26503.7339277554,
+      "x2_mm": 107425.0,
+      "y2_mm": 30503.73392775921,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-b2d1d17d6e97",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.21,
+        8.401266072244601
+      ],
+      "scene_end": [
+        14.21,
+        4.401266072240789
+      ]
+    },
+    {
+      "x1_mm": 121500.0,
+      "y1_mm": 29675.830148750894,
+      "x2_mm": 121500.0,
+      "y2_mm": 36795.7020689587,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-76acb83d42ca",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        28.285,
+        5.229169851249106
+      ],
+      "scene_end": [
+        28.285,
+        -1.8907020689587006
+      ]
+    },
+    {
+      "x1_mm": 58042.97230203652,
+      "y1_mm": 27050.0,
+      "x2_mm": 59362.972266951576,
+      "y2_mm": 27050.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-55e5de75dd39",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.17202769796348,
+        7.855
+      ],
+      "scene_end": [
+        -33.85202773304842,
+        7.855
+      ]
+    },
+    {
+      "x1_mm": 59862.97226695158,
+      "y1_mm": 27050.0,
+      "x2_mm": 63812.80080741383,
+      "y2_mm": 27050.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-1485c4d70724",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -33.352027733048416,
+        7.855
+      ],
+      "scene_end": [
+        -29.402199192586174,
+        7.855
+      ]
+    },
+    {
+      "x1_mm": 58042.97230203652,
+      "y1_mm": 35375.0,
+      "x2_mm": 65012.80081107637,
+      "y2_mm": 35375.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "door_gap_closed_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-58af2b4c94da",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -35.17202769796348,
+        -0.47
+      ],
+      "scene_end": [
+        -28.20219918892363,
+        -0.47
+      ]
+    },
+    {
+      "x1_mm": 63100.0,
+      "y1_mm": 39835.91997474373,
+      "x2_mm": 63100.0,
+      "y2_mm": 42003.55058772164,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-50f68898a649",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -30.115,
+        -4.9309199747437304
+      ],
+      "scene_end": [
+        -30.115,
+        -7.0985505877216415
+      ]
+    },
+    {
+      "x1_mm": 74511.96317960338,
+      "y1_mm": 46700.0,
+      "x2_mm": 76162.97044401604,
+      "y2_mm": 46700.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-05c17d147579",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.703036820396623,
+        -11.795
+      ],
+      "scene_end": [
+        -17.052029555983957,
+        -11.795
+      ]
+    },
+    {
+      "x1_mm": 111312.9722669435,
+      "y1_mm": 46700.0,
+      "x2_mm": 112362.96508233844,
+      "y2_mm": 46700.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a7e2bfee0002",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.0979722669435,
+        -11.795
+      ],
+      "scene_end": [
+        19.147965082338445,
+        -11.795
+      ]
+    },
+    {
+      "x1_mm": 101912.88057165798,
+      "y1_mm": 39800.0,
+      "x2_mm": 103752.87137287947,
+      "y2_mm": 39800.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-afb43e2bac80",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        8.697880571657981,
+        -4.895
+      ],
+      "scene_end": [
+        10.537871372879469,
+        -4.895
+      ]
+    },
+    {
+      "x1_mm": 101912.97226695156,
+      "y1_mm": 26700.0,
+      "x2_mm": 103762.87137287935,
+      "y2_mm": 26700.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-887e59195b5c",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        8.697972266951561,
+        8.205
+      ],
+      "scene_end": [
+        10.547871372879351,
+        8.205
+      ]
+    },
+    {
+      "x1_mm": 78362.97226694172,
+      "y1_mm": 47275.0,
+      "x2_mm": 78912.97227194527,
+      "y2_mm": 47275.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-80c2539a9d76",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.852027733058275,
+        -12.37
+      ],
+      "scene_end": [
+        -14.30202772805473,
+        -12.37
+      ]
+    },
+    {
+      "x1_mm": 78800.0,
+      "y1_mm": 42203.70338155895,
+      "x2_mm": 78800.0,
+      "y2_mm": 47173.77071333223,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-799b53c31484",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.415,
+        -7.298703381558953
+      ],
+      "scene_end": [
+        -14.415,
+        -12.268770713332232
+      ]
+    },
+    {
+      "x1_mm": 76500.0,
+      "y1_mm": 42203.703381498584,
+      "x2_mm": 76500.0,
+      "y2_mm": 46153.73301661533,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2f8ce84b5b7b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -16.715,
+        -7.298703381498584
+      ],
+      "scene_end": [
+        -16.715,
+        -11.248733016615333
+      ]
+    },
+    {
+      "x1_mm": 74200.0,
+      "y1_mm": 42403.73303953279,
+      "x2_mm": 74200.0,
+      "y2_mm": 46403.88749957812,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-76256816aa9a",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -19.015,
+        -7.498733039532788
+      ],
+      "scene_end": [
+        -19.015,
+        -11.498887499578123
+      ]
+    },
+    {
+      "x1_mm": 121325.0,
+      "y1_mm": 42003.67165855911,
+      "x2_mm": 121325.0,
+      "y2_mm": 46803.518974910425,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-7e44790d7ded",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        28.11,
+        -7.098671658559113
+      ],
+      "scene_end": [
+        28.11,
+        -11.898518974910425
+      ]
+    },
+    {
+      "x1_mm": 123817.73505740357,
+      "y1_mm": 62600.0,
+      "x2_mm": 127232.9723019459,
+      "y2_mm": 62600.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-37764ae3f407",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        30.602735057403567,
+        -27.695
+      ],
+      "scene_end": [
+        34.0179723019459,
+        -27.695
+      ]
+    },
+    {
+      "x1_mm": 123725.0,
+      "y1_mm": 39963.73430969107,
+      "x2_mm": 123725.0,
+      "y2_mm": 41963.734258712655,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-73a66986834b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        30.51,
+        -5.0587343096910695
+      ],
+      "scene_end": [
+        30.51,
+        -7.058734258712655
+      ]
+    },
+    {
+      "x1_mm": 123725.0,
+      "y1_mm": 46603.66775691842,
+      "x2_mm": 123725.0,
+      "y2_mm": 49303.73339326619,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ff11a356274e",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        30.51,
+        -11.698667756918418
+      ],
+      "scene_end": [
+        30.51,
+        -14.398733393266193
+      ]
+    },
+    {
+      "x1_mm": 115074.4510078711,
+      "y1_mm": 9900.0,
+      "x2_mm": 118112.97226695156,
+      "y2_mm": 9900.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-72d46a475b10",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        21.8594510078711,
+        25.005
+      ],
+      "scene_end": [
+        24.897972266951562,
+        25.005
+      ]
+    },
+    {
+      "x1_mm": 110452.9759679666,
+      "y1_mm": 26675.0,
+      "x2_mm": 112313.99279488694,
+      "y2_mm": 26675.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-d6cd61f675c0",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.2379759679666,
+        8.23
+      ],
+      "scene_end": [
+        19.098992794886943,
+        8.23
+      ]
+    },
+    {
+      "x1_mm": 113713.97010527634,
+      "y1_mm": 26675.0,
+      "x2_mm": 115512.97640799139,
+      "y2_mm": 26675.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-74f4f5bd2d3f",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        20.498970105276342,
+        8.23
+      ],
+      "scene_end": [
+        22.29797640799139,
+        8.23
+      ]
+    },
+    {
+      "x1_mm": 106863.04682864326,
+      "y1_mm": 44675.0,
+      "x2_mm": 107902.9722669502,
+      "y2_mm": 44675.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-425c67c95b9b",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        13.648046828643258,
+        -9.77
+      ],
+      "scene_end": [
+        14.687972266950194,
+        -9.77
+      ]
+    },
+    {
+      "x1_mm": 106862.98728394292,
+      "y1_mm": 47325.0,
+      "x2_mm": 107902.91272224985,
+      "y2_mm": 47325.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-189424b18fef",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        13.647987283942916,
+        -12.42
+      ],
+      "scene_end": [
+        14.68791272224985,
+        -12.42
+      ]
+    },
+    {
+      "x1_mm": 121525.0,
+      "y1_mm": 17833.9171036736,
+      "x2_mm": 121525.0,
+      "y2_mm": 24905.709609279762,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "door_gap_closed_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-04d74b4e2164",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        28.31,
+        17.0710828963264
+      ],
+      "scene_end": [
+        28.31,
+        9.999290390720239
+      ]
+    },
+    {
+      "x1_mm": 107500.0,
+      "y1_mm": 30503.73392766025,
+      "x2_mm": 107500.0,
+      "y2_mm": 31103.73392766025,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-aac37c5b6d14",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.285,
+        4.401266072339749
+      ],
+      "scene_end": [
+        14.285,
+        3.8012660723397493
+      ]
+    },
+    {
+      "x1_mm": 78950.0,
+      "y1_mm": 30503.73392766025,
+      "x2_mm": 78950.0,
+      "y2_mm": 31103.73392766025,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-71e35a0587a0",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.265,
+        4.401266072339749
+      ],
+      "scene_end": [
+        -14.265,
+        3.8012660723397493
+      ]
+    },
+    {
+      "x1_mm": 74737.97226692911,
+      "y1_mm": 19050.0,
+      "x2_mm": 76062.97226695146,
+      "y2_mm": 19050.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-6d1f830baedd",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -18.47702773307089,
+        15.855
+      ],
+      "scene_end": [
+        -17.15202773304854,
+        15.855
+      ]
+    },
+    {
+      "x1_mm": 110362.9722669519,
+      "y1_mm": 19050.0,
+      "x2_mm": 111687.9722669743,
+      "y2_mm": 19050.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-27b6f69db36f",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.147972266951896,
+        15.855
+      ],
+      "scene_end": [
+        18.472972266974306,
+        15.855
+      ]
+    },
+    {
+      "x1_mm": 68512.9722669411,
+      "y1_mm": 56125.0,
+      "x2_mm": 69112.9722669411,
+      "y2_mm": 56125.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-71522613ea54",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -24.7020277330589,
+        -21.22
+      ],
+      "scene_end": [
+        -24.1020277330589,
+        -21.22
+      ]
+    },
+    {
+      "x1_mm": 59862.97226695158,
+      "y1_mm": 26550.0,
+      "x2_mm": 63812.80080741383,
+      "y2_mm": 26550.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-8bfbbb196c58",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -33.352027733048416,
+        8.355
+      ],
+      "scene_end": [
+        -29.402199192586174,
+        8.355
+      ]
+    },
+    {
+      "x1_mm": 112175.0,
+      "y1_mm": 11443.739082281889,
+      "x2_mm": 112175.0,
+      "y2_mm": 14193.72867032007,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-6700487c93b5",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.96,
+        23.46126091771811
+      ],
+      "scene_end": [
+        18.96,
+        20.71127132967993
+      ]
+    },
+    {
+      "x1_mm": 113474.45100787161,
+      "y1_mm": 11550.0,
+      "x2_mm": 114874.4510078702,
+      "y2_mm": 11550.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-56e145d26a66",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        20.25945100787161,
+        23.355
+      ],
+      "scene_end": [
+        21.6594510078702,
+        23.355
+      ]
+    },
+    {
+      "x1_mm": 119697.1141165433,
+      "y1_mm": 53000.0,
+      "x2_mm": 123646.94265700554,
+      "y2_mm": 53000.0,
+      "source_layer": "S-S.WALL 墙（新建）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-eafa086844fa",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        26.482114116543293,
+        -18.095
+      ],
+      "scene_end": [
+        30.431942657005536,
+        -18.095
+      ]
+    },
+    {
+      "x1_mm": 84662.97226695565,
+      "y1_mm": 39600.0,
+      "x2_mm": 87362.97226691025,
+      "y2_mm": 39600.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-21723d2c9507",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -8.55202773304435,
+        -4.695
+      ],
+      "scene_end": [
+        -5.852027733089751,
+        -4.695
+      ]
+    },
+    {
+      "x1_mm": 110250.0,
+      "y1_mm": 46153.73392772183,
+      "x2_mm": 110250.0,
+      "y2_mm": 46553.73392772526,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-b8eaca18a40a",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.035,
+        -11.248733927721828
+      ],
+      "scene_end": [
+        17.035,
+        -11.648733927725262
+      ]
+    },
+    {
+      "x1_mm": 107400.0,
+      "y1_mm": 28703.73392775425,
+      "x2_mm": 107400.0,
+      "y2_mm": 30153.73392775496,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-f266b6d5d37d",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.185,
+        6.201266072245751
+      ],
+      "scene_end": [
+        14.185,
+        4.751266072245039
+      ]
+    },
+    {
+      "x1_mm": 107412.9774561877,
+      "y1_mm": 37525.0,
+      "x2_mm": 107712.9774561888,
+      "y2_mm": 37525.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-6032df769070",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.197977456187699,
+        -2.62
+      ],
+      "scene_end": [
+        14.497977456188805,
+        -2.62
+      ]
+    },
+    {
+      "x1_mm": 118800.0,
+      "y1_mm": 32303.73392775444,
+      "x2_mm": 118800.0,
+      "y2_mm": 32653.73392775444,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-a9cce67f5fc3",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        25.585,
+        2.6012660722455583
+      ],
+      "scene_end": [
+        25.585,
+        2.2512660722455586
+      ]
+    },
+    {
+      "x1_mm": 116950.0,
+      "y1_mm": 26503.73392775496,
+      "x2_mm": 116950.0,
+      "y2_mm": 26803.73392775563,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-372fc15c293c",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        23.735,
+        8.401266072245038
+      ],
+      "scene_end": [
+        23.735,
+        8.10126607224437
+      ]
+    },
+    {
+      "x1_mm": 107412.9774561885,
+      "y1_mm": 33375.0,
+      "x2_mm": 107712.9774561882,
+      "y2_mm": 33375.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0bbf3913d9cb",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.197977456188498,
+        1.53
+      ],
+      "scene_end": [
+        14.497977456188194,
+        1.53
+      ]
+    },
+    {
+      "x1_mm": 107412.9774561883,
+      "y1_mm": 36125.0,
+      "x2_mm": 107712.9774561883,
+      "y2_mm": 36125.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-2dce3bd94a26",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.197977456188296,
+        -1.22
+      ],
+      "scene_end": [
+        14.497977456188295,
+        -1.22
+      ]
+    },
+    {
+      "x1_mm": 107412.9774561883,
+      "y1_mm": 34825.0,
+      "x2_mm": 107712.9774561883,
+      "y2_mm": 34825.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-dd261cfce258",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        14.197977456188296,
+        0.08
+      ],
+      "scene_end": [
+        14.497977456188295,
+        0.08
+      ]
+    },
+    {
+      "x1_mm": 79000.0,
+      "y1_mm": 28703.73392773127,
+      "x2_mm": 79000.0,
+      "y2_mm": 30153.73392773168,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-0af8cbe9e563",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -14.215,
+        6.201266072268729
+      ],
+      "scene_end": [
+        -14.215,
+        4.751266072268321
+      ]
+    },
+    {
+      "x1_mm": 69450.0,
+      "y1_mm": 26503.73392773168,
+      "x2_mm": 69450.0,
+      "y2_mm": 26803.73392772996,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-27cc5ad52b84",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -23.765,
+        8.40126607226832
+      ],
+      "scene_end": [
+        -23.765,
+        8.101266072270038
+      ]
+    },
+    {
+      "x1_mm": 84512.97226696752,
+      "y1_mm": 38400.0,
+      "x2_mm": 84912.97226695227,
+      "y2_mm": 38400.0,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-3361d8e6fedc",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        -8.702027733032475,
+        -3.495
+      ],
+      "scene_end": [
+        -8.302027733047726,
+        -3.495
+      ]
+    },
+    {
+      "x1_mm": 111300.0,
+      "y1_mm": 42003.73392774011,
+      "x2_mm": 111300.0,
+      "y2_mm": 46753.73392772544,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-ed684d040074",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        18.085,
+        -7.098733927740112
+      ],
+      "scene_end": [
+        18.085,
+        -11.848733927725442
+      ]
+    },
+    {
+      "x1_mm": 110450.0,
+      "y1_mm": 26503.73398234693,
+      "x2_mm": 110450.0,
+      "y2_mm": 26803.73392775498,
+      "source_layer": "S-S.WALL 墙（原有）",
+      "method": "normalized_wall_axis",
+      "topology_role": "wall_axis",
+      "id": "wall-inner-371ed06813cf",
+      "runtime_geometry": "single_vertical_plane",
+      "scene_start": [
+        17.235,
+        8.40126601765307
+      ],
+      "scene_end": [
+        17.235,
+        8.10126607224502
+      ]
+    }
+  ],
+  "doors": [],
+  "door_review_candidates": [],
+  "door_gap_closures": [
+    {
+      "orientation": "V",
+      "axis_mm": 67750.0,
+      "gap_start_mm": 32553.73392773117,
+      "gap_end_mm": 33653.73392773116,
+      "gap_width_mm": 1099.9999999999927,
+      "source_door_handles": [
+        "2D7930"
+      ],
+      "method": "CAD_door_evidence_closes_collinear_wall_gap"
+    },
+    {
+      "orientation": "V",
+      "axis_mm": 118650.0,
+      "gap_start_mm": 32303.7339277365,
+      "gap_end_mm": 33753.73392775444,
+      "gap_width_mm": 1450.0000000179389,
+      "source_door_handles": [
+        "17464F",
+        "17475A"
+      ],
+      "method": "CAD_door_evidence_closes_collinear_wall_gap"
+    },
+    {
+      "orientation": "H",
+      "axis_mm": 42100.0,
+      "gap_start_mm": 75212.58282905008,
+      "gap_end_mm": 76312.58282905012,
+      "gap_width_mm": 1100.0000000000437,
+      "source_door_handles": [
+        "170572"
+      ],
+      "method": "CAD_door_evidence_closes_collinear_wall_gap"
+    },
+    {
+      "orientation": "H",
+      "axis_mm": 42100.0,
+      "gap_start_mm": 77512.9722719527,
+      "gap_end_mm": 78613.39127194548,
+      "gap_width_mm": 1100.4189999927767,
+      "source_door_handles": [
+        "1704C6"
+      ],
+      "method": "CAD_door_evidence_closes_collinear_wall_gap"
+    },
+    {
+      "orientation": "H",
+      "axis_mm": 35375.0,
+      "gap_start_mm": 63212.8008074137,
+      "gap_end_mm": 64312.80081107637,
+      "gap_width_mm": 1100.0000036626661,
+      "source_door_handles": [
+        "170649"
+      ],
+      "method": "CAD_door_evidence_closes_collinear_wall_gap"
+    },
+    {
+      "orientation": "V",
+      "axis_mm": 121525.0,
+      "gap_start_mm": 19803.663268700708,
+      "gap_end_mm": 21053.66326870071,
+      "gap_width_mm": 1250.0000000000036,
+      "source_door_handles": [
+        "2E7661"
+      ],
+      "method": "CAD_door_evidence_closes_collinear_wall_gap"
+    }
+  ],
+  "labels": [
+    {
+      "text": "CEO办公室",
+      "x_mm": 114187.0627178165,
+      "y_mm": 5189.469063074153,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5492C",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        20.972062717816502,
+        29.71553093692585
+      ]
+    },
+    {
+      "text": "会议室",
+      "x_mm": 66681.00816491588,
+      "y_mm": 6747.004732400729,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "70823",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -26.53399183508412,
+        28.157995267599272
+      ]
+    },
+    {
+      "text": "观景露台",
+      "x_mm": 125263.756887707,
+      "y_mm": 6757.97841501754,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54687",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        32.048756887707,
+        28.14702158498246
+      ]
+    },
+    {
+      "text": "洽谈区",
+      "x_mm": 64337.52613884094,
+      "y_mm": 10076.35889449588,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DD6",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -28.877473861159057,
+        24.828641105504122
+      ]
+    },
+    {
+      "text": "洽谈区",
+      "x_mm": 70773.9571997341,
+      "y_mm": 10076.35889449615,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DE8",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -22.4410428002659,
+        24.82864110550385
+      ]
+    },
+    {
+      "text": "休息室",
+      "x_mm": 110100.3439645989,
+      "y_mm": 11081.3118920264,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5498F",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        16.8853439645989,
+        23.8236881079736
+      ]
+    },
+    {
+      "text": "过道",
+      "x_mm": 119821.5969603352,
+      "y_mm": 12527.7493359177,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5473F",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        26.6065969603352,
+        22.377250664082297
+      ]
+    },
+    {
+      "text": "卫生间",
+      "x_mm": 113335.7918779482,
+      "y_mm": 12566.46136136149,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "41B13A",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        20.1207918779482,
+        22.33853863863851
+      ]
+    },
+    {
+      "text": "淋浴",
+      "x_mm": 113845.2819281857,
+      "y_mm": 13573.31354419823,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "41B13C",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        20.630281928185692,
+        21.33168645580177
+      ]
+    },
+    {
+      "text": "办公室",
+      "x_mm": 116185.6403355981,
+      "y_mm": 13671.80811706459,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "549E3",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        22.9706403355981,
+        21.23319188293541
+      ]
+    },
+    {
+      "text": "阅读区",
+      "x_mm": 113799.179878361,
+      "y_mm": 17741.81853488193,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54878",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        20.584179878361,
+        17.16318146511807
+      ]
+    },
+    {
+      "text": "茶水区",
+      "x_mm": 123651.9123168221,
+      "y_mm": 18300.44574621,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "548AD",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        30.4369123168221,
+        16.60455425379
+      ]
+    },
+    {
+      "text": "讨论区",
+      "x_mm": 59647.94845003336,
+      "y_mm": 21416.07310163888,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54BA6",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -33.56705154996664,
+        13.488926898361118
+      ]
+    },
+    {
+      "text": "茶水区",
+      "x_mm": 63270.13557489582,
+      "y_mm": 21646.21994354128,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54BA5",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -29.94486442510418,
+        13.25878005645872
+      ]
+    },
+    {
+      "text": "互动娱乐区",
+      "x_mm": 73957.7391936783,
+      "y_mm": 21646.49857296764,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DE5",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -19.257260806321703,
+        13.258501427032359
+      ]
+    },
+    {
+      "text": "休息区",
+      "x_mm": 68849.65507229853,
+      "y_mm": 22207.65315809596,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "6FA28",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -24.365344927701475,
+        12.69734684190404
+      ]
+    },
+    {
+      "text": "备用间（非储藏功能）",
+      "x_mm": 76587.41631398913,
+      "y_mm": 22295.13959758524,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DE3",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -16.62758368601087,
+        12.60986040241476
+      ]
+    },
+    {
+      "text": "展示区",
+      "x_mm": 107062.0927627327,
+      "y_mm": 22909.00332135806,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5461D",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        13.847092762732704,
+        11.995996678641939
+      ]
+    },
+    {
+      "text": "高管会议室(18人)",
+      "x_mm": 122072.6288265386,
+      "y_mm": 23865.28464092839,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5605D",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        28.857628826538594,
+        11.03971535907161
+      ]
+    },
+    {
+      "text": "女卫生间",
+      "x_mm": 75811.90168990329,
+      "y_mm": 29172.78901077007,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "372DCB",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -17.403098310096713,
+        5.73221098922993
+      ]
+    },
+    {
+      "text": "女卫生间",
+      "x_mm": 110524.1961692044,
+      "y_mm": 29372.37871293343,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "372DC3",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        17.309196169204398,
+        5.532621287066569
+      ]
+    },
+    {
+      "text": "弱电间",
+      "x_mm": 69004.02298945317,
+      "y_mm": 29565.47571691367,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "2D854A",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -24.210977010546834,
+        5.339524283086332
+      ]
+    },
+    {
+      "text": "财务办公室",
+      "x_mm": 63136.69166247415,
+      "y_mm": 31478.06225338538,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54D91",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -30.07830833752585,
+        3.4269377466146214
+      ]
+    },
+    {
+      "text": "男卫生间",
+      "x_mm": 73487.62120820051,
+      "y_mm": 31655.88661245368,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "372DC7",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -19.72737879179949,
+        3.2491133875463203
+      ]
+    },
+    {
+      "text": "男卫生间",
+      "x_mm": 111894.7060212537,
+      "y_mm": 31818.34488757979,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "372DBF",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        18.679706021253704,
+        3.0866551124202086
+      ]
+    },
+    {
+      "text": "清洁间",
+      "x_mm": 117137.4644057816,
+      "y_mm": 32939.90128623278,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "174AB6",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        23.922464405781604,
+        1.96509871376722
+      ]
+    },
+    {
+      "text": "电梯厅",
+      "x_mm": 81014.86307384602,
+      "y_mm": 34042.93545939966,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "59ADC",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -12.20013692615398,
+        0.8620645406003387
+      ]
+    },
+    {
+      "text": "电梯厅",
+      "x_mm": 104463.0410948816,
+      "y_mm": 34042.93545939966,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "59AE4",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        11.248041094881598,
+        0.8620645406003387
+      ]
+    },
+    {
+      "text": "财务档案室",
+      "x_mm": 63225.42957053574,
+      "y_mm": 37346.38492530753,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DCA",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -29.989570429464255,
+        -2.4413849253075313
+      ]
+    },
+    {
+      "text": "大会议室(56人)",
+      "x_mm": 123015.6423764391,
+      "y_mm": 38338.89769671424,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54327",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        29.800642376439093,
+        -3.433897696714237
+      ]
+    },
+    {
+      "text": "高管办公室",
+      "x_mm": 125108.9610523066,
+      "y_mm": 42675.12556041061,
+      "rotation_rad": 2.3285013509509507e-12,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5442C",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        31.893961052306594,
+        -7.770125560410611
+      ]
+    },
+    {
+      "text": "高管办公室2",
+      "x_mm": 125108.9610523066,
+      "y_mm": 42675.12556041061,
+      "rotation_rad": 2.3285013509509507e-12,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5442E",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        31.893961052306594,
+        -7.770125560410611
+      ]
+    },
+    {
+      "text": "沙龙/接待/休息",
+      "x_mm": 84236.07378214585,
+      "y_mm": 42819.21155472851,
+      "rotation_rad": 6.2831852983237075,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "423ECF",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -8.978926217854154,
+        -7.914211554728507
+      ]
+    },
+    {
+      "text": "休闲区",
+      "x_mm": 89863.94351904966,
+      "y_mm": 43056.83898956637,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "423ECE",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -3.351056480950341,
+        -8.151838989566372
+      ]
+    },
+    {
+      "text": "茶水区",
+      "x_mm": 112337.3680594479,
+      "y_mm": 43985.68796598708,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5459D",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        19.122368059447894,
+        -9.080687965987083
+      ]
+    },
+    {
+      "text": "茶水区",
+      "x_mm": 63230.71328848151,
+      "y_mm": 44148.39150598838,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54B94",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -29.984286711518493,
+        -9.24339150598838
+      ]
+    },
+    {
+      "text": "库房",
+      "x_mm": 75035.31193516792,
+      "y_mm": 44353.47793959087,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54CBF",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -18.17968806483208,
+        -9.44847793959087
+      ]
+    },
+    {
+      "text": "库房",
+      "x_mm": 77265.81193516792,
+      "y_mm": 44353.47793959087,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54D32",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -15.94918806483208,
+        -9.44847793959087
+      ]
+    },
+    {
+      "text": "水吧",
+      "x_mm": 80195.74504674498,
+      "y_mm": 44514.25540398049,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54A07",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -13.019254953255018,
+        -9.60925540398049
+      ]
+    },
+    {
+      "text": "休闲区",
+      "x_mm": 96959.3053467402,
+      "y_mm": 44839.28901564473,
+      "rotation_rad": 6.2831852983237075,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54AF4",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        3.744305346740206,
+        -9.934289015644731
+      ]
+    },
+    {
+      "text": "休息区",
+      "x_mm": 68849.65507229853,
+      "y_mm": 44863.14451754658,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "599D5",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -24.365344927701475,
+        -9.958144517546577
+      ]
+    },
+    {
+      "text": "小会议室",
+      "x_mm": 59976.69340367992,
+      "y_mm": 45345.72370021668,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54B27",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -33.23830659632008,
+        -10.44072370021668
+      ]
+    },
+    {
+      "text": "高管办公室",
+      "x_mm": 125108.9610523066,
+      "y_mm": 50114.24945999059,
+      "rotation_rad": 2.3285013509509507e-12,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54347",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        31.893961052306594,
+        -15.209249459990591
+      ]
+    },
+    {
+      "text": "高管办公室1",
+      "x_mm": 125108.9610523066,
+      "y_mm": 50114.24945999059,
+      "rotation_rad": 2.3285013509509507e-12,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "543F4",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        31.893961052306594,
+        -15.209249459990591
+      ]
+    },
+    {
+      "text": "备用间（非储藏功能）",
+      "x_mm": 125993.5305014203,
+      "y_mm": 55511.10888869426,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54432",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        32.778530501420306,
+        -20.60610888869426
+      ]
+    },
+    {
+      "text": "洽谈区",
+      "x_mm": 115082.428692748,
+      "y_mm": 56102.05727377912,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "544F3",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        21.867428692748,
+        -21.197057273779123
+      ]
+    },
+    {
+      "text": "洽谈区",
+      "x_mm": 64143.92189483477,
+      "y_mm": 56301.015496605,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DCC",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -29.07107810516523,
+        -21.396015496605003
+      ]
+    },
+    {
+      "text": "洽谈区",
+      "x_mm": 70984.36605103772,
+      "y_mm": 56301.015496605,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DCD",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -22.23063394896228,
+        -21.396015496605003
+      ]
+    },
+    {
+      "text": "会议室",
+      "x_mm": 66680.96742719148,
+      "y_mm": 60016.37551997433,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54DC8",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        -26.534032572808517,
+        -25.11137551997433
+      ]
+    },
+    {
+      "text": "中会议室(10人)",
+      "x_mm": 125999.9084329674,
+      "y_mm": 61942.47322843265,
+      "rotation_rad": 2.3285013509509507e-12,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "543F6",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        32.78490843296739,
+        -27.037473228432653
+      ]
+    },
+    {
+      "text": "备用间（非储藏功能）",
+      "x_mm": 126987.4310984266,
+      "y_mm": 63640.07103397622,
+      "rotation_rad": 2.3285013509509507e-12,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5455E",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        33.77243109842661,
+        -28.735071033976222
+      ]
+    },
+    {
+      "text": "洽谈室",
+      "x_mm": 118996.2500265363,
+      "y_mm": 65933.1861503587,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "544D1",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        25.781250026536306,
+        -31.0281861503587
+      ]
+    },
+    {
+      "text": "高管办公室3",
+      "x_mm": 110681.7769521374,
+      "y_mm": 66114.28720910026,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "5444E",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        17.466776952137398,
+        -31.209287209100264
+      ]
+    },
+    {
+      "text": "高管办公室4",
+      "x_mm": 124430.8342484319,
+      "y_mm": 66114.28720910026,
+      "rotation_rad": 0.0,
+      "source_layer": "W-TEXT 房间名",
+      "source_handle": "54473",
+      "source_mapping": "model_space",
+      "viewport_handle": null,
+      "scene": [
+        31.2158342484319,
+        -31.209287209100264
+      ]
+    }
+  ],
+  "excluded_labels": [
+    {
+      "text": "楼板结构加固",
+      "handle": "54DCF",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "消防联动，断电自动开启",
+      "handle": "54DDE",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "消防联动，断电自动开启",
+      "handle": "54DE0",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "消防联动，断电自动开启",
+      "handle": "8965F",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "消防联动，断电自动开启",
+      "handle": "896A8",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "加压井",
+      "handle": "2D8378",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "加压井",
+      "handle": "2D8379",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "空调风井",
+      "handle": "2D8399",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排烟井",
+      "handle": "2D839E",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "空调风井",
+      "handle": "2D842E",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "水暖井",
+      "handle": "2D843D",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "加压井",
+      "handle": "2D84ED",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "加压井",
+      "handle": "2D84EE",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "空调风井",
+      "handle": "2D850C",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排烟井",
+      "handle": "2D8511",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排风井",
+      "handle": "2D8551",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排烟井",
+      "handle": "2D8552",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "空调水管井",
+      "handle": "2D8553",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排气井",
+      "handle": "2D8564",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "空调风井",
+      "handle": "2D8595",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "水暖井",
+      "handle": "2D85A4",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排烟井",
+      "handle": "2D8635",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排烟井",
+      "handle": "2D863B",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "交换机房",
+      "handle": "2D8646",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排风井",
+      "handle": "2D8647",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排风井",
+      "handle": "2D864E",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排风井",
+      "handle": "2D8656",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排风井",
+      "handle": "2D8673",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "排烟井",
+      "handle": "2D867B",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "冷媒井",
+      "handle": "2D8726",
+      "reason": "technical_or_instruction_annotation"
+    },
+    {
+      "text": "此处为空腔",
+      "handle": "3B80F2",
+      "reason": "technical_or_instruction_annotation"
+    }
+  ],
+  "cameras": [
+    {
+      "id": "5F-1JK1",
+      "x_mm": 59515.68944767633,
+      "y_mm": 68238.91562087224,
+      "rotation_rad": 2.356194490192345,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622CA",
+      "id_text_handle": "2FE37",
+      "label_to_symbol_distance_mm": 434.9537953795107,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -33.699310552323674,
+        -33.33391562087224
+      ]
+    },
+    {
+      "id": "5F-1JK2",
+      "x_mm": 76517.31150162674,
+      "y_mm": 68210.63180278035,
+      "rotation_rad": 3.9269908169872414,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622CD",
+      "id_text_handle": "2FE38",
+      "label_to_symbol_distance_mm": 922.3757911955129,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -16.69768849837326,
+        -33.30563180278035
+      ]
+    },
+    {
+      "id": "5F-1JK3",
+      "x_mm": 69225.77129207924,
+      "y_mm": 64144.89730283538,
+      "rotation_rad": 3.9431985718003992,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "6683E",
+      "id_text_handle": "2FE39",
+      "label_to_symbol_distance_mm": 655.233789561855,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -23.98922870792076,
+        -29.23989730283538
+      ]
+    },
+    {
+      "id": "5F-1JK4",
+      "x_mm": 59658.659445748315,
+      "y_mm": 47336.43334411358,
+      "rotation_rad": 3.9269908169872414,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622D0",
+      "id_text_handle": "2FE3A",
+      "label_to_symbol_distance_mm": 760.3687324684017,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -33.55634055425168,
+        -12.431433344113582
+      ]
+    },
+    {
+      "id": "5F-1JK5",
+      "x_mm": 76371.67537149572,
+      "y_mm": 47516.51609811383,
+      "rotation_rad": 2.357172413098307,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622D3",
+      "id_text_handle": "2FE3B",
+      "label_to_symbol_distance_mm": 628.8186347036316,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -16.843324628504284,
+        -12.611516098113832
+      ]
+    },
+    {
+      "id": "5F-1JK6",
+      "x_mm": 65548.25243449153,
+      "y_mm": 46538.88046997183,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD81",
+      "id_text_handle": "2FE3C",
+      "label_to_symbol_distance_mm": 801.6778208679585,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -27.66674756550847,
+        -11.633880469971832
+      ]
+    },
+    {
+      "id": "5F-1JK7",
+      "x_mm": 74064.70774057263,
+      "y_mm": 46526.11609242325,
+      "rotation_rad": 3.927968739893207,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD7E",
+      "id_text_handle": "2FE3D",
+      "label_to_symbol_distance_mm": 830.9603232541991,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -19.15029225942737,
+        -11.621116092423254
+      ]
+    },
+    {
+      "id": "5F-1JK8",
+      "x_mm": 58430.134604511724,
+      "y_mm": 42424.02515023008,
+      "rotation_rad": 0.8016059182106062,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "6683F",
+      "id_text_handle": "2FE3E",
+      "label_to_symbol_distance_mm": 657.0798385387368,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -34.784865395488275,
+        -7.519025150230082
+      ]
+    },
+    {
+      "id": "5F-1JK9",
+      "x_mm": 64278.045922469726,
+      "y_mm": 42344.22211860171,
+      "rotation_rad": 5.497787143782138,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDA5",
+      "id_text_handle": "2FE3F",
+      "label_to_symbol_distance_mm": 242.02515204726785,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -28.936954077530274,
+        -7.4392221186017125
+      ]
+    },
+    {
+      "id": "5F-1JK10",
+      "x_mm": 63523.60632924072,
+      "y_mm": 41018.18253060155,
+      "rotation_rad": 0.0,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD42",
+      "id_text_handle": "2FE40",
+      "label_to_symbol_distance_mm": 661.5714782237154,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -29.69139367075928,
+        -6.113182530601552
+      ]
+    },
+    {
+      "id": "5F-2JK11",
+      "x_mm": 66418.12078389231,
+      "y_mm": 39513.3442663625,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD72",
+      "id_text_handle": "2FE41",
+      "label_to_symbol_distance_mm": 106.53130378370356,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -26.796879216107687,
+        -4.6083442663625025
+      ]
+    },
+    {
+      "id": "5F-2JK12",
+      "x_mm": 68893.82386920124,
+      "y_mm": 39320.14249413648,
+      "rotation_rad": 2.356194490192345,
+      "symbol_type": "$equip$00002731",
+      "symbol_handle": "2FD32",
+      "id_text_handle": "2FE42",
+      "label_to_symbol_distance_mm": 491.7382589032697,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -24.32117613079876,
+        -4.415142494136482
+      ]
+    },
+    {
+      "id": "5F-1JK13",
+      "x_mm": 76325.79964977264,
+      "y_mm": 42347.81583132295,
+      "rotation_rad": 5.497787143782138,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDA2",
+      "id_text_handle": "2FE43",
+      "label_to_symbol_distance_mm": 950.0222131601923,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -16.88920035022736,
+        -7.44281583132295
+      ]
+    },
+    {
+      "id": "5F-1JK14",
+      "x_mm": 78626.18909267563,
+      "y_mm": 42347.78528508452,
+      "rotation_rad": 5.497787143782138,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDD3",
+      "id_text_handle": "2FE44",
+      "label_to_symbol_distance_mm": 976.1901429338151,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -14.588810907324369,
+        -7.442785285084523
+      ]
+    },
+    {
+      "id": "5F-1JK15",
+      "x_mm": 82302.86757940933,
+      "y_mm": 47146.22034336769,
+      "rotation_rad": 2.356194490192347,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD5D",
+      "id_text_handle": "2FE45",
+      "label_to_symbol_distance_mm": 1182.524817000307,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -10.912132420590671,
+        -12.241220343367692
+      ]
+    },
+    {
+      "id": "5F-1JK16",
+      "x_mm": 82334.23119453841,
+      "y_mm": 47146.22034336769,
+      "rotation_rad": 3.9269908169872414,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD9F",
+      "id_text_handle": "2FE46",
+      "label_to_symbol_distance_mm": 606.1460941031634,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -10.880768805461587,
+        -12.241220343367692
+      ]
+    },
+    {
+      "id": "5F-2JK17",
+      "x_mm": 81088.50399347334,
+      "y_mm": 39514.53283647637,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD54",
+      "id_text_handle": "2FE47",
+      "label_to_symbol_distance_mm": 533.1554679078512,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -12.126496006526665,
+        -4.60953283647637
+      ]
+    },
+    {
+      "id": "5F-1JK18",
+      "x_mm": 93050.92418398563,
+      "y_mm": 46292.87706892521,
+      "rotation_rad": 3.9269908169872414,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD60",
+      "id_text_handle": "2FE48",
+      "label_to_symbol_distance_mm": 1255.4779887038906,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -0.16407581601437415,
+        -11.387877068925212
+      ]
+    },
+    {
+      "id": "5F-1JK19",
+      "x_mm": 93355.49128777263,
+      "y_mm": 42373.89344950489,
+      "rotation_rad": 0.7853981633974483,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FE20",
+      "id_text_handle": "2FE49",
+      "label_to_symbol_distance_mm": 330.4745905314043,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        0.14049128777263103,
+        -7.468893449504889
+      ]
+    },
+    {
+      "id": "5F-1JK20",
+      "x_mm": 101394.93012316932,
+      "y_mm": 40217.63426073015,
+      "rotation_rad": 5.497787143782138,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD5A",
+      "id_text_handle": "2FE4A",
+      "label_to_symbol_distance_mm": 1304.6742685972172,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        8.179930123169324,
+        -5.312634260730149
+      ]
+    },
+    {
+      "id": "5F-1JK21",
+      "x_mm": 101838.24600661863,
+      "y_mm": 42246.16163028104,
+      "rotation_rad": 0.7853981633974483,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD4E",
+      "id_text_handle": "2FE4B",
+      "label_to_symbol_distance_mm": 511.2526408282144,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        8.623246006618633,
+        -7.341161630281044
+      ]
+    },
+    {
+      "id": "5F-2JK22",
+      "x_mm": 68074.34977752104,
+      "y_mm": 36415.13784411136,
+      "rotation_rad": 2.356194490192345,
+      "symbol_type": "$equip$00002731",
+      "symbol_handle": "2FD3A",
+      "id_text_handle": "2FE4C",
+      "label_to_symbol_distance_mm": 423.00658817477824,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -25.140650222478957,
+        -1.5101378441113629
+      ]
+    },
+    {
+      "id": "5F-2JK23",
+      "x_mm": 59123.60616806464,
+      "y_mm": 25388.122378778673,
+      "rotation_rad": 0.0,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD57",
+      "id_text_handle": "2FE4D",
+      "label_to_symbol_distance_mm": 513.3952209985302,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -34.09139383193536,
+        9.516877621221328
+      ]
+    },
+    {
+      "id": "5F-2JK24",
+      "x_mm": 57512.97230203613,
+      "y_mm": 23828.73651584577,
+      "rotation_rad": 0.0,
+      "symbol_type": "A$C38461f31",
+      "symbol_handle": "2E8DB",
+      "id_text_handle": "2FE4E",
+      "label_to_symbol_distance_mm": 665.2114517982737,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 67.02769796387291,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -35.70202769796387,
+        11.07626348415423
+      ]
+    },
+    {
+      "id": "5F-2JK25",
+      "x_mm": 64278.05297982032,
+      "y_mm": 19944.46608564307,
+      "rotation_rad": 5.497787143782138,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDAB",
+      "id_text_handle": "2FE4F",
+      "label_to_symbol_distance_mm": 1154.5570849358603,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -28.93694702017968,
+        14.96053391435693
+      ]
+    },
+    {
+      "id": "5F-2JK26",
+      "x_mm": 65407.28643664843,
+      "y_mm": 19553.89153206747,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD8A",
+      "id_text_handle": "2FE50",
+      "label_to_symbol_distance_mm": 568.0906365369599,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -27.807713563351573,
+        15.351108467932528
+      ]
+    },
+    {
+      "id": "5F-2JK27",
+      "x_mm": 59464.89810278584,
+      "y_mm": 18521.83664818597,
+      "rotation_rad": 2.356194490192347,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622E2",
+      "id_text_handle": "2FE51",
+      "label_to_symbol_distance_mm": 660.4188790472555,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -33.75010189721416,
+        16.38316335181403
+      ]
+    },
+    {
+      "id": "5F-2JK28",
+      "x_mm": 73695.03047747293,
+      "y_mm": 20084.780964722668,
+      "rotation_rad": 5.497787143782138,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD63",
+      "id_text_handle": "2FE52",
+      "label_to_symbol_distance_mm": 1341.413258613383,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -19.51996952252707,
+        14.820219035277333
+      ]
+    },
+    {
+      "id": "5F-2JK29",
+      "x_mm": 74318.10200370234,
+      "y_mm": 20084.780964722668,
+      "rotation_rad": 0.7853981633974483,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDAE",
+      "id_text_handle": "2FE53",
+      "label_to_symbol_distance_mm": 468.0842330182435,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -18.89689799629766,
+        14.820219035277333
+      ]
+    },
+    {
+      "id": "5F-2JK30",
+      "x_mm": 81088.50399347334,
+      "y_mm": 26893.250194245964,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD78",
+      "id_text_handle": "2FE54",
+      "label_to_symbol_distance_mm": 354.1069126767512,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -12.126496006526665,
+        8.011749805754036
+      ]
+    },
+    {
+      "id": "5F-2JK31",
+      "x_mm": 84812.98927606962,
+      "y_mm": 26110.123683779064,
+      "rotation_rad": 3.9269908169872414,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FE05",
+      "id_text_handle": "2FE55",
+      "label_to_symbol_distance_mm": 1058.9318748283636,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -8.402010723930376,
+        8.794876316220936
+      ]
+    },
+    {
+      "id": "5F-2JK32",
+      "x_mm": 68209.94332242903,
+      "y_mm": 28946.006761515862,
+      "rotation_rad": 0.8113815036108358,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "62E76",
+      "id_text_handle": "2FE56",
+      "label_to_symbol_distance_mm": 459.1415777369212,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -25.005056677570973,
+        5.958993238484138
+      ]
+    },
+    {
+      "id": "5F-2JK33",
+      "x_mm": 76491.55840748403,
+      "y_mm": 18203.39048641546,
+      "rotation_rad": 3.9269908169872414,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622E5",
+      "id_text_handle": "2FE57",
+      "label_to_symbol_distance_mm": 870.5516191273762,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -16.72344159251597,
+        16.70160951358454
+      ]
+    },
+    {
+      "id": "5F-2JK34",
+      "x_mm": 59684.98383142444,
+      "y_mm": -1884.1567485138366,
+      "rotation_rad": 3.9269908169872396,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622E8",
+      "id_text_handle": "2FE58",
+      "label_to_symbol_distance_mm": 537.4292064189635,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 2844.1567485138366,
+      "placement": "exterior_perimeter",
+      "scene": [
+        -33.53001616857556,
+        36.78915674851384
+      ]
+    },
+    {
+      "id": "5F-2JK35",
+      "x_mm": 76434.81707715354,
+      "y_mm": -2012.2545371502347,
+      "rotation_rad": 2.3561944901923413,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622EB",
+      "id_text_handle": "2FE59",
+      "label_to_symbol_distance_mm": 791.8733493017417,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 2972.2545371502342,
+      "placement": "exterior_perimeter",
+      "scene": [
+        -16.780182922846464,
+        36.917254537150235
+      ]
+    },
+    {
+      "id": "5F-1JK36",
+      "x_mm": 105337.62952791053,
+      "y_mm": 39514.53283647545,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD51",
+      "id_text_handle": "2FE5A",
+      "label_to_symbol_distance_mm": 941.8183244621285,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        12.122629527910526,
+        -4.609532836475453
+      ]
+    },
+    {
+      "id": "5F-1JK37",
+      "x_mm": 108536.45341243342,
+      "y_mm": 42554.748922663886,
+      "rotation_rad": 3.9269908169872396,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "62E79",
+      "id_text_handle": "2FE5B",
+      "label_to_symbol_distance_mm": 647.5086516869276,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        15.321453412433417,
+        -7.649748922663886
+      ]
+    },
+    {
+      "id": "5F-1JK38",
+      "x_mm": 103562.23875992134,
+      "y_mm": 26360.763778370165,
+      "rotation_rad": 2.356194490192347,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD66",
+      "id_text_handle": "2FE5C",
+      "label_to_symbol_distance_mm": 638.4521505348026,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        10.34723875992134,
+        8.544236221629836
+      ]
+    },
+    {
+      "id": "5F-1JK39",
+      "x_mm": 105337.62952791053,
+      "y_mm": 26893.283292385764,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD75",
+      "id_text_handle": "2FE5D",
+      "label_to_symbol_distance_mm": 671.2993316507863,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        12.122629527910526,
+        8.011716707614235
+      ]
+    },
+    {
+      "id": "5F-1JK40",
+      "x_mm": 118793.97259598353,
+      "y_mm": 26268.96892008657,
+      "rotation_rad": 3.9269908169872396,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD7B",
+      "id_text_handle": "2FE5E",
+      "label_to_symbol_distance_mm": 1168.614809225007,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        25.578972595983533,
+        8.636031079913431
+      ]
+    },
+    {
+      "id": "5F-1JK41",
+      "x_mm": 113290.61065412074,
+      "y_mm": 42273.74011049073,
+      "rotation_rad": 2.356194490192343,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDBA",
+      "id_text_handle": "2FE5F",
+      "label_to_symbol_distance_mm": 997.4988266304168,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        20.07561065412074,
+        -7.368740110490733
+      ]
+    },
+    {
+      "id": "5F-1JK42",
+      "x_mm": 109254.36912874941,
+      "y_mm": 47311.40296269811,
+      "rotation_rad": 3.9269908169872414,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622DF",
+      "id_text_handle": "2FE60",
+      "label_to_symbol_distance_mm": 733.3293200659272,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        16.039369128749414,
+        -12.406402962698106
+      ]
+    },
+    {
+      "id": "5F-1JK43",
+      "x_mm": 114361.01080320304,
+      "y_mm": 46853.891532067704,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD87",
+      "id_text_handle": "2FE61",
+      "label_to_symbol_distance_mm": 936.7076481234063,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        21.14601080320304,
+        -11.948891532067703
+      ]
+    },
+    {
+      "id": "5F-1JK44",
+      "x_mm": 102128.79323931722,
+      "y_mm": 41018.182530603866,
+      "rotation_rad": 0.0,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD45",
+      "id_text_handle": "2FE7C",
+      "label_to_symbol_distance_mm": 102.1626773483598,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        8.913793239317224,
+        -6.113182530603867
+      ]
+    },
+    {
+      "id": "5F-1JK45",
+      "x_mm": 109101.45312387202,
+      "y_mm": 64023.90121465715,
+      "rotation_rad": 2.356194490192345,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622D6",
+      "id_text_handle": "2FE63",
+      "label_to_symbol_distance_mm": 403.066968865437,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        15.886453123872023,
+        -29.118901214657146
+      ]
+    },
+    {
+      "id": "5F-1JK46",
+      "x_mm": 116977.80548424914,
+      "y_mm": 68224.9819742644,
+      "rotation_rad": 2.356194490192345,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD90",
+      "id_text_handle": "2FE64",
+      "label_to_symbol_distance_mm": 381.6566441986613,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        23.76280548424914,
+        -33.3199819742644
+      ]
+    },
+    {
+      "id": "5F-1JK47",
+      "x_mm": 122920.38282593773,
+      "y_mm": 64112.0924780561,
+      "rotation_rad": 3.941287259130083,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622D9",
+      "id_text_handle": "2FE65",
+      "label_to_symbol_distance_mm": 974.6709698122145,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        29.705382825937733,
+        -29.207092478056104
+      ]
+    },
+    {
+      "id": "5F-1JK48",
+      "x_mm": 126554.51928246053,
+      "y_mm": 64091.41272293919,
+      "rotation_rad": 2.356194490192345,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD93",
+      "id_text_handle": "2FE66",
+      "label_to_symbol_distance_mm": 292.66689989943507,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        33.339519282460536,
+        -29.18641272293919
+      ]
+    },
+    {
+      "id": "5F-1JK49",
+      "x_mm": 128103.94777338443,
+      "y_mm": 62263.89736718175,
+      "rotation_rad": 3.8707999875818526,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "66840",
+      "id_text_handle": "2FE67",
+      "label_to_symbol_distance_mm": 865.8254219744579,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        34.88894777338442,
+        -27.35889736718175
+      ]
+    },
+    {
+      "id": "5F-1JK50",
+      "x_mm": 128203.61187005811,
+      "y_mm": 57031.97483383748,
+      "rotation_rad": 2.404305969405624,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "66841",
+      "id_text_handle": "2FE68",
+      "label_to_symbol_distance_mm": 853.4684733884741,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        34.988611870058115,
+        -22.126974833837476
+      ]
+    },
+    {
+      "id": "5F-1JK51",
+      "x_mm": 123916.84254857842,
+      "y_mm": 54870.77667729257,
+      "rotation_rad": 3.926990816987238,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD9C",
+      "id_text_handle": "2FE69",
+      "label_to_symbol_distance_mm": 592.3371004919748,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        30.701842548578426,
+        -19.965776677292567
+      ]
+    },
+    {
+      "id": "5F-1JK52",
+      "x_mm": 123319.28735798344,
+      "y_mm": 47302.53404543179,
+      "rotation_rad": 2.393720409918018,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "622DC",
+      "id_text_handle": "2FE6A",
+      "label_to_symbol_distance_mm": 854.2833634949078,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        30.10428735798344,
+        -12.397534045431792
+      ]
+    },
+    {
+      "id": "5F-1JK53",
+      "x_mm": 122797.69113213563,
+      "y_mm": 46853.908081136906,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDE7",
+      "id_text_handle": "2FE6B",
+      "label_to_symbol_distance_mm": 843.1470672369192,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        29.582691132135633,
+        -11.948908081136906
+      ]
+    },
+    {
+      "id": "5F-1JK54",
+      "x_mm": 120954.39956837322,
+      "y_mm": 46366.54261444839,
+      "rotation_rad": 3.9269908169872396,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD84",
+      "id_text_handle": "2FE6C",
+      "label_to_symbol_distance_mm": 1177.8774523542613,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        27.73939956837322,
+        -11.461542614448394
+      ]
+    },
+    {
+      "id": "5F-1JK55",
+      "x_mm": 123307.10067105704,
+      "y_mm": 41018.182530603866,
+      "rotation_rad": 0.0,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD4B",
+      "id_text_handle": "2FE6D",
+      "label_to_symbol_distance_mm": 799.3144792504661,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        30.092100671057036,
+        -6.113182530603867
+      ]
+    },
+    {
+      "id": "5F-1JK56",
+      "x_mm": 128209.42604200623,
+      "y_mm": 38846.02971245657,
+      "rotation_rad": 3.7051458049356865,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "66842",
+      "id_text_handle": "2FE6E",
+      "label_to_symbol_distance_mm": 1260.5164540850606,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        34.99442604200623,
+        -3.9410297124565696
+      ]
+    },
+    {
+      "id": "5F-1JK57",
+      "x_mm": 117646.58699988422,
+      "y_mm": 39213.96172094255,
+      "rotation_rad": 0.7853981633974483,
+      "symbol_type": "$equip$00002731",
+      "symbol_handle": "2FD36",
+      "id_text_handle": "2FE6F",
+      "label_to_symbol_distance_mm": 773.9894403159955,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        24.431586999884225,
+        -4.308961720942548
+      ]
+    },
+    {
+      "id": "5F-1JK58",
+      "x_mm": 120123.05895254473,
+      "y_mm": 39514.53283647545,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD6C",
+      "id_text_handle": "2FE70",
+      "label_to_symbol_distance_mm": 239.28758524280704,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        26.908058952544728,
+        -4.609532836475453
+      ]
+    },
+    {
+      "id": "5F-1JK59",
+      "x_mm": 117837.72159710093,
+      "y_mm": 36547.48441224126,
+      "rotation_rad": 0.7853981633974483,
+      "symbol_type": "$equip$00002731",
+      "symbol_handle": "2FD3E",
+      "id_text_handle": "2FE71",
+      "label_to_symbol_distance_mm": 1093.5436517589221,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        24.622721597100927,
+        -1.6424844122412614
+      ]
+    },
+    {
+      "id": "5F-1JK60",
+      "x_mm": 118479.67504650023,
+      "y_mm": 32194.173317200068,
+      "rotation_rad": 3.9269908169872396,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "62E7C",
+      "id_text_handle": "2FE72",
+      "label_to_symbol_distance_mm": 554.7196424312639,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        25.264675046500226,
+        2.710826682799932
+      ]
+    },
+    {
+      "id": "5F-1JK61",
+      "x_mm": 128204.15534577394,
+      "y_mm": 27794.024909448563,
+      "rotation_rad": 2.367912566129989,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "66843",
+      "id_text_handle": "2FE73",
+      "label_to_symbol_distance_mm": 1327.819932333415,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        34.98915534577394,
+        7.110975090551437
+      ]
+    },
+    {
+      "id": "5F-1JK62",
+      "x_mm": 127931.57244969733,
+      "y_mm": 26142.51693678787,
+      "rotation_rad": 3.931476224067097,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "66844",
+      "id_text_handle": "2FE74",
+      "label_to_symbol_distance_mm": 1114.869088366169,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        34.716572449697324,
+        8.76248306321213
+      ]
+    },
+    {
+      "id": "5F-1JK63",
+      "x_mm": 128162.97226694351,
+      "y_mm": 16714.074844688163,
+      "rotation_rad": 2.356194490192343,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FE19",
+      "id_text_handle": "2FE75",
+      "label_to_symbol_distance_mm": 1104.5381043496263,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        34.947972266943516,
+        18.190925155311838
+      ]
+    },
+    {
+      "id": "5F-1JK64",
+      "x_mm": 118290.61591569133,
+      "y_mm": 18253.208227737865,
+      "rotation_rad": 3.9269908169872396,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDC0",
+      "id_text_handle": "2FE76",
+      "label_to_symbol_distance_mm": 1565.8724615030403,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        25.075615915691333,
+        16.651791772262136
+      ]
+    },
+    {
+      "id": "5F-1JK65",
+      "x_mm": 108651.73008687733,
+      "y_mm": 18237.699868357275,
+      "rotation_rad": 2.356194490192347,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDC3",
+      "id_text_handle": "2FE77",
+      "label_to_symbol_distance_mm": 408.42477788726455,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        15.436730086877331,
+        16.667300131642726
+      ]
+    },
+    {
+      "id": "5F-1JK66",
+      "x_mm": 120123.05895254473,
+      "y_mm": 11014.310772666271,
+      "rotation_rad": 1.5707963267948966,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD6F",
+      "id_text_handle": "2FE78",
+      "label_to_symbol_distance_mm": 516.7420065318073,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        26.908058952544728,
+        23.89068922733373
+      ]
+    },
+    {
+      "id": "5F-1JK67",
+      "x_mm": 92734.37332672384,
+      "y_mm": 40739.69181370505,
+      "rotation_rad": 0.0,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FD48",
+      "id_text_handle": "2FE79",
+      "label_to_symbol_distance_mm": 910.2726424048267,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -0.4806266732761578,
+        -5.834691813705052
+      ]
+    },
+    {
+      "id": "5F-2JK68",
+      "x_mm": 76195.10859645242,
+      "y_mm": 24130.53912698367,
+      "rotation_rad": 2.356194490192347,
+      "symbol_type": "半球摄像机",
+      "symbol_handle": "2FDBD",
+      "id_text_handle": "2FE7A",
+      "label_to_symbol_distance_mm": 637.6667341843206,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -17.019891403547575,
+        10.77446087301633
+      ]
+    },
+    {
+      "id": "5F-2JK69",
+      "x_mm": 66873.52346473432,
+      "y_mm": 2253.7624308147642,
+      "rotation_rad": 0.7884894520316617,
+      "symbol_type": "预留摄像头",
+      "symbol_handle": "66845",
+      "id_text_handle": "2FE7B",
+      "label_to_symbol_distance_mm": 693.5143301185782,
+      "gb": "",
+      "state": "unknown",
+      "draft": true,
+      "distance_to_footprint_mm": 0.0,
+      "placement": "interior_or_wall_edge",
+      "scene": [
+        -26.341476535265684,
+        32.651237569185234
+      ]
+    }
+  ],
+  "metrics": {
+    "recursive_extract": {
+      "method": "recursive_virtual_block_expansion_with_layer_zero_inheritance",
+      "row_count": 23444,
+      "entity_counts": {
+        "LINE": 69276,
+        "TEXT": 2427,
+        "LWPOLYLINE": 31108,
+        "INSERT": 10099,
+        "MTEXT": 41,
+        "CIRCLE": 7005,
+        "ARC": 5660,
+        "HATCH": 3572,
+        "ELLIPSE": 6935,
+        "POINT": 4139,
+        "WIPEOUT": 52,
+        "LEADER": 65,
+        "POLYLINE": 89,
+        "SPLINE": 1774,
+        "MESH": 4,
+        "3DFACE": 1084,
+        "REGION": 26,
+        "DIMENSION": 990,
+        "SOLID": 1653,
+        "ATTDEF": 1
+      },
+      "ignored_virtual_entity_errors": 0
+    },
+    "raw_wall_segments": 23444,
+    "final_outer_walls": 12,
+    "final_inner_walls": 193,
+    "wall_simplification": {
+      "source_segments": 1575,
+      "axis_after_first_merge": 519,
+      "axis_after_pairing": 347,
+      "axis_after_layer_local_merge": 335,
+      "parallel_duplicate_pairs_before_global": 50,
+      "global_normalization_rounds": [
+        {
+          "round": 1,
+          "segments_before": 335,
+          "segments_after": 290,
+          "duplicate_pairs_before": 50,
+          "duplicate_pairs_after": 8
+        },
+        {
+          "round": 2,
+          "segments_before": 290,
+          "segments_after": 283,
+          "duplicate_pairs_before": 8,
+          "duplicate_pairs_after": 6
+        },
+        {
+          "round": 3,
+          "segments_before": 283,
+          "segments_after": 281,
+          "duplicate_pairs_before": 6,
+          "duplicate_pairs_after": 2
+        },
+        {
+          "round": 4,
+          "segments_before": 281,
+          "segments_after": 279,
+          "duplicate_pairs_before": 2,
+          "duplicate_pairs_after": 0
+        }
+      ],
+      "parallel_duplicate_pairs_after_global": 0,
+      "final_inner_walls": 250,
+      "topology": {
+        "closed_polyline_groups": 206,
+        "closed_polyline_wall_axes": 61,
+        "closed_polyline_non_wall_shapes_rejected": 145,
+        "closed_polyline_end_caps_removed": 128,
+        "short_dangling_spurs_before": 18,
+        "short_dangling_spurs_after": 0
+      },
+      "non_orthogonal_symbol_segments_rejected": 51,
+      "allow_non_orthogonal_walls": false
+    },
+    "source_door_evidence": 36,
+    "door_gap_closures": 6,
+    "room_labels": {
+      "mode": "model_space",
+      "candidate_count": 96,
+      "included_count": 54,
+      "excluded_count": 31,
+      "manual_coordinate_calibration": false
+    },
+    "cameras": 69,
+    "cameras_inside_footprint": 67,
+    "cameras_on_exterior_perimeter": 2,
+    "max_exterior_camera_distance_mm": 3500.0,
+    "camera_matching": {
+      "method": "hungarian_global_minimum_bijection",
+      "id_count": 69,
+      "candidate_block_count": 81,
+      "unused_block_count": 12,
+      "mean_label_offset_mm": 750.5354850451492,
+      "p95_label_offset_mm": 1287.0111427923543,
+      "max_label_offset_mm": 1565.8724615030403,
+      "manual_coordinate_calibration": false
+    }
+  },
+  "coordinate_system": {
+    "cad_units": "millimetres",
+    "scene_units": "metres",
+    "cad_origin_used_mm": [
+      93215.0,
+      34905.0
+    ],
+    "mapping": "scene_x=(cad_x-origin_x)/1000; scene_z=-(cad_y-origin_y)/1000"
+  }
+}

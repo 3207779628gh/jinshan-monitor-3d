@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="1号楼 4F 原始建筑 DWG + 原始安防 DWG 全新重建的隔离 3D 验收原型"
+    />
+    <title>1号楼 4F｜权威 DWG 全新 3D 重建</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css?v=20260803-verified-door-topology-v7" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body data-variant="A">
+    <main id="app" aria-busy="true">
+      <section class="evidence-panel" aria-label="数据来源和质量">
+        <div class="brand-lockup">
+          <span class="authority-mark">AUTHORITY DWG</span>
+          <h1>1号楼 <strong>4F</strong></h1>
+          <p id="variant-purpose">监控定位视角</p>
+        </div>
+
+        <div class="metric-grid" aria-label="模型统计">
+          <article>
+            <span class="metric-value" id="metric-cameras">—</span>
+            <span class="metric-label">摄像机点位</span>
+          </article>
+          <article>
+            <span class="metric-value" id="metric-labels">—</span>
+            <span class="metric-label">CAD 房间名</span>
+          </article>
+          <article>
+            <span class="metric-value" id="metric-walls">—</span>
+            <span class="metric-label">墙线段</span>
+          </article>
+          <article>
+            <span class="metric-value" id="metric-doors">—</span>
+            <span class="metric-label"
+              >CAD 已验门 · <b id="metric-door-review">—</b> 待核</span
+            >
+          </article>
+          <article>
+            <span class="metric-value">2.8m</span>
+            <span class="metric-label">全墙高度</span>
+          </article>
+        </div>
+
+        <div class="source-proof">
+          <h2>本次只读两份原图</h2>
+          <div class="proof-row">
+            <span class="proof-dot architecture"></span>
+            <div>
+              <strong>建筑权威图</strong>
+              <small>墙体 · 房间 / 区域名称</small>
+            </div>
+          </div>
+          <div class="proof-row">
+            <span class="proof-dot security"></span>
+            <div>
+              <strong>安防权威图</strong>
+              <small>摄像机符号 · 图纸编号</small>
+            </div>
+          </div>
+          <p class="fresh-note">未读取旧轮廓、旧 DXF/JSON/GLB 或旧页面</p>
+        </div>
+
+        <div class="validation-list" aria-label="自动校验">
+          <div><span>坐标配准</span><strong id="qa-alignment">—</strong></div>
+          <div><span>落在楼内</span><strong id="qa-inside">—</strong></div>
+          <div><span>身份状态</span><strong>CAD 草稿</strong></div>
+        </div>
+      </section>
+
+      <section class="viewport-shell" aria-label="三维模型">
+        <header class="scene-header">
+          <div>
+            <span class="scene-kicker">FRESH REBUILD · NON-DESTRUCTIVE REVIEW</span>
+            <h2 id="scene-title">1号楼 4F 数字楼层</h2>
+          </div>
+          <div class="scene-status">
+            <span class="status-pulse"></span>
+            <span id="load-status">正在载入权威数据</span>
+          </div>
+        </header>
+
+        <div id="viewport">
+          <canvas id="scene-canvas" aria-label="可旋转的 1号楼 4F 三维模型"></canvas>
+          <div id="hover-tip" role="status"></div>
+          <div id="interaction-hint" class="interaction-hint" role="status" hidden></div>
+          <div class="north-mark" aria-hidden="true"><span>N</span></div>
+          <div class="scene-legend">
+            <span><i class="legend-camera"></i>摄像机</span>
+            <span><i class="legend-inner"></i>室内墙</span>
+            <span><i class="legend-curtain"></i>外轮廓 / 幕墙</span>
+            <span><i class="legend-door"></i>CAD 已验门（关闭）</span>
+            <span><i class="legend-door-review"></i>红色待核点（不切墙）</span>
+          </div>
+
+          <section id="wall-review-panel" class="wall-review-panel" hidden>
+            <header>
+              <div>
+                <span class="review-kicker">可恢复删墙模式</span>
+                <h3>点击墙体即可删除</h3>
+              </div>
+              <button type="button" id="wall-review-close" aria-label="退出墙体审查">
+                ×
+              </button>
+            </header>
+            <p id="wall-review-empty" class="wall-review-empty">
+              这里的“删除”只写入本机审查覆盖，不改 CAD、不改场景 JSON，可撤销和恢复。
+            </p>
+            <label class="quick-delete-option">
+              <input type="checkbox" id="quick-delete-walls" checked />
+              <span>
+                <strong>单击即删</strong>
+                <small>关闭后可先选中，再确认删除</small>
+              </span>
+            </label>
+            <div id="wall-review-data" class="wall-review-data" hidden>
+              <strong id="review-wall-id">—</strong>
+              <dl>
+                <div><dt>来源</dt><dd id="review-wall-source">—</dd></div>
+                <div><dt>生成方式</dt><dd id="review-wall-method">—</dd></div>
+                <div><dt>长度</dt><dd id="review-wall-length">—</dd></div>
+                <div><dt>类型</dt><dd id="review-wall-type">—</dd></div>
+              </dl>
+              <button type="button" id="exclude-selected-wall" class="review-danger">
+                排除这面墙（可恢复）
+              </button>
+            </div>
+            <div class="review-actions">
+              <button type="button" id="undo-wall-action" disabled>撤销上一步</button>
+              <button type="button" id="restore-all-walls">恢复全部</button>
+              <button type="button" id="export-wall-overrides">导出审查 JSON</button>
+            </div>
+            <div class="review-summary">
+              <span>已排除 <strong id="excluded-wall-count">0</strong> 面</span>
+              <span>未解析 <strong id="unresolved-wall-count">0</strong> 面</span>
+            </div>
+            <div id="excluded-wall-list" class="excluded-wall-list"></div>
+          </section>
+        </div>
+
+        <nav class="view-toolbar" aria-label="模型显示控制">
+          <div class="toolbar-group">
+            <button type="button" data-view="iso" class="is-active">等轴测</button>
+            <button type="button" data-view="top">俯视</button>
+            <button type="button" data-view="focus">全楼</button>
+          </div>
+          <div class="toolbar-divider"></div>
+          <div class="toolbar-group toggles">
+            <button type="button" data-toggle="walls" class="is-active">墙</button>
+            <button type="button" data-toggle="doors" class="is-active">门</button>
+            <button type="button" data-toggle="labels" class="is-active">房间名</button>
+            <button type="button" data-toggle="cameras" class="is-active">摄像机</button>
+            <button type="button" data-toggle="cameraIds">点位编号</button>
+          </div>
+          <div class="toolbar-divider"></div>
+          <div class="toolbar-group">
+            <button type="button" id="pan-mode-toggle">平移</button>
+            <button type="button" id="wall-edit-toggle">
+              删墙 <span id="wall-edit-count">0</span>
+            </button>
+          </div>
+        </nav>
+      </section>
+
+      <aside class="inspector-panel" aria-live="polite">
+        <div class="inspector-heading">
+          <span>点位详情</span>
+          <span class="draft-chip">CAD DRAFT</span>
+        </div>
+        <div id="inspector-empty" class="inspector-empty">
+          <div class="camera-glyph" aria-hidden="true"></div>
+          <h2>点击绿色摄像机</h2>
+          <p>查看图纸编号、摄像机类型、原始 CAD 坐标与自动匹配误差。</p>
+        </div>
+        <div id="inspector-data" class="inspector-data" hidden>
+          <div class="selected-id" id="selected-id">—</div>
+          <div class="selected-type" id="selected-type">—</div>
+          <dl>
+            <div><dt>CAD X</dt><dd id="selected-x">—</dd></div>
+            <div><dt>CAD Y</dt><dd id="selected-y">—</dd></div>
+            <div><dt>编号匹配距离</dt><dd id="selected-distance">—</dd></div>
+            <div><dt>视频身份</dt><dd id="selected-state">—</dd></div>
+          </dl>
+          <p class="identity-warning">
+            该点位只完成 CAD 定位；尚未沿“图纸编号 → 台账编号 → 国标码”链路绑定视频。
+          </p>
+          <button type="button" id="return-overview">返回全楼</button>
+        </div>
+      </aside>
+    </main>
+
+    <div class="prototype-switcher" aria-label="原型视图切换">
+      <button type="button" id="variant-prev" aria-label="上一个方案">←</button>
+      <span id="variant-label">A — 监控定位</span>
+      <button type="button" id="variant-next" aria-label="下一个方案">→</button>
+    </div>
+
+    <div id="fatal-error" hidden>
+      <strong>3D 数据没有载入</strong>
+      <span id="fatal-message"></span>
+    </div>
+
+    <script type="module" src="./app.js?v=20260803-verified-door-topology-v7"></script>
+  </body>
+</html>

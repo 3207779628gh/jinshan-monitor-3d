@@ -1,0 +1,46 @@
+﻿{
+    "schema":  "monitor-architecture-validation-v1",
+    "validatedAt":  "2026-07-31T15:01:19.6140396+08:00",
+    "passed":  true,
+    "program":  {
+                    "progId":  "AutoCAD.Application.26",
+                    "caption":  "AutoCAD Architecture 2027 - 教育版(非商业版) - [T1_4F_AEC_WALLS_2800.dwg]",
+                    "hwnd":  12000394
+                },
+    "document":  {
+                     "fullName":  "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\4f-single-line-automation\\architecture-pilot\\results\\T1_4F_AEC_WALLS_2800.dwg",
+                     "readOnly":  false,
+                     "dbmod":  0
+                 },
+    "nativeGeometry":  {
+                           "objectName":  "AecDbWall",
+                           "wallCount":  101,
+                           "layerCounts":  {
+                                               "MON-AEC-OUTER-WALL":  12,
+                                               "MON-AEC-INNER-CAD":  89
+                                           },
+                           "baseHeightProperty":  "BaseHeight",
+                           "baseHeightsMm":  [
+                                                 2800
+                                             ],
+                           "widthProperty":  "Width",
+                           "widthsMm":  [
+                                            200
+                                        ],
+                           "expectedEndpointCount":  101,
+                           "missingEndpointSignatures":  [
+
+                                                         ],
+                           "unexpectedEndpointSignatures":  [
+
+                                                            ]
+                       },
+    "checks":  {
+                   "nativeObjectType":  true,
+                   "wallCount":  true,
+                   "layerCounts":  true,
+                   "baseHeightMm":  true,
+                   "widthMm":  true,
+                   "exactEndpointSignatures":  true
+               }
+}

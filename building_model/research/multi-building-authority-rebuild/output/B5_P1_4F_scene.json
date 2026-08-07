@@ -1,0 +1,7043 @@
+{
+  "schema": "multi-building-authority-preview-scene/v1",
+  "generated_at": "2026-08-05T07:53:52.417624+00:00",
+  "building": {
+    "id": "B5",
+    "name": "5号楼",
+    "code": "P1",
+    "floor": "4F"
+  },
+  "quality": {
+    "status": "authority_backed_preview",
+    "source_quality": "authority_backed_preview",
+    "flags": [
+      "4F/5F 建筑图为合并图框，按现有楼层帧生成"
+    ],
+    "geometry_method": "rendered_authority_axis_simplification",
+    "manual_coordinate_calibration": false
+  },
+  "authority_sources": {
+    "architecture": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\05-P1-4F-P-01~P1-5F-P-10 K-P1楼 四、五层平面图.dwg",
+      "role": "architecture/finish CAD authority",
+      "size_bytes": 27577952,
+      "sha256": "1dc5f713fc8267891aedb40a5c840921f2d721245841d02330ac43b8128019f2",
+      "read_only_input": true
+    },
+    "security": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\P1图纸\\2-secu-安防平面-P1.dwg",
+      "role": "security CAD authority",
+      "size_bytes": 81364578,
+      "sha256": "1206067f77867f8cd929b62c076f7708ffd149dcd81a8e1c7d2dbb505250dc28",
+      "read_only_input": true
+    },
+    "render_meta": null
+  },
+  "dimensions": {
+    "wall_height_m": 2.8,
+    "wall_thickness_m": 0.2,
+    "runtime_wall_geometry": "single_vertical_plane"
+  },
+  "door_policy": {
+    "mode": "closed_wall_no_runtime_doors",
+    "render_doors": false,
+    "cut_wall_openings": false,
+    "source_door_entities_read_only": 0,
+    "description": "门不进入运行几何；墙体按单线连续显示。"
+  },
+  "footprint": {
+    "source": "long-axis bounds from rendered authority floor",
+    "source_layer": "rendered-CAD-wall-axis",
+    "points": [
+      {
+        "index": 1,
+        "x_mm": 1100.0,
+        "y_mm": 1150.0,
+        "scene": [
+          -22.00580875,
+          21.928163754949917
+        ]
+      },
+      {
+        "index": 2,
+        "x_mm": 45111.6175,
+        "y_mm": 1150.0,
+        "scene": [
+          22.00580875,
+          21.928163754949917
+        ]
+      },
+      {
+        "index": 3,
+        "x_mm": 45111.6175,
+        "y_mm": 45006.327509899835,
+        "scene": [
+          22.00580875,
+          -21.928163754949917
+        ]
+      },
+      {
+        "index": 4,
+        "x_mm": 1100.0,
+        "y_mm": 45006.327509899835,
+        "scene": [
+          -22.00580875,
+          -21.928163754949917
+        ]
+      }
+    ]
+  },
+  "walls": [
+    {
+      "x1_mm": 1404.17875,
+      "y1_mm": 1450.0,
+      "x2_mm": 44811.6175,
+      "y2_mm": 1450.0,
+      "id": "W-0001",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -21.70163,
+        21.628163754949917
+      ],
+      "scene_end": [
+        21.70580875,
+        21.628163754949917
+      ]
+    },
+    {
+      "x1_mm": 1400.0,
+      "y1_mm": 1465.3808525506638,
+      "x2_mm": 1400.0,
+      "y2_mm": 44706.327509899835,
+      "id": "W-0002",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -21.70580875,
+        21.612782902399253
+      ],
+      "scene_end": [
+        -21.70580875,
+        -21.628163754949917
+      ]
+    },
+    {
+      "x1_mm": 44800.0,
+      "y1_mm": 1465.3808525506638,
+      "x2_mm": 44800.0,
+      "y2_mm": 44706.327509899835,
+      "id": "W-0003",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        21.69419125,
+        21.612782902399253
+      ],
+      "scene_end": [
+        21.69419125,
+        -21.628163754949917
+      ]
+    },
+    {
+      "x1_mm": 43750.0,
+      "y1_mm": 1990.4756580479852,
+      "x2_mm": 43750.0,
+      "y2_mm": 43888.15653389238,
+      "id": "W-0004",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        20.64419125,
+        21.087688096901932
+      ],
+      "scene_end": [
+        20.64419125,
+        -20.809992778942465
+      ]
+    },
+    {
+      "x1_mm": 2250.0,
+      "y1_mm": 2100.379221989285,
+      "x2_mm": 2250.0,
+      "y2_mm": 43998.06009783368,
+      "id": "W-0005",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -20.85580875,
+        20.97778453296063
+      ],
+      "scene_end": [
+        -20.85580875,
+        -20.919896342883764
+      ]
+    },
+    {
+      "x1_mm": 1990.2707500000001,
+      "y1_mm": 2250.0,
+      "x2_mm": 43895.848750000005,
+      "y2_mm": 2250.0,
+      "id": "W-0006",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -21.115538,
+        20.828163754949916
+      ],
+      "scene_end": [
+        20.790040000000005,
+        20.828163754949916
+      ]
+    },
+    {
+      "x1_mm": 39350.0,
+      "y1_mm": 2503.3589564407175,
+      "x2_mm": 39350.0,
+      "y2_mm": 6777.38644304682,
+      "id": "W-0007",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.24419125,
+        20.5748047985092
+      ],
+      "scene_end": [
+        16.24419125,
+        16.300777311903097
+      ]
+    },
+    {
+      "x1_mm": 39500.0,
+      "y1_mm": 2503.3589564407175,
+      "x2_mm": 39500.0,
+      "y2_mm": 5800.465874679711,
+      "id": "W-0008",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.39419125,
+        20.5748047985092
+      ],
+      "scene_end": [
+        16.39419125,
+        17.277697880270207
+      ]
+    },
+    {
+      "x1_mm": 4261.37725,
+      "y1_mm": 5600.0,
+      "x2_mm": 5775.4482499999995,
+      "y2_mm": 5600.0,
+      "id": "W-0009",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.8444315,
+        17.478163754949918
+      ],
+      "scene_end": [
+        -17.3303605,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 8351.811000000002,
+      "y1_mm": 5600.0,
+      "x2_mm": 9865.882000000001,
+      "y2_mm": 5600.0,
+      "id": "W-0010",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -14.753997749999998,
+        17.478163754949918
+      ],
+      "scene_end": [
+        -13.239926749999999,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 12454.455,
+      "y1_mm": 5600.0,
+      "x2_mm": 13968.525999999998,
+      "y2_mm": 5600.0,
+      "id": "W-0011",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -10.65135375,
+        17.478163754949918
+      ],
+      "scene_end": [
+        -9.137282750000002,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 16862.35525,
+      "y1_mm": 5600.0,
+      "x2_mm": 18364.216,
+      "y2_mm": 5600.0,
+      "id": "W-0012",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -6.243453499999999,
+        17.478163754949918
+      ],
+      "scene_end": [
+        -4.74159275,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 20952.789,
+      "y1_mm": 5600.0,
+      "x2_mm": 22466.86,
+      "y2_mm": 5600.0,
+      "id": "W-0013",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.1530197499999995,
+        17.478163754949918
+      ],
+      "scene_end": [
+        -0.6389487499999995,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 25287.427750000003,
+      "y1_mm": 5600.0,
+      "x2_mm": 26801.49875,
+      "y2_mm": 5600.0,
+      "id": "W-0014",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.181619000000002,
+        17.478163754949918
+      ],
+      "scene_end": [
+        3.6956899999999986,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 29390.07175,
+      "y1_mm": 5600.0,
+      "x2_mm": 30904.142750000003,
+      "y2_mm": 5600.0,
+      "id": "W-0015",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.284262999999999,
+        17.478163754949918
+      ],
+      "scene_end": [
+        7.798334000000002,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 33492.715749999996,
+      "y1_mm": 5600.0,
+      "x2_mm": 34994.5765,
+      "y2_mm": 5600.0,
+      "id": "W-0016",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        10.386906999999995,
+        17.478163754949918
+      ],
+      "scene_end": [
+        11.888767750000003,
+        17.478163754949918
+      ]
+    },
+    {
+      "x1_mm": 5750.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 5750.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0017",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -17.35580875,
+        17.46087048683904
+      ],
+      "scene_end": [
+        -17.35580875,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 9850.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 9850.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0018",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -13.25580875,
+        17.46087048683904
+      ],
+      "scene_end": [
+        -13.25580875,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 14000.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 14000.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0019",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.10580875,
+        17.46087048683904
+      ],
+      "scene_end": [
+        -9.10580875,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 18350.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 18350.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0020",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.75580875,
+        17.46087048683904
+      ],
+      "scene_end": [
+        -4.75580875,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 22450.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 22450.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0021",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6558087500000002,
+        17.46087048683904
+      ],
+      "scene_end": [
+        -0.6558087500000002,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 26950.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0022",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        17.46087048683904
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 30900.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 30900.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0023",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.79419125,
+        17.46087048683904
+      ],
+      "scene_end": [
+        7.79419125,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 35000.0,
+      "y1_mm": 5617.293268110879,
+      "x2_mm": 35000.0,
+      "y2_mm": 7131.520149079897,
+      "id": "W-0024",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.89419125,
+        17.46087048683904
+      ],
+      "scene_end": [
+        11.89419125,
+        15.94664360587002
+      ]
+    },
+    {
+      "x1_mm": 39350.0,
+      "y1_mm": 7766.518518518518,
+      "x2_mm": 39350.0,
+      "y2_mm": 10575.165152573958,
+      "id": "W-0025",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.24419125,
+        15.3116452364314
+      ],
+      "scene_end": [
+        16.24419125,
+        12.502998602375959
+      ]
+    },
+    {
+      "x1_mm": 4261.37725,
+      "y1_mm": 8550.0,
+      "x2_mm": 5775.4482499999995,
+      "y2_mm": 8550.0,
+      "id": "W-0026",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.8444315,
+        14.528163754949917
+      ],
+      "scene_end": [
+        -17.3303605,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 8351.811000000002,
+      "y1_mm": 8550.0,
+      "x2_mm": 9865.882000000001,
+      "y2_mm": 8550.0,
+      "id": "W-0027",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -14.753997749999998,
+        14.528163754949917
+      ],
+      "scene_end": [
+        -13.239926749999999,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 12454.455,
+      "y1_mm": 8550.0,
+      "x2_mm": 13968.525999999998,
+      "y2_mm": 8550.0,
+      "id": "W-0028",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -10.65135375,
+        14.528163754949917
+      ],
+      "scene_end": [
+        -9.137282750000002,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 16862.35525,
+      "y1_mm": 8550.0,
+      "x2_mm": 18364.216,
+      "y2_mm": 8550.0,
+      "id": "W-0029",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -6.243453499999999,
+        14.528163754949917
+      ],
+      "scene_end": [
+        -4.74159275,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 20952.789,
+      "y1_mm": 8550.0,
+      "x2_mm": 22466.86,
+      "y2_mm": 8550.0,
+      "id": "W-0030",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.1530197499999995,
+        14.528163754949917
+      ],
+      "scene_end": [
+        -0.6389487499999995,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 25287.427750000003,
+      "y1_mm": 8550.0,
+      "x2_mm": 26801.49875,
+      "y2_mm": 8550.0,
+      "id": "W-0031",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.181619000000002,
+        14.528163754949917
+      ],
+      "scene_end": [
+        3.6956899999999986,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 29390.07175,
+      "y1_mm": 8550.0,
+      "x2_mm": 30904.142750000003,
+      "y2_mm": 8550.0,
+      "id": "W-0032",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.284262999999999,
+        14.528163754949917
+      ],
+      "scene_end": [
+        7.798334000000002,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 33492.715749999996,
+      "y1_mm": 8550.0,
+      "x2_mm": 34994.5765,
+      "y2_mm": 8550.0,
+      "id": "W-0033",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        10.386906999999995,
+        14.528163754949917
+      ],
+      "scene_end": [
+        11.888767750000003,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 39390.2665,
+      "y1_mm": 8550.0,
+      "x2_mm": 43468.49,
+      "y2_mm": 8550.0,
+      "id": "W-0034",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.284457749999998,
+        14.528163754949917
+      ],
+      "scene_end": [
+        20.362681249999998,
+        14.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 5750.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 5750.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0035",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -17.35580875,
+        14.44462823200559
+      ],
+      "scene_end": [
+        -17.35580875,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 9850.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 9850.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0036",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -13.25580875,
+        14.44462823200559
+      ],
+      "scene_end": [
+        -13.25580875,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 14000.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 14000.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0037",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.10580875,
+        14.44462823200559
+      ],
+      "scene_end": [
+        -9.10580875,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 18350.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 18350.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0038",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.75580875,
+        14.44462823200559
+      ],
+      "scene_end": [
+        -4.75580875,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 22450.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 22450.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0039",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6558087500000002,
+        14.44462823200559
+      ],
+      "scene_end": [
+        -0.6558087500000002,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 26950.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0040",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        14.44462823200559
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 30900.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 30900.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0041",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.79419125,
+        14.44462823200559
+      ],
+      "scene_end": [
+        7.79419125,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 35000.0,
+      "y1_mm": 8633.535522944328,
+      "x2_mm": 35000.0,
+      "y2_mm": 10147.762403913348,
+      "id": "W-0042",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.89419125,
+        14.44462823200559
+      ],
+      "scene_end": [
+        11.89419125,
+        12.930401351036569
+      ]
+    },
+    {
+      "x1_mm": 39650.0,
+      "y1_mm": 8670.170044258095,
+      "x2_mm": 39650.0,
+      "y2_mm": 10562.95364546937,
+      "id": "W-0043",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.54419125,
+        14.407993710691823
+      ],
+      "scene_end": [
+        16.54419125,
+        12.515210109480547
+      ]
+    },
+    {
+      "x1_mm": 39622.26125,
+      "y1_mm": 11800.0,
+      "x2_mm": 42711.4545,
+      "y2_mm": 11800.0,
+      "id": "W-0044",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.516452500000003,
+        11.278163754949917
+      ],
+      "scene_end": [
+        19.60564575,
+        11.278163754949917
+      ]
+    },
+    {
+      "x1_mm": 39353.63575,
+      "y1_mm": 12050.0,
+      "x2_mm": 42564.931500000006,
+      "y2_mm": 12050.0,
+      "id": "W-0045",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.247827,
+        11.028163754949917
+      ],
+      "scene_end": [
+        19.459122750000006,
+        11.028163754949917
+      ]
+    },
+    {
+      "x1_mm": 40500.0,
+      "y1_mm": 13835.637549499184,
+      "x2_mm": 40500.0,
+      "y2_mm": 15801.690193337992,
+      "id": "W-0046",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.39419125,
+        9.242526205450734
+      ],
+      "scene_end": [
+        17.39419125,
+        7.276473561611925
+      ]
+    },
+    {
+      "x1_mm": 40850.0,
+      "y1_mm": 13835.637549499184,
+      "x2_mm": 40850.0,
+      "y2_mm": 15801.690193337992,
+      "id": "W-0047",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.74419125,
+        9.242526205450734
+      ],
+      "scene_end": [
+        17.74419125,
+        7.276473561611925
+      ]
+    },
+    {
+      "x1_mm": 40489.189,
+      "y1_mm": 13850.0,
+      "x2_mm": 42442.829,
+      "y2_mm": 13850.0,
+      "id": "W-0048",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.38338025,
+        9.228163754949918
+      ],
+      "scene_end": [
+        19.33702025,
+        9.228163754949918
+      ]
+    },
+    {
+      "x1_mm": 10600.0,
+      "y1_mm": 14043.233170277197,
+      "x2_mm": 10600.0,
+      "y2_mm": 18610.336827393432,
+      "id": "W-0049",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.50580875,
+        9.03493058467272
+      ],
+      "scene_end": [
+        -12.50580875,
+        4.4678269275564855
+      ]
+    },
+    {
+      "x1_mm": 10900.0,
+      "y1_mm": 14043.233170277197,
+      "x2_mm": 10900.0,
+      "y2_mm": 19062.16259026322,
+      "id": "W-0050",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.205808750000001,
+        9.03493058467272
+      ],
+      "scene_end": [
+        -12.205808750000001,
+        4.016001164686699
+      ]
+    },
+    {
+      "x1_mm": 29300.0,
+      "y1_mm": 14043.233170277197,
+      "x2_mm": 29300.0,
+      "y2_mm": 17352.55159562078,
+      "id": "W-0051",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.19419125,
+        9.03493058467272
+      ],
+      "scene_end": [
+        6.19419125,
+        5.725612159329139
+      ]
+    },
+    {
+      "x1_mm": 2332.15775,
+      "y1_mm": 14100.0,
+      "x2_mm": 9523.995,
+      "y2_mm": 14100.0,
+      "id": "W-0052",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -20.773651,
+        8.978163754949918
+      ],
+      "scene_end": [
+        -13.581813749999998,
+        8.978163754949918
+      ]
+    },
+    {
+      "x1_mm": 13638.84925,
+      "y1_mm": 14100.0,
+      "x2_mm": 27851.580250000003,
+      "y2_mm": 14100.0,
+      "id": "W-0053",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.466959500000002,
+        8.978163754949918
+      ],
+      "scene_end": [
+        4.745771500000003,
+        8.978163754949918
+      ]
+    },
+    {
+      "x1_mm": 29243.54875,
+      "y1_mm": 14100.0,
+      "x2_mm": 36777.273,
+      "y2_mm": 14100.0,
+      "id": "W-0054",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.137740000000002,
+        8.978163754949918
+      ],
+      "scene_end": [
+        13.671464250000001,
+        8.978163754949918
+      ]
+    },
+    {
+      "x1_mm": 40489.189,
+      "y1_mm": 14100.0,
+      "x2_mm": 42442.829,
+      "y2_mm": 14100.0,
+      "id": "W-0055",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.38338025,
+        8.978163754949918
+      ],
+      "scene_end": [
+        19.33702025,
+        8.978163754949918
+      ]
+    },
+    {
+      "x1_mm": 18350.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 18350.0,
+      "y2_mm": 20906.100163056137,
+      "id": "W-0056",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.75580875,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -4.75580875,
+        2.1720635918937807
+      ]
+    },
+    {
+      "x1_mm": 20100.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 20100.0,
+      "y2_mm": 17352.55159562078,
+      "id": "W-0057",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.0058087500000004,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -3.0058087500000004,
+        5.725612159329139
+      ]
+    },
+    {
+      "x1_mm": 21650.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 21650.0,
+      "y2_mm": 17352.55159562078,
+      "id": "W-0058",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.45580875,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -1.45580875,
+        5.725612159329139
+      ]
+    },
+    {
+      "x1_mm": 21900.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 21900.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0059",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.20580875,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -1.20580875,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 22200.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 22200.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0060",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.9058087500000002,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -0.9058087500000002,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 22450.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 22450.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0061",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6558087500000002,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -0.6558087500000002,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 22750.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 22750.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0062",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.3558087500000001,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -0.3558087500000001,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 23000.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 23000.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0063",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.10580875000000015,
+        8.693008385744234
+      ],
+      "scene_end": [
+        -0.10580875000000015,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 23300.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 23300.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0064",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.19419124999999984,
+        8.693008385744234
+      ],
+      "scene_end": [
+        0.19419124999999984,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 23550.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 23550.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0065",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.44419124999999987,
+        8.693008385744234
+      ],
+      "scene_end": [
+        0.44419124999999987,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 23800.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 23800.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0066",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.6941912499999998,
+        8.693008385744234
+      ],
+      "scene_end": [
+        0.6941912499999998,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 24000.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 24000.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0067",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8941912499999999,
+        8.693008385744234
+      ],
+      "scene_end": [
+        0.8941912499999999,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 24350.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 24350.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0068",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.2441912499999999,
+        8.693008385744234
+      ],
+      "scene_end": [
+        1.2441912499999999,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 24600.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 24600.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0069",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.4941912499999999,
+        8.693008385744234
+      ],
+      "scene_end": [
+        1.4941912499999999,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 24850.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 24850.0,
+      "y2_mm": 15874.959235965523,
+      "id": "W-0070",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.7441912499999999,
+        8.693008385744234
+      ],
+      "scene_end": [
+        1.7441912499999999,
+        7.203204518984394
+      ]
+    },
+    {
+      "x1_mm": 25100.0,
+      "y1_mm": 14385.155369205684,
+      "x2_mm": 25100.0,
+      "y2_mm": 17352.55159562078,
+      "id": "W-0071",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.9941912499999999,
+        8.693008385744234
+      ],
+      "scene_end": [
+        1.9941912499999999,
+        5.725612159329139
+      ]
+    },
+    {
+      "x1_mm": 13992.946499999998,
+      "y1_mm": 14450.0,
+      "x2_mm": 16898.985999999997,
+      "y2_mm": 14450.0,
+      "id": "W-0072",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.112862250000003,
+        8.628163754949917
+      ],
+      "scene_end": [
+        -6.206822750000003,
+        8.628163754949917
+      ]
+    },
+    {
+      "x1_mm": 18193.2725,
+      "y1_mm": 14450.0,
+      "x2_mm": 19902.7075,
+      "y2_mm": 14450.0,
+      "id": "W-0073",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.912536250000001,
+        8.628163754949917
+      ],
+      "scene_end": [
+        -3.2031012499999996,
+        8.628163754949917
+      ]
+    },
+    {
+      "x1_mm": 20085.86125,
+      "y1_mm": 14450.0,
+      "x2_mm": 26899.18075,
+      "y2_mm": 14450.0,
+      "id": "W-0074",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.0199474999999985,
+        8.628163754949917
+      ],
+      "scene_end": [
+        3.7933719999999993,
+        8.628163754949917
+      ]
+    },
+    {
+      "x1_mm": 32222.849749999998,
+      "y1_mm": 14450.0,
+      "x2_mm": 36240.022,
+      "y2_mm": 14450.0,
+      "id": "W-0075",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.117040999999997,
+        8.628163754949917
+      ],
+      "scene_end": [
+        13.134213249999997,
+        8.628163754949917
+      ]
+    },
+    {
+      "x1_mm": 32222.849749999998,
+      "y1_mm": 14750.0,
+      "x2_mm": 36240.022,
+      "y2_mm": 14750.0,
+      "id": "W-0076",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.117040999999997,
+        8.328163754949918
+      ],
+      "scene_end": [
+        13.134213249999997,
+        8.328163754949918
+      ]
+    },
+    {
+      "x1_mm": 20850.0,
+      "y1_mm": 15203.326345213138,
+      "x2_mm": 20850.0,
+      "y2_mm": 16693.13021197298,
+      "id": "W-0077",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.2558087500000004,
+        7.87483740973678
+      ],
+      "scene_end": [
+        -2.2558087500000004,
+        6.385033542976936
+      ]
+    },
+    {
+      "x1_mm": 16886.77575,
+      "y1_mm": 15250.0,
+      "x2_mm": 18303.16475,
+      "y2_mm": 15250.0,
+      "id": "W-0078",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -6.219033,
+        7.828163754949918
+      ],
+      "scene_end": [
+        -4.802644,
+        7.828163754949918
+      ]
+    },
+    {
+      "x1_mm": 18486.3185,
+      "y1_mm": 15250.0,
+      "x2_mm": 19902.7075,
+      "y2_mm": 15250.0,
+      "id": "W-0079",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.619490249999999,
+        7.828163754949918
+      ],
+      "scene_end": [
+        -3.2031012499999996,
+        7.828163754949918
+      ]
+    },
+    {
+      "x1_mm": 20867.31725,
+      "y1_mm": 15250.0,
+      "x2_mm": 25287.427750000003,
+      "y2_mm": 15250.0,
+      "id": "W-0080",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.2384915000000003,
+        7.828163754949918
+      ],
+      "scene_end": [
+        2.181619000000002,
+        7.828163754949918
+      ]
+    },
+    {
+      "x1_mm": 30281.42,
+      "y1_mm": 15250.0,
+      "x2_mm": 35556.248,
+      "y2_mm": 15250.0,
+      "id": "W-0081",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.175611249999998,
+        7.828163754949918
+      ],
+      "scene_end": [
+        12.450439249999999,
+        7.828163754949918
+      ]
+    },
+    {
+      "x1_mm": 29500.0,
+      "y1_mm": 15288.80689494526,
+      "x2_mm": 29500.0,
+      "y2_mm": 16803.03377591428,
+      "id": "W-0082",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.3941912499999995,
+        7.7893568600046565
+      ],
+      "scene_end": [
+        6.3941912499999995,
+        6.275129979035639
+      ]
+    },
+    {
+      "x1_mm": 30100.0,
+      "y1_mm": 15288.80689494526,
+      "x2_mm": 30100.0,
+      "y2_mm": 16803.03377591428,
+      "id": "W-0083",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.99419125,
+        7.7893568600046565
+      ],
+      "scene_end": [
+        6.99419125,
+        6.275129979035639
+      ]
+    },
+    {
+      "x1_mm": 30350.0,
+      "y1_mm": 15288.80689494526,
+      "x2_mm": 30350.0,
+      "y2_mm": 17902.069415327278,
+      "id": "W-0084",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.24419125,
+        7.7893568600046565
+      ],
+      "scene_end": [
+        7.24419125,
+        5.176094339622639
+      ]
+    },
+    {
+      "x1_mm": 19150.0,
+      "y1_mm": 15581.883065455391,
+      "x2_mm": 19150.0,
+      "y2_mm": 17352.55159562078,
+      "id": "W-0085",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.95580875,
+        7.496280689494526
+      ],
+      "scene_end": [
+        -3.95580875,
+        5.725612159329139
+      ]
+    },
+    {
+      "x1_mm": 19900.0,
+      "y1_mm": 15581.883065455391,
+      "x2_mm": 19900.0,
+      "y2_mm": 18146.299557419054,
+      "id": "W-0086",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.20580875,
+        7.496280689494526
+      ],
+      "scene_end": [
+        -3.20580875,
+        4.931864197530864
+      ]
+    },
+    {
+      "x1_mm": 4236.956749999999,
+      "y1_mm": 15850.0,
+      "x2_mm": 8486.123749999999,
+      "y2_mm": 15850.0,
+      "id": "W-0087",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.868852,
+        7.228163754949917
+      ],
+      "scene_end": [
+        -14.619685,
+        7.228163754949917
+      ]
+    },
+    {
+      "x1_mm": 21575.511749999998,
+      "y1_mm": 15850.0,
+      "x2_mm": 25214.16625,
+      "y2_mm": 15850.0,
+      "id": "W-0088",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.5302970000000022,
+        7.228163754949917
+      ],
+      "scene_end": [
+        2.108357499999998,
+        7.228163754949917
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 16033.708828325181,
+      "x2_mm": 26950.0,
+      "y2_mm": 17547.9357092942,
+      "id": "W-0089",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        7.044454926624736
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        5.530228045655717
+      ]
+    },
+    {
+      "x1_mm": 21575.511749999998,
+      "y1_mm": 16050.0,
+      "x2_mm": 25214.16625,
+      "y2_mm": 16050.0,
+      "id": "W-0090",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.5302970000000022,
+        7.028163754949917
+      ],
+      "scene_end": [
+        2.108357499999998,
+        7.028163754949917
+      ]
+    },
+    {
+      "x1_mm": 13650.0,
+      "y1_mm": 16375.631027253668,
+      "x2_mm": 13650.0,
+      "y2_mm": 21260.233869089214,
+      "id": "W-0091",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.455808750000001,
+        6.702532727696249
+      ],
+      "scene_end": [
+        -9.455808750000001,
+        1.8179298858607036
+      ]
+    },
+    {
+      "x1_mm": 13800.0,
+      "y1_mm": 16387.842534358257,
+      "x2_mm": 13800.0,
+      "y2_mm": 20100.14069415327,
+      "id": "W-0092",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.30580875,
+        6.6903212205916605
+      ],
+      "scene_end": [
+        -9.30580875,
+        2.9780230607966476
+      ]
+    },
+    {
+      "x1_mm": 14000.0,
+      "y1_mm": 16595.43815513627,
+      "x2_mm": 14000.0,
+      "y2_mm": 18695.817377125553,
+      "id": "W-0093",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.10580875,
+        6.482725599813646
+      ],
+      "scene_end": [
+        -9.10580875,
+        4.382346377824364
+      ]
+    },
+    {
+      "x1_mm": 20867.31725,
+      "y1_mm": 16700.0,
+      "x2_mm": 23809.9875,
+      "y2_mm": 16700.0,
+      "id": "W-0094",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.2384915000000003,
+        6.3781637549499175
+      ],
+      "scene_end": [
+        0.7041787499999991,
+        6.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 4236.956749999999,
+      "y1_mm": 17050.0,
+      "x2_mm": 8486.123749999999,
+      "y2_mm": 17050.0,
+      "id": "W-0095",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.868852,
+        6.028163754949917
+      ],
+      "scene_end": [
+        -14.619685,
+        6.028163754949917
+      ]
+    },
+    {
+      "x1_mm": 20085.86125,
+      "y1_mm": 17300.0,
+      "x2_mm": 26899.18075,
+      "y2_mm": 17300.0,
+      "id": "W-0096",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.0199474999999985,
+        5.778163754949917
+      ],
+      "scene_end": [
+        3.7933719999999993,
+        5.778163754949917
+      ]
+    },
+    {
+      "x1_mm": 27082.3345,
+      "y1_mm": 17300.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 17300.0,
+      "id": "W-0097",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.976525750000001,
+        5.778163754949917
+      ],
+      "scene_end": [
+        6.198791249999998,
+        5.778163754949917
+      ]
+    },
+    {
+      "x1_mm": 19487.559,
+      "y1_mm": 17550.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 17550.0,
+      "id": "W-0098",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.618249749999999,
+        5.528163754949917
+      ],
+      "scene_end": [
+        6.198791249999998,
+        5.528163754949917
+      ]
+    },
+    {
+      "x1_mm": 36750.0,
+      "y1_mm": 17804.377358490565,
+      "x2_mm": 36750.0,
+      "y2_mm": 21248.022361984626,
+      "id": "W-0099",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        13.64419125,
+        5.273786396459353
+      ],
+      "scene_end": [
+        13.64419125,
+        1.8301413929652917
+      ]
+    },
+    {
+      "x1_mm": 30293.63025,
+      "y1_mm": 17850.0,
+      "x2_mm": 32344.95225,
+      "y2_mm": 17850.0,
+      "id": "W-0100",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.187821499999998,
+        5.228163754949917
+      ],
+      "scene_end": [
+        9.239143499999999,
+        5.228163754949917
+      ]
+    },
+    {
+      "x1_mm": 33333.9825,
+      "y1_mm": 17850.0,
+      "x2_mm": 35348.67375,
+      "y2_mm": 17850.0,
+      "id": "W-0101",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        10.228173749999998,
+        5.228163754949917
+      ],
+      "scene_end": [
+        12.242865000000002,
+        5.228163754949917
+      ]
+    },
+    {
+      "x1_mm": 32100.0,
+      "y1_mm": 17889.85790822269,
+      "x2_mm": 32100.0,
+      "y2_mm": 22798.88376426741,
+      "id": "W-0102",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        8.99419125,
+        5.188305846727228
+      ],
+      "scene_end": [
+        8.99419125,
+        0.27927999068250575
+      ]
+    },
+    {
+      "x1_mm": 29500.0,
+      "y1_mm": 18085.24202189611,
+      "x2_mm": 29500.0,
+      "y2_mm": 19904.75658047985,
+      "id": "W-0103",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.3941912499999995,
+        4.992921733053809
+      ],
+      "scene_end": [
+        6.3941912499999995,
+        3.173407174470067
+      ]
+    },
+    {
+      "x1_mm": 29800.0,
+      "y1_mm": 18085.24202189611,
+      "x2_mm": 29800.0,
+      "y2_mm": 19904.75658047985,
+      "id": "W-0104",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.69419125,
+        4.992921733053809
+      ],
+      "scene_end": [
+        6.69419125,
+        3.173407174470067
+      ]
+    },
+    {
+      "x1_mm": 20085.86125,
+      "y1_mm": 18100.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 18100.0,
+      "id": "W-0105",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.0199474999999985,
+        4.978163754949917
+      ],
+      "scene_end": [
+        6.198791249999998,
+        4.978163754949917
+      ]
+    },
+    {
+      "x1_mm": 29487.75375,
+      "y1_mm": 18100.0,
+      "x2_mm": 32003.06525,
+      "y2_mm": 18100.0,
+      "id": "W-0106",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.381945,
+        4.978163754949917
+      ],
+      "scene_end": [
+        8.8972565,
+        4.978163754949917
+      ]
+    },
+    {
+      "x1_mm": 33600.0,
+      "y1_mm": 18121.876543209877,
+      "x2_mm": 33600.0,
+      "y2_mm": 20686.293035173538,
+      "id": "W-0107",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        10.49419125,
+        4.95628721174004
+      ],
+      "scene_end": [
+        10.49419125,
+        2.3918707197763798
+      ]
+    },
+    {
+      "x1_mm": 34200.0,
+      "y1_mm": 18121.876543209877,
+      "x2_mm": 34200.0,
+      "y2_mm": 20686.293035173538,
+      "id": "W-0108",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.09419125,
+        4.95628721174004
+      ],
+      "scene_end": [
+        11.09419125,
+        2.3918707197763798
+      ]
+    },
+    {
+      "x1_mm": 34500.0,
+      "y1_mm": 18121.876543209877,
+      "x2_mm": 34500.0,
+      "y2_mm": 20686.293035173538,
+      "id": "W-0109",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.39419125,
+        4.95628721174004
+      ],
+      "scene_end": [
+        11.39419125,
+        2.3918707197763798
+      ]
+    },
+    {
+      "x1_mm": 35000.0,
+      "y1_mm": 18121.876543209877,
+      "x2_mm": 35000.0,
+      "y2_mm": 20686.293035173538,
+      "id": "W-0110",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.89419125,
+        4.95628721174004
+      ],
+      "scene_end": [
+        11.89419125,
+        2.3918707197763798
+      ]
+    },
+    {
+      "x1_mm": 36450.0,
+      "y1_mm": 18121.876543209877,
+      "x2_mm": 36450.0,
+      "y2_mm": 20686.293035173538,
+      "id": "W-0111",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        13.34419125,
+        4.95628721174004
+      ],
+      "scene_end": [
+        13.34419125,
+        2.3918707197763798
+      ]
+    },
+    {
+      "x1_mm": 18750.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 18750.0,
+      "y2_mm": 20906.100163056137,
+      "id": "W-0112",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.3558087500000005,
+        4.736480083857441
+      ],
+      "scene_end": [
+        -4.3558087500000005,
+        2.1720635918937807
+      ]
+    },
+    {
+      "x1_mm": 21050.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 21050.0,
+      "y2_mm": 20906.100163056137,
+      "id": "W-0113",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.05580875,
+        4.736480083857441
+      ],
+      "scene_end": [
+        -2.05580875,
+        2.1720635918937807
+      ]
+    },
+    {
+      "x1_mm": 21250.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 21250.0,
+      "y2_mm": 20698.504542278126,
+      "id": "W-0114",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.8558087500000002,
+        4.736480083857441
+      ],
+      "scene_end": [
+        -1.8558087500000002,
+        2.3796592126717915
+      ]
+    },
+    {
+      "x1_mm": 23800.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 23800.0,
+      "y2_mm": 20698.504542278126,
+      "id": "W-0115",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.6941912499999998,
+        4.736480083857441
+      ],
+      "scene_end": [
+        0.6941912499999998,
+        2.3796592126717915
+      ]
+    },
+    {
+      "x1_mm": 24000.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 24000.0,
+      "y2_mm": 20698.504542278126,
+      "id": "W-0116",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8941912499999999,
+        4.736480083857441
+      ],
+      "scene_end": [
+        0.8941912499999999,
+        2.3796592126717915
+      ]
+    },
+    {
+      "x1_mm": 26500.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 26500.0,
+      "y2_mm": 20698.504542278126,
+      "id": "W-0117",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.39419125,
+        4.736480083857441
+      ],
+      "scene_end": [
+        3.39419125,
+        2.3796592126717915
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 26950.0,
+      "y2_mm": 20698.504542278126,
+      "id": "W-0118",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        4.736480083857441
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        2.3796592126717915
+      ]
+    },
+    {
+      "x1_mm": 29300.0,
+      "y1_mm": 18341.683671092476,
+      "x2_mm": 29300.0,
+      "y2_mm": 20698.504542278126,
+      "id": "W-0119",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.19419125,
+        4.736480083857441
+      ],
+      "scene_end": [
+        6.19419125,
+        2.3796592126717915
+      ]
+    },
+    {
+      "x1_mm": 3919.4902500000003,
+      "y1_mm": 18350.0,
+      "x2_mm": 9218.73875,
+      "y2_mm": 18350.0,
+      "id": "W-0120",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -19.186318500000002,
+        4.728163754949917
+      ],
+      "scene_end": [
+        -13.88707,
+        4.728163754949917
+      ]
+    },
+    {
+      "x1_mm": 18742.73375,
+      "y1_mm": 18350.0,
+      "x2_mm": 21050.471,
+      "y2_mm": 18350.0,
+      "id": "W-0121",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.363075000000001,
+        4.728163754949917
+      ],
+      "scene_end": [
+        -2.0553377499999987,
+        4.728163754949917
+      ]
+    },
+    {
+      "x1_mm": 21233.624750000003,
+      "y1_mm": 18350.0,
+      "x2_mm": 23797.77725,
+      "y2_mm": 18350.0,
+      "id": "W-0122",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.8721839999999974,
+        4.728163754949917
+      ],
+      "scene_end": [
+        0.691968499999999,
+        4.728163754949917
+      ]
+    },
+    {
+      "x1_mm": 23993.14125,
+      "y1_mm": 18350.0,
+      "x2_mm": 26545.0835,
+      "y2_mm": 18350.0,
+      "id": "W-0123",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8873325000000004,
+        4.728163754949917
+      ],
+      "scene_end": [
+        3.4392747500000005,
+        4.728163754949917
+      ]
+    },
+    {
+      "x1_mm": 26740.4475,
+      "y1_mm": 18350.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 18350.0,
+      "id": "W-0124",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.6346387499999984,
+        4.728163754949917
+      ],
+      "scene_end": [
+        6.198791249999998,
+        4.728163754949917
+      ]
+    },
+    {
+      "x1_mm": 15400.0,
+      "y1_mm": 18683.605870020965,
+      "x2_mm": 15400.0,
+      "y2_mm": 20906.100163056137,
+      "id": "W-0125",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -7.70580875,
+        4.394557884928952
+      ],
+      "scene_end": [
+        -7.70580875,
+        2.1720635918937807
+      ]
+    },
+    {
+      "x1_mm": 2283.31675,
+      "y1_mm": 18700.0,
+      "x2_mm": 3931.7005,
+      "y2_mm": 18700.0,
+      "id": "W-0126",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -20.822491999999997,
+        4.3781637549499175
+      ],
+      "scene_end": [
+        -19.17410825,
+        4.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 9206.5285,
+      "y1_mm": 18700.0,
+      "x2_mm": 10622.9175,
+      "y2_mm": 18700.0,
+      "id": "W-0127",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -13.89928025,
+        4.3781637549499175
+      ],
+      "scene_end": [
+        -12.48289125,
+        4.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 21636.563000000002,
+      "y1_mm": 18700.0,
+      "x2_mm": 23394.839,
+      "y2_mm": 18700.0,
+      "id": "W-0128",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.4692457499999982,
+        4.3781637549499175
+      ],
+      "scene_end": [
+        0.2890302499999998,
+        4.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 24383.86925,
+      "y1_mm": 18700.0,
+      "x2_mm": 26154.355499999998,
+      "y2_mm": 18700.0,
+      "id": "W-0129",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.2780604999999996,
+        4.3781637549499175
+      ],
+      "scene_end": [
+        3.0485467499999976,
+        4.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 27143.385749999998,
+      "y1_mm": 18700.0,
+      "x2_mm": 28901.66175,
+      "y2_mm": 18700.0,
+      "id": "W-0130",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        4.037576999999997,
+        4.3781637549499175
+      ],
+      "scene_end": [
+        5.795852999999999,
+        4.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 41282.85525,
+      "y1_mm": 18700.0,
+      "x2_mm": 44762.7765,
+      "y2_mm": 18700.0,
+      "id": "W-0131",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        18.1770465,
+        4.3781637549499175
+      ],
+      "scene_end": [
+        21.65696775,
+        4.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 21650.0,
+      "y1_mm": 18744.663405543906,
+      "x2_mm": 21650.0,
+      "y2_mm": 20381.005357558817,
+      "id": "W-0132",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.45580875,
+        4.333500349406011
+      ],
+      "scene_end": [
+        -1.45580875,
+        2.6971583973911
+      ]
+    },
+    {
+      "x1_mm": 23300.0,
+      "y1_mm": 18744.663405543906,
+      "x2_mm": 23300.0,
+      "y2_mm": 20381.005357558817,
+      "id": "W-0133",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.19419124999999984,
+        4.333500349406011
+      ],
+      "scene_end": [
+        0.19419124999999984,
+        2.6971583973911
+      ]
+    },
+    {
+      "x1_mm": 24350.0,
+      "y1_mm": 18744.663405543906,
+      "x2_mm": 24350.0,
+      "y2_mm": 20381.005357558817,
+      "id": "W-0134",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.2441912499999999,
+        4.333500349406011
+      ],
+      "scene_end": [
+        1.2441912499999999,
+        2.6971583973911
+      ]
+    },
+    {
+      "x1_mm": 26150.0,
+      "y1_mm": 18744.663405543906,
+      "x2_mm": 26150.0,
+      "y2_mm": 20381.005357558817,
+      "id": "W-0135",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.04419125,
+        4.333500349406011
+      ],
+      "scene_end": [
+        3.04419125,
+        2.6971583973911
+      ]
+    },
+    {
+      "x1_mm": 28900.0,
+      "y1_mm": 18744.663405543906,
+      "x2_mm": 28900.0,
+      "y2_mm": 20381.005357558817,
+      "id": "W-0136",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        5.79419125,
+        4.333500349406011
+      ],
+      "scene_end": [
+        5.79419125,
+        2.6971583973911
+      ]
+    },
+    {
+      "x1_mm": 15200.0,
+      "y1_mm": 18891.201490798976,
+      "x2_mm": 15200.0,
+      "y2_mm": 20906.100163056137,
+      "id": "W-0137",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -7.90580875,
+        4.186962264150941
+      ],
+      "scene_end": [
+        -7.90580875,
+        2.1720635918937807
+      ]
+    },
+    {
+      "x1_mm": 9206.5285,
+      "y1_mm": 18950.0,
+      "x2_mm": 10622.9175,
+      "y2_mm": 18950.0,
+      "id": "W-0138",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -13.89928025,
+        4.1281637549499175
+      ],
+      "scene_end": [
+        -12.48289125,
+        4.1281637549499175
+      ]
+    },
+    {
+      "x1_mm": 40721.18375,
+      "y1_mm": 18950.0,
+      "x2_mm": 44762.7765,
+      "y2_mm": 18950.0,
+      "id": "W-0139",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.615374999999997,
+        4.1281637549499175
+      ],
+      "scene_end": [
+        21.65696775,
+        4.1281637549499175
+      ]
+    },
+    {
+      "x1_mm": 3919.4902500000003,
+      "y1_mm": 19250.0,
+      "x2_mm": 9218.73875,
+      "y2_mm": 19250.0,
+      "id": "W-0140",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -19.186318500000002,
+        3.8281637549499172
+      ],
+      "scene_end": [
+        -13.88707,
+        3.8281637549499172
+      ]
+    },
+    {
+      "x1_mm": 5763.237999999999,
+      "y1_mm": 19700.0,
+      "x2_mm": 7374.991,
+      "y2_mm": 19700.0,
+      "id": "W-0141",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -17.34257075,
+        3.3781637549499175
+      ],
+      "scene_end": [
+        -15.73081775,
+        3.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 29487.75375,
+      "y1_mm": 19900.0,
+      "x2_mm": 32198.42925,
+      "y2_mm": 19900.0,
+      "id": "W-0142",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.381945,
+        3.1781637549499173
+      ],
+      "scene_end": [
+        9.0926205,
+        3.1781637549499173
+      ]
+    },
+    {
+      "x1_mm": 10900.0,
+      "y1_mm": 20039.08315863033,
+      "x2_mm": 10900.0,
+      "y2_mm": 25839.54903331004,
+      "id": "W-0143",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.205808750000001,
+        3.039080596319589
+      ],
+      "scene_end": [
+        -12.205808750000001,
+        -2.7613852783601214
+      ]
+    },
+    {
+      "x1_mm": 10600.0,
+      "y1_mm": 20051.294665734917,
+      "x2_mm": 10600.0,
+      "y2_mm": 25827.33752620545,
+      "id": "W-0144",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.50580875,
+        3.0268690892150008
+      ],
+      "scene_end": [
+        -12.50580875,
+        -2.749173771255533
+      ]
+    },
+    {
+      "x1_mm": 29487.75375,
+      "y1_mm": 20100.0,
+      "x2_mm": 32003.06525,
+      "y2_mm": 20100.0,
+      "id": "W-0145",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.381945,
+        2.978163754949917
+      ],
+      "scene_end": [
+        8.8972565,
+        2.978163754949917
+      ]
+    },
+    {
+      "x1_mm": 40500.0,
+      "y1_mm": 20222.255765199163,
+      "x2_mm": 40500.0,
+      "y2_mm": 25363.300256231076,
+      "id": "W-0146",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.39419125,
+        2.8559079897507544
+      ],
+      "scene_end": [
+        17.39419125,
+        -2.2851365012811584
+      ]
+    },
+    {
+      "x1_mm": 21233.624750000003,
+      "y1_mm": 20450.0,
+      "x2_mm": 23797.77725,
+      "y2_mm": 20450.0,
+      "id": "W-0147",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.8721839999999974,
+        2.6281637549499175
+      ],
+      "scene_end": [
+        0.691968499999999,
+        2.6281637549499175
+      ]
+    },
+    {
+      "x1_mm": 23993.14125,
+      "y1_mm": 20450.0,
+      "x2_mm": 26545.0835,
+      "y2_mm": 20450.0,
+      "id": "W-0148",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8873325000000004,
+        2.6281637549499175
+      ],
+      "scene_end": [
+        3.4392747500000005,
+        2.6281637549499175
+      ]
+    },
+    {
+      "x1_mm": 26740.4475,
+      "y1_mm": 20450.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 20450.0,
+      "id": "W-0149",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.6346387499999984,
+        2.6281637549499175
+      ],
+      "scene_end": [
+        6.198791249999998,
+        2.6281637549499175
+      ]
+    },
+    {
+      "x1_mm": 21233.624750000003,
+      "y1_mm": 20700.0,
+      "x2_mm": 23797.77725,
+      "y2_mm": 20700.0,
+      "id": "W-0150",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.8721839999999974,
+        2.3781637549499175
+      ],
+      "scene_end": [
+        0.691968499999999,
+        2.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 23993.14125,
+      "y1_mm": 20700.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 20700.0,
+      "id": "W-0151",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8873325000000004,
+        2.3781637549499175
+      ],
+      "scene_end": [
+        6.198791249999998,
+        2.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 29487.75375,
+      "y1_mm": 20700.0,
+      "x2_mm": 31905.38325,
+      "y2_mm": 20700.0,
+      "id": "W-0152",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.381945,
+        2.3781637549499175
+      ],
+      "scene_end": [
+        8.799574499999999,
+        2.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 32222.849749999998,
+      "y1_mm": 20700.0,
+      "x2_mm": 34225.33075,
+      "y2_mm": 20700.0,
+      "id": "W-0153",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.117040999999997,
+        2.3781637549499175
+      ],
+      "scene_end": [
+        11.119522000000002,
+        2.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 34469.53575,
+      "y1_mm": 20700.0,
+      "x2_mm": 36472.01675,
+      "y2_mm": 20700.0,
+      "id": "W-0154",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.363727000000003,
+        2.3781637549499175
+      ],
+      "scene_end": [
+        13.366208000000002,
+        2.3781637549499175
+      ]
+    },
+    {
+      "x1_mm": 40850.0,
+      "y1_mm": 20918.311670160725,
+      "x2_mm": 40850.0,
+      "y2_mm": 24667.24435126951,
+      "id": "W-0155",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.74419125,
+        2.1598520847891924
+      ],
+      "scene_end": [
+        17.74419125,
+        -1.5890805963195926
+      ]
+    },
+    {
+      "x1_mm": 13626.639000000001,
+      "y1_mm": 21050.0,
+      "x2_mm": 36777.273,
+      "y2_mm": 21050.0,
+      "id": "W-0156",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.479169749999999,
+        2.0281637549499174
+      ],
+      "scene_end": [
+        13.671464250000001,
+        2.0281637549499174
+      ]
+    },
+    {
+      "x1_mm": 13800.0,
+      "y1_mm": 21235.810854880037,
+      "x2_mm": 13800.0,
+      "y2_mm": 22798.88376426741,
+      "id": "W-0157",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.30580875,
+        1.84235290006988
+      ],
+      "scene_end": [
+        -9.30580875,
+        0.27927999068250575
+      ]
+    },
+    {
+      "x1_mm": 41929.9985,
+      "y1_mm": 22650.0,
+      "x2_mm": 43859.218,
+      "y2_mm": 22650.0,
+      "id": "W-0158",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        18.824189750000002,
+        0.4281637549499174
+      ],
+      "scene_end": [
+        20.75340925,
+        0.4281637549499174
+      ]
+    },
+    {
+      "x1_mm": 41200.0,
+      "y1_mm": 22920.9988353133,
+      "x2_mm": 41200.0,
+      "y2_mm": 25131.281621243885,
+      "id": "W-0159",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        18.09419125,
+        0.1571649196366161
+      ],
+      "scene_end": [
+        18.09419125,
+        -2.0531178662939675
+      ]
+    },
+    {
+      "x1_mm": 41209.59375,
+      "y1_mm": 22950.0,
+      "x2_mm": 44555.20225,
+      "y2_mm": 22950.0,
+      "id": "W-0160",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        18.103785,
+        0.12816375494991736
+      ],
+      "scene_end": [
+        21.449393500000003,
+        0.12816375494991736
+      ]
+    },
+    {
+      "x1_mm": 13800.0,
+      "y1_mm": 23189.651991614257,
+      "x2_mm": 13800.0,
+      "y2_mm": 24813.782436524576,
+      "id": "W-0161",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.30580875,
+        -0.11148823666433964
+      ],
+      "scene_end": [
+        -9.30580875,
+        -1.7356186815746586
+      ]
+    },
+    {
+      "x1_mm": 13650.0,
+      "y1_mm": 24728.301886792455,
+      "x2_mm": 13650.0,
+      "y2_mm": 29612.904728628,
+      "id": "W-0162",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.455808750000001,
+        -1.6501381318425374
+      ],
+      "scene_end": [
+        -9.455808750000001,
+        -6.534740973678082
+      ]
+    },
+    {
+      "x1_mm": 30900.0,
+      "y1_mm": 24740.513393897043,
+      "x2_mm": 30900.0,
+      "y2_mm": 30003.672955974842,
+      "id": "W-0163",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.79419125,
+        -1.6623496389471257
+      ],
+      "scene_end": [
+        7.79419125,
+        -6.925509201024925
+      ]
+    },
+    {
+      "x1_mm": 36750.0,
+      "y1_mm": 24740.513393897043,
+      "x2_mm": 36750.0,
+      "y2_mm": 27182.814814814814,
+      "id": "W-0164",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        13.64419125,
+        -1.6623496389471257
+      ],
+      "scene_end": [
+        13.64419125,
+        -4.104651059864897
+      ]
+    },
+    {
+      "x1_mm": 13626.639000000001,
+      "y1_mm": 24750.0,
+      "x2_mm": 29951.74325,
+      "y2_mm": 24750.0,
+      "id": "W-0165",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.479169749999999,
+        -1.6718362450500825
+      ],
+      "scene_end": [
+        6.845934499999999,
+        -1.6718362450500825
+      ]
+    },
+    {
+      "x1_mm": 30940.7735,
+      "y1_mm": 24750.0,
+      "x2_mm": 36777.273,
+      "y2_mm": 24750.0,
+      "id": "W-0166",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.834964749999999,
+        -1.6718362450500825
+      ],
+      "scene_end": [
+        13.671464250000001,
+        -1.6718362450500825
+      ]
+    },
+    {
+      "x1_mm": 32100.0,
+      "y1_mm": 24887.051479152105,
+      "x2_mm": 32100.0,
+      "y2_mm": 31798.764500349404,
+      "id": "W-0167",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        8.99419125,
+        -1.8088877242021881
+      ],
+      "scene_end": [
+        8.99419125,
+        -8.720600745399485
+      ]
+    },
+    {
+      "x1_mm": 13773.161999999998,
+      "y1_mm": 25000.0,
+      "x2_mm": 21880.768,
+      "y2_mm": 25000.0,
+      "id": "W-0168",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.332646750000002,
+        -1.9218362450500825
+      ],
+      "scene_end": [
+        -1.22504075,
+        -1.9218362450500825
+      ]
+    },
+    {
+      "x1_mm": 23162.844250000002,
+      "y1_mm": 25000.0,
+      "x2_mm": 24628.074249999998,
+      "y2_mm": 25000.0,
+      "id": "W-0169",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.05703550000000177,
+        -1.9218362450500825
+      ],
+      "scene_end": [
+        1.5222654999999976,
+        -1.9218362450500825
+      ]
+    },
+    {
+      "x1_mm": 25910.1505,
+      "y1_mm": 25000.0,
+      "x2_mm": 27375.3805,
+      "y2_mm": 25000.0,
+      "id": "W-0170",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.8043417499999994,
+        -1.9218362450500825
+      ],
+      "scene_end": [
+        4.269571749999999,
+        -1.9218362450500825
+      ]
+    },
+    {
+      "x1_mm": 32918.834,
+      "y1_mm": 25000.0,
+      "x2_mm": 36130.12975,
+      "y2_mm": 25000.0,
+      "id": "W-0171",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.813025250000003,
+        -1.9218362450500825
+      ],
+      "scene_end": [
+        13.024321,
+        -1.9218362450500825
+      ]
+    },
+    {
+      "x1_mm": 14600.0,
+      "y1_mm": 25082.43559282553,
+      "x2_mm": 14600.0,
+      "y2_mm": 27097.334265082696,
+      "id": "W-0172",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -8.50580875,
+        -2.0042718378756144
+      ],
+      "scene_end": [
+        -8.50580875,
+        -4.019170510132779
+      ]
+    },
+    {
+      "x1_mm": 14800.0,
+      "y1_mm": 25082.43559282553,
+      "x2_mm": 14800.0,
+      "y2_mm": 28403.9655252737,
+      "id": "W-0173",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -8.30580875,
+        -2.0042718378756144
+      ],
+      "scene_end": [
+        -8.30580875,
+        -5.325801770323782
+      ]
+    },
+    {
+      "x1_mm": 18350.0,
+      "y1_mm": 25082.43559282553,
+      "x2_mm": 18350.0,
+      "y2_mm": 31798.764500349404,
+      "id": "W-0174",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.75580875,
+        -2.0042718378756144
+      ],
+      "scene_end": [
+        -4.75580875,
+        -8.720600745399485
+      ]
+    },
+    {
+      "x1_mm": 29500.0,
+      "y1_mm": 25082.43559282553,
+      "x2_mm": 29500.0,
+      "y2_mm": 30003.672955974842,
+      "id": "W-0175",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.3941912499999995,
+        -2.0042718378756144
+      ],
+      "scene_end": [
+        6.3941912499999995,
+        -6.925509201024925
+      ]
+    },
+    {
+      "x1_mm": 31200.0,
+      "y1_mm": 25082.43559282553,
+      "x2_mm": 31200.0,
+      "y2_mm": 30003.672955974842,
+      "id": "W-0176",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        8.09419125,
+        -2.0042718378756144
+      ],
+      "scene_end": [
+        8.09419125,
+        -6.925509201024925
+      ]
+    },
+    {
+      "x1_mm": 21050.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 21050.0,
+      "y2_mm": 27646.852084789192,
+      "id": "W-0177",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.05580875,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        -2.05580875,
+        -4.568688329839275
+      ]
+    },
+    {
+      "x1_mm": 21250.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 21250.0,
+      "y2_mm": 27646.852084789192,
+      "id": "W-0178",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.8558087500000002,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        -1.8558087500000002,
+        -4.568688329839275
+      ]
+    },
+    {
+      "x1_mm": 23800.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 23800.0,
+      "y2_mm": 27646.852084789192,
+      "id": "W-0179",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.6941912499999998,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        0.6941912499999998,
+        -4.568688329839275
+      ]
+    },
+    {
+      "x1_mm": 24000.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 24000.0,
+      "y2_mm": 27646.852084789192,
+      "id": "W-0180",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8941912499999999,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        0.8941912499999999,
+        -4.568688329839275
+      ]
+    },
+    {
+      "x1_mm": 26500.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 26500.0,
+      "y2_mm": 27646.852084789192,
+      "id": "W-0181",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.39419125,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        3.39419125,
+        -4.568688329839275
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 26950.0,
+      "y2_mm": 27646.852084789192,
+      "id": "W-0182",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        -4.568688329839275
+      ]
+    },
+    {
+      "x1_mm": 29300.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 29300.0,
+      "y2_mm": 27646.852084789192,
+      "id": "W-0183",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.19419125,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        6.19419125,
+        -4.568688329839275
+      ]
+    },
+    {
+      "x1_mm": 31850.0,
+      "y1_mm": 25290.031213603543,
+      "x2_mm": 31850.0,
+      "y2_mm": 30003.672955974842,
+      "id": "W-0184",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        8.74419125,
+        -2.2118674586536256
+      ],
+      "scene_end": [
+        8.74419125,
+        -6.925509201024925
+      ]
+    },
+    {
+      "x1_mm": 18034.53925,
+      "y1_mm": 25300.0,
+      "x2_mm": 21050.471,
+      "y2_mm": 25300.0,
+      "id": "W-0185",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -5.071269499999999,
+        -2.2218362450500826
+      ],
+      "scene_end": [
+        -2.0553377499999987,
+        -2.2218362450500826
+      ]
+    },
+    {
+      "x1_mm": 21233.624750000003,
+      "y1_mm": 25300.0,
+      "x2_mm": 23797.77725,
+      "y2_mm": 25300.0,
+      "id": "W-0186",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.8721839999999974,
+        -2.2218362450500826
+      ],
+      "scene_end": [
+        0.691968499999999,
+        -2.2218362450500826
+      ]
+    },
+    {
+      "x1_mm": 23993.14125,
+      "y1_mm": 25300.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 25300.0,
+      "id": "W-0187",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8873325000000004,
+        -2.2218362450500826
+      ],
+      "scene_end": [
+        6.198791249999998,
+        -2.2218362450500826
+      ]
+    },
+    {
+      "x1_mm": 32222.849749999998,
+      "y1_mm": 25300.0,
+      "x2_mm": 36472.01675,
+      "y2_mm": 25300.0,
+      "id": "W-0188",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.117040999999997,
+        -2.2218362450500826
+      ],
+      "scene_end": [
+        13.366208000000002,
+        -2.2218362450500826
+      ]
+    },
+    {
+      "x1_mm": 36450.0,
+      "y1_mm": 25302.24272070813,
+      "x2_mm": 36450.0,
+      "y2_mm": 27170.60330771023,
+      "id": "W-0189",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        13.34419125,
+        -2.2240789657582134
+      ],
+      "scene_end": [
+        13.34419125,
+        -4.092439552760312
+      ]
+    },
+    {
+      "x1_mm": 13800.0,
+      "y1_mm": 25888.395061728395,
+      "x2_mm": 13800.0,
+      "y2_mm": 29600.69322152341,
+      "id": "W-0190",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.30580875,
+        -2.810231306778478
+      ],
+      "scene_end": [
+        -9.30580875,
+        -6.5225294665734905
+      ]
+    },
+    {
+      "x1_mm": 5763.237999999999,
+      "y1_mm": 26300.0,
+      "x2_mm": 7374.991,
+      "y2_mm": 26300.0,
+      "id": "W-0191",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -17.34257075,
+        -3.2218362450500826
+      ],
+      "scene_end": [
+        -15.73081775,
+        -3.2218362450500826
+      ]
+    },
+    {
+      "x1_mm": 3919.4902500000003,
+      "y1_mm": 26750.0,
+      "x2_mm": 9218.73875,
+      "y2_mm": 26750.0,
+      "id": "W-0192",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -19.186318500000002,
+        -3.6718362450500828
+      ],
+      "scene_end": [
+        -13.88707,
+        -3.6718362450500828
+      ]
+    },
+    {
+      "x1_mm": 10900.0,
+      "y1_mm": 26828.681108781737,
+      "x2_mm": 10900.0,
+      "y2_mm": 31945.302585604473,
+      "id": "W-0193",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.205808750000001,
+        -3.7505173538318193
+      ],
+      "scene_end": [
+        -12.205808750000001,
+        -8.867138830654556
+      ]
+    },
+    {
+      "x1_mm": 2271.1065,
+      "y1_mm": 26950.0,
+      "x2_mm": 3931.7005,
+      "y2_mm": 26950.0,
+      "id": "W-0194",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -20.834702250000003,
+        -3.8718362450500825
+      ],
+      "scene_end": [
+        -19.17410825,
+        -3.8718362450500825
+      ]
+    },
+    {
+      "x1_mm": 9206.5285,
+      "y1_mm": 26950.0,
+      "x2_mm": 10622.9175,
+      "y2_mm": 26950.0,
+      "id": "W-0195",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -13.89928025,
+        -3.8718362450500825
+      ],
+      "scene_end": [
+        -12.48289125,
+        -3.8718362450500825
+      ]
+    },
+    {
+      "x1_mm": 41282.85525,
+      "y1_mm": 26950.0,
+      "x2_mm": 44567.4125,
+      "y2_mm": 26950.0,
+      "id": "W-0196",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        18.1770465,
+        -3.8718362450500825
+      ],
+      "scene_end": [
+        21.46160375,
+        -3.8718362450500825
+      ]
+    },
+    {
+      "x1_mm": 17450.0,
+      "y1_mm": 27085.122757978104,
+      "x2_mm": 17450.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0197",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -5.65580875,
+        -4.006959003028187
+      ],
+      "scene_end": [
+        -5.65580875,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 2429.83975,
+      "y1_mm": 27250.0,
+      "x2_mm": 3931.7005,
+      "y2_mm": 27250.0,
+      "id": "W-0198",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -20.675969000000002,
+        -4.171836245050082
+      ],
+      "scene_end": [
+        -19.17410825,
+        -4.171836245050082
+      ]
+    },
+    {
+      "x1_mm": 9206.5285,
+      "y1_mm": 27250.0,
+      "x2_mm": 10622.9175,
+      "y2_mm": 27250.0,
+      "id": "W-0199",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -13.89928025,
+        -4.171836245050082
+      ],
+      "scene_end": [
+        -12.48289125,
+        -4.171836245050082
+      ]
+    },
+    {
+      "x1_mm": 41282.85525,
+      "y1_mm": 27250.0,
+      "x2_mm": 44567.4125,
+      "y2_mm": 27250.0,
+      "id": "W-0200",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        18.1770465,
+        -4.171836245050082
+      ],
+      "scene_end": [
+        21.46160375,
+        -4.171836245050082
+      ]
+    },
+    {
+      "x1_mm": 10600.0,
+      "y1_mm": 27280.506871651523,
+      "x2_mm": 10600.0,
+      "y2_mm": 31945.302585604473,
+      "id": "W-0201",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.50580875,
+        -4.202343116701606
+      ],
+      "scene_end": [
+        -12.50580875,
+        -8.867138830654556
+      ]
+    },
+    {
+      "x1_mm": 22300.0,
+      "y1_mm": 27634.6405776846,
+      "x2_mm": 22300.0,
+      "y2_mm": 29698.38527836012,
+      "id": "W-0202",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.8058087500000002,
+        -4.556476822734683
+      ],
+      "scene_end": [
+        -0.8058087500000002,
+        -6.620221523410204
+      ]
+    },
+    {
+      "x1_mm": 3919.4902500000003,
+      "y1_mm": 27650.0,
+      "x2_mm": 9218.73875,
+      "y2_mm": 27650.0,
+      "id": "W-0203",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -19.186318500000002,
+        -4.571836245050083
+      ],
+      "scene_end": [
+        -13.88707,
+        -4.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 18486.3185,
+      "y1_mm": 27650.0,
+      "x2_mm": 21050.471,
+      "y2_mm": 27650.0,
+      "id": "W-0204",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.619490249999999,
+        -4.571836245050083
+      ],
+      "scene_end": [
+        -2.0553377499999987,
+        -4.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 21233.624750000003,
+      "y1_mm": 27650.0,
+      "x2_mm": 23797.77725,
+      "y2_mm": 27650.0,
+      "id": "W-0205",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.8721839999999974,
+        -4.571836245050083
+      ],
+      "scene_end": [
+        0.691968499999999,
+        -4.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 23993.14125,
+      "y1_mm": 27650.0,
+      "x2_mm": 26545.0835,
+      "y2_mm": 27650.0,
+      "id": "W-0206",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        0.8873325000000004,
+        -4.571836245050083
+      ],
+      "scene_end": [
+        3.4392747500000005,
+        -4.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 26740.4475,
+      "y1_mm": 27650.0,
+      "x2_mm": 29524.3845,
+      "y2_mm": 27650.0,
+      "id": "W-0207",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.6346387499999984,
+        -4.571836245050083
+      ],
+      "scene_end": [
+        6.41857575,
+        -4.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 21500.0,
+      "y1_mm": 27842.23619846261,
+      "x2_mm": 21500.0,
+      "y2_mm": 29930.40391334731,
+      "id": "W-0208",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.6058087500000002,
+        -4.764072443512694
+      ],
+      "scene_end": [
+        -1.6058087500000002,
+        -6.852240158397391
+      ]
+    },
+    {
+      "x1_mm": 21650.0,
+      "y1_mm": 27842.23619846261,
+      "x2_mm": 21650.0,
+      "y2_mm": 29698.38527836012,
+      "id": "W-0209",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -1.45580875,
+        -4.764072443512694
+      ],
+      "scene_end": [
+        -1.45580875,
+        -6.620221523410204
+      ]
+    },
+    {
+      "x1_mm": 18522.949249999998,
+      "y1_mm": 27850.0,
+      "x2_mm": 21502.250249999997,
+      "y2_mm": 27850.0,
+      "id": "W-0210",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.582859500000002,
+        -4.771836245050083
+      ],
+      "scene_end": [
+        -1.6035585000000028,
+        -4.771836245050083
+      ]
+    },
+    {
+      "x1_mm": 22491.2805,
+      "y1_mm": 27850.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 27850.0,
+      "id": "W-0211",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6145282499999994,
+        -4.771836245050083
+      ],
+      "scene_end": [
+        6.198791249999998,
+        -4.771836245050083
+      ]
+    },
+    {
+      "x1_mm": 36750.0,
+      "y1_mm": 28171.946890286512,
+      "x2_mm": 36750.0,
+      "y2_mm": 31945.302585604473,
+      "id": "W-0212",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        13.64419125,
+        -5.0937831353365945
+      ],
+      "scene_end": [
+        13.64419125,
+        -8.867138830654556
+      ]
+    },
+    {
+      "x1_mm": 22491.2805,
+      "y1_mm": 28400.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 28400.0,
+      "id": "W-0213",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6145282499999994,
+        -5.321836245050083
+      ],
+      "scene_end": [
+        6.198791249999998,
+        -5.321836245050083
+      ]
+    },
+    {
+      "x1_mm": 32222.849749999998,
+      "y1_mm": 28400.0,
+      "x2_mm": 36472.01675,
+      "y2_mm": 28400.0,
+      "id": "W-0214",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.117040999999997,
+        -5.321836245050083
+      ],
+      "scene_end": [
+        13.366208000000002,
+        -5.321836245050083
+      ]
+    },
+    {
+      "x1_mm": 24350.0,
+      "y1_mm": 28587.138131842534,
+      "x2_mm": 24350.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0215",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.2441912499999999,
+        -5.508974376892616
+      ],
+      "scene_end": [
+        1.2441912499999999,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 27800.0,
+      "y1_mm": 28587.138131842534,
+      "x2_mm": 27800.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0216",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        4.69419125,
+        -5.508974376892616
+      ],
+      "scene_end": [
+        4.69419125,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 29300.0,
+      "y1_mm": 28587.138131842534,
+      "x2_mm": 29300.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0217",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.19419125,
+        -5.508974376892616
+      ],
+      "scene_end": [
+        6.19419125,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 32350.0,
+      "y1_mm": 28648.195667365482,
+      "x2_mm": 32350.0,
+      "y2_mm": 31945.302585604473,
+      "id": "W-0218",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.24419125,
+        -5.570031912415565
+      ],
+      "scene_end": [
+        9.24419125,
+        -8.867138830654556
+      ]
+    },
+    {
+      "x1_mm": 22491.2805,
+      "y1_mm": 28650.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 28650.0,
+      "id": "W-0219",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6145282499999994,
+        -5.571836245050083
+      ],
+      "scene_end": [
+        6.198791249999998,
+        -5.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 32332.742000000002,
+      "y1_mm": 28650.0,
+      "x2_mm": 36545.278249999996,
+      "y2_mm": 28650.0,
+      "id": "W-0220",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.226933250000002,
+        -5.571836245050083
+      ],
+      "scene_end": [
+        13.439469499999996,
+        -5.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 4615.4745,
+      "y1_mm": 28850.0,
+      "x2_mm": 8852.43125,
+      "y2_mm": 28850.0,
+      "id": "W-0221",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.49033425,
+        -5.771836245050083
+      ],
+      "scene_end": [
+        -14.253377500000001,
+        -5.771836245050083
+      ]
+    },
+    {
+      "x1_mm": 32332.742000000002,
+      "y1_mm": 29000.0,
+      "x2_mm": 36545.278249999996,
+      "y2_mm": 29000.0,
+      "id": "W-0222",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.226933250000002,
+        -5.921836245050082
+      ],
+      "scene_end": [
+        13.439469499999996,
+        -5.921836245050082
+      ]
+    },
+    {
+      "x1_mm": 28550.0,
+      "y1_mm": 29246.559515490335,
+      "x2_mm": 28550.0,
+      "y2_mm": 30736.363382250172,
+      "id": "W-0223",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        5.44419125,
+        -6.168395760540418
+      ],
+      "scene_end": [
+        5.44419125,
+        -7.658199627300255
+      ]
+    },
+    {
+      "x1_mm": 25629.31475,
+      "y1_mm": 29250.0,
+      "x2_mm": 28547.5645,
+      "y2_mm": 29250.0,
+      "id": "W-0224",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.523506000000001,
+        -6.171836245050082
+      ],
+      "scene_end": [
+        5.4417557500000004,
+        -6.171836245050082
+      ]
+    },
+    {
+      "x1_mm": 32332.742000000002,
+      "y1_mm": 29250.0,
+      "x2_mm": 35751.612,
+      "y2_mm": 29250.0,
+      "id": "W-0225",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        9.226933250000002,
+        -6.171836245050082
+      ],
+      "scene_end": [
+        12.64580325,
+        -6.171836245050082
+      ]
+    },
+    {
+      "x1_mm": 40500.0,
+      "y1_mm": 29783.865828092243,
+      "x2_mm": 40500.0,
+      "y2_mm": 31749.918471931047,
+      "id": "W-0226",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.39419125,
+        -6.705702073142326
+      ],
+      "scene_end": [
+        17.39419125,
+        -8.67175471698113
+      ]
+    },
+    {
+      "x1_mm": 40850.0,
+      "y1_mm": 29783.865828092243,
+      "x2_mm": 40850.0,
+      "y2_mm": 31749.918471931047,
+      "id": "W-0227",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.74419125,
+        -6.705702073142326
+      ],
+      "scene_end": [
+        17.74419125,
+        -8.67175471698113
+      ]
+    },
+    {
+      "x1_mm": 17650.0,
+      "y1_mm": 29942.6154204519,
+      "x2_mm": 17650.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0228",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -5.45580875,
+        -6.864451665501983
+      ],
+      "scene_end": [
+        -5.45580875,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 4615.4745,
+      "y1_mm": 30050.0,
+      "x2_mm": 8852.43125,
+      "y2_mm": 30050.0,
+      "id": "W-0229",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.49033425,
+        -6.971836245050083
+      ],
+      "scene_end": [
+        -14.253377500000001,
+        -6.971836245050083
+      ]
+    },
+    {
+      "x1_mm": 24212.925750000002,
+      "y1_mm": 30050.0,
+      "x2_mm": 27863.7905,
+      "y2_mm": 30050.0,
+      "id": "W-0230",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.107117000000002,
+        -6.971836245050083
+      ],
+      "scene_end": [
+        4.757981749999999,
+        -6.971836245050083
+      ]
+    },
+    {
+      "x1_mm": 29487.75375,
+      "y1_mm": 30050.0,
+      "x2_mm": 32003.06525,
+      "y2_mm": 30050.0,
+      "id": "W-0231",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.381945,
+        -6.971836245050083
+      ],
+      "scene_end": [
+        8.8972565,
+        -6.971836245050083
+      ]
+    },
+    {
+      "x1_mm": 24600.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 24600.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0232",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.4941912499999999,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        1.4941912499999999,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 24850.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 24850.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0233",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.7441912499999999,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        1.7441912499999999,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 25100.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 25100.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0234",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.9941912499999999,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        1.9941912499999999,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 25350.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 25350.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0235",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.2441912499999996,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        2.2441912499999996,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 25650.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 25650.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0236",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.54419125,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        2.54419125,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 25900.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 25900.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0237",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.79419125,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        2.79419125,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 26150.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 26150.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0238",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.04419125,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        3.04419125,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 26500.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 26500.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0239",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.39419125,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        3.39419125,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 26950.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0240",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 27550.0,
+      "y1_mm": 30064.73049149779,
+      "x2_mm": 27550.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0241",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        4.44419125,
+        -6.986566736547873
+      ],
+      "scene_end": [
+        4.44419125,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 29500.0,
+      "y1_mm": 30186.845562543676,
+      "x2_mm": 29500.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0242",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.3941912499999995,
+        -7.108681807593759
+      ],
+      "scene_end": [
+        6.3941912499999995,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 30500.0,
+      "y1_mm": 30186.845562543676,
+      "x2_mm": 30500.0,
+      "y2_mm": 31603.380386675984,
+      "id": "W-0243",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.3941912499999995,
+        -7.108681807593759
+      ],
+      "scene_end": [
+        7.3941912499999995,
+        -8.525216631726067
+      ]
+    },
+    {
+      "x1_mm": 30700.0,
+      "y1_mm": 30186.845562543676,
+      "x2_mm": 30700.0,
+      "y2_mm": 31798.764500349404,
+      "id": "W-0244",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.59419125,
+        -7.108681807593759
+      ],
+      "scene_end": [
+        7.59419125,
+        -8.720600745399485
+      ]
+    },
+    {
+      "x1_mm": 19150.0,
+      "y1_mm": 30528.76776147216,
+      "x2_mm": 19150.0,
+      "y2_mm": 31969.725599813653,
+      "id": "W-0245",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -3.95580875,
+        -7.450604006522244
+      ],
+      "scene_end": [
+        -3.95580875,
+        -8.891561844863736
+      ]
+    },
+    {
+      "x1_mm": 24151.874499999998,
+      "y1_mm": 30750.0,
+      "x2_mm": 28547.5645,
+      "y2_mm": 30750.0,
+      "id": "W-0246",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        1.046065749999998,
+        -7.671836245050082
+      ],
+      "scene_end": [
+        5.4417557500000004,
+        -7.671836245050082
+      ]
+    },
+    {
+      "x1_mm": 17643.811250000002,
+      "y1_mm": 31400.0,
+      "x2_mm": 19145.672000000002,
+      "y2_mm": 31400.0,
+      "id": "W-0247",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -5.461997499999998,
+        -8.321836245050083
+      ],
+      "scene_end": [
+        -3.960136749999998,
+        -8.321836245050083
+      ]
+    },
+    {
+      "x1_mm": 22491.2805,
+      "y1_mm": 31400.0,
+      "x2_mm": 29304.6,
+      "y2_mm": 31400.0,
+      "id": "W-0248",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6145282499999994,
+        -8.321836245050083
+      ],
+      "scene_end": [
+        6.198791249999998,
+        -8.321836245050083
+      ]
+    },
+    {
+      "x1_mm": 40489.189,
+      "y1_mm": 31400.0,
+      "x2_mm": 42442.829,
+      "y2_mm": 31400.0,
+      "id": "W-0249",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.38338025,
+        -8.321836245050083
+      ],
+      "scene_end": [
+        19.33702025,
+        -8.321836245050083
+      ]
+    },
+    {
+      "x1_mm": 2527.52175,
+      "y1_mm": 31750.0,
+      "x2_mm": 10952.59425,
+      "y2_mm": 31750.0,
+      "id": "W-0250",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -20.578287,
+        -8.671836245050082
+      ],
+      "scene_end": [
+        -12.1532145,
+        -8.671836245050082
+      ]
+    },
+    {
+      "x1_mm": 13614.42875,
+      "y1_mm": 31750.0,
+      "x2_mm": 36777.273,
+      "y2_mm": 31750.0,
+      "id": "W-0251",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -9.491380000000001,
+        -8.671836245050082
+      ],
+      "scene_end": [
+        13.671464250000001,
+        -8.671836245050082
+      ]
+    },
+    {
+      "x1_mm": 40489.189,
+      "y1_mm": 31750.0,
+      "x2_mm": 42442.829,
+      "y2_mm": 31750.0,
+      "id": "W-0252",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.38338025,
+        -8.671836245050082
+      ],
+      "scene_end": [
+        19.33702025,
+        -8.671836245050082
+      ]
+    },
+    {
+      "x1_mm": 39353.63575,
+      "y1_mm": 33400.0,
+      "x2_mm": 43737.1155,
+      "y2_mm": 33400.0,
+      "id": "W-0253",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.247827,
+        -10.321836245050083
+      ],
+      "scene_end": [
+        20.63130675,
+        -10.321836245050083
+      ]
+    },
+    {
+      "x1_mm": 39350.0,
+      "y1_mm": 33410.68343815514,
+      "x2_mm": 39350.0,
+      "y2_mm": 35730.86978802703,
+      "id": "W-0254",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.24419125,
+        -10.33251968320522
+      ],
+      "scene_end": [
+        16.24419125,
+        -12.65270603307711
+      ]
+    },
+    {
+      "x1_mm": 39487.9485,
+      "y1_mm": 33550.0,
+      "x2_mm": 43737.1155,
+      "y2_mm": 33550.0,
+      "id": "W-0255",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.382139749999997,
+        -10.471836245050083
+      ],
+      "scene_end": [
+        20.63130675,
+        -10.471836245050083
+      ]
+    },
+    {
+      "x1_mm": 39500.0,
+      "y1_mm": 33557.221523410204,
+      "x2_mm": 39500.0,
+      "y2_mm": 35718.658280922435,
+      "id": "W-0256",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.39419125,
+        -10.479057768460287
+      ],
+      "scene_end": [
+        16.39419125,
+        -12.640494525972517
+      ]
+    },
+    {
+      "x1_mm": 40100.0,
+      "y1_mm": 33557.221523410204,
+      "x2_mm": 40100.0,
+      "y2_mm": 35572.12019566737,
+      "id": "W-0257",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.99419125,
+        -10.479057768460287
+      ],
+      "scene_end": [
+        16.99419125,
+        -12.49395644071745
+      ]
+    },
+    {
+      "x1_mm": 5750.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 5750.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0258",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -17.35580875,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        -17.35580875,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 10150.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 10150.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0259",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.955808750000001,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        -12.955808750000001,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 14250.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 14250.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0260",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -8.85580875,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        -8.85580875,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 18350.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 18350.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0261",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.75580875,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        -4.75580875,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 22450.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 22450.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0262",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6558087500000002,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        -0.6558087500000002,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 26950.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0263",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 30900.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 30900.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0264",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.79419125,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        7.79419125,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 35000.0,
+      "y1_mm": 34338.75797810389,
+      "x2_mm": 35000.0,
+      "y2_mm": 35852.98485907291,
+      "id": "W-0265",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.89419125,
+        -11.260594223153971
+      ],
+      "scene_end": [
+        11.89419125,
+        -12.774821104122992
+      ]
+    },
+    {
+      "x1_mm": 4261.37725,
+      "y1_mm": 34350.0,
+      "x2_mm": 5775.4482499999995,
+      "y2_mm": 34350.0,
+      "id": "W-0266",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.8444315,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        -17.3303605,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 8657.06725,
+      "y1_mm": 34350.0,
+      "x2_mm": 10171.13825,
+      "y2_mm": 34350.0,
+      "id": "W-0267",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -14.4487415,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        -12.9346705,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 12759.711249999998,
+      "y1_mm": 34350.0,
+      "x2_mm": 14273.78225,
+      "y2_mm": 34350.0,
+      "id": "W-0268",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -10.3460975,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        -8.8320265,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 16862.35525,
+      "y1_mm": 34350.0,
+      "x2_mm": 18364.216,
+      "y2_mm": 34350.0,
+      "id": "W-0269",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -6.243453499999999,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        -4.74159275,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 20952.789,
+      "y1_mm": 34350.0,
+      "x2_mm": 22466.86,
+      "y2_mm": 34350.0,
+      "id": "W-0270",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.1530197499999995,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        -0.6389487499999995,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 25287.427750000003,
+      "y1_mm": 34350.0,
+      "x2_mm": 26801.49875,
+      "y2_mm": 34350.0,
+      "id": "W-0271",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.181619000000002,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        3.6956899999999986,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 29390.07175,
+      "y1_mm": 34350.0,
+      "x2_mm": 30904.142750000003,
+      "y2_mm": 34350.0,
+      "id": "W-0272",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.284262999999999,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        7.798334000000002,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 33492.715749999996,
+      "y1_mm": 34350.0,
+      "x2_mm": 34994.5765,
+      "y2_mm": 34350.0,
+      "id": "W-0273",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        10.386906999999995,
+        -11.271836245050082
+      ],
+      "scene_end": [
+        11.888767750000003,
+        -11.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 2950.0,
+      "y1_mm": 35401.159096203126,
+      "x2_mm": 2950.0,
+      "y2_mm": 41812.20032611227,
+      "id": "W-0274",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -20.15580875,
+        -12.32299534125321
+      ],
+      "scene_end": [
+        -20.15580875,
+        -18.734036571162356
+      ]
+    },
+    {
+      "x1_mm": 37600.0,
+      "y1_mm": 35401.159096203126,
+      "x2_mm": 37600.0,
+      "y2_mm": 41812.20032611227,
+      "id": "W-0275",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        14.49419125,
+        -12.32299534125321
+      ],
+      "scene_end": [
+        14.49419125,
+        -18.734036571162356
+      ]
+    },
+    {
+      "x1_mm": 38000.0,
+      "y1_mm": 35401.159096203126,
+      "x2_mm": 38000.0,
+      "y2_mm": 41812.20032611227,
+      "id": "W-0276",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        14.89419125,
+        -12.32299534125321
+      ],
+      "scene_end": [
+        14.89419125,
+        -18.734036571162356
+      ]
+    },
+    {
+      "x1_mm": 39350.0,
+      "y1_mm": 36707.79035639413,
+      "x2_mm": 39350.0,
+      "y2_mm": 40444.511530398326,
+      "id": "W-0277",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.24419125,
+        -13.629626601444212
+      ],
+      "scene_end": [
+        16.24419125,
+        -17.366347775448407
+      ]
+    },
+    {
+      "x1_mm": 39500.0,
+      "y1_mm": 36720.00186349872,
+      "x2_mm": 39500.0,
+      "y2_mm": 39321.05287677615,
+      "id": "W-0278",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.39419125,
+        -13.641838108548804
+      ],
+      "scene_end": [
+        16.39419125,
+        -16.24288912182623
+      ]
+    },
+    {
+      "x1_mm": 5750.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 5750.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0279",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -17.35580875,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        -17.35580875,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 10150.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 10150.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0280",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.955808750000001,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        -12.955808750000001,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 14250.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 14250.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0281",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -8.85580875,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        -8.85580875,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 18350.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 18350.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0282",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.75580875,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        -4.75580875,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 22450.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 22450.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0283",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6558087500000002,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        -0.6558087500000002,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 26950.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0284",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 30900.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 30900.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0285",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.79419125,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        7.79419125,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 35000.0,
+      "y1_mm": 37342.788725832754,
+      "x2_mm": 35000.0,
+      "y2_mm": 38844.80409969718,
+      "id": "W-0286",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.89419125,
+        -14.264624970882837
+      ],
+      "scene_end": [
+        11.89419125,
+        -15.766640344747266
+      ]
+    },
+    {
+      "x1_mm": 4261.37725,
+      "y1_mm": 37350.0,
+      "x2_mm": 5775.4482499999995,
+      "y2_mm": 37350.0,
+      "id": "W-0287",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.8444315,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        -17.3303605,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 8657.06725,
+      "y1_mm": 37350.0,
+      "x2_mm": 10171.13825,
+      "y2_mm": 37350.0,
+      "id": "W-0288",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -14.4487415,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        -12.9346705,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 12759.711249999998,
+      "y1_mm": 37350.0,
+      "x2_mm": 14273.78225,
+      "y2_mm": 37350.0,
+      "id": "W-0289",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -10.3460975,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        -8.8320265,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 16862.35525,
+      "y1_mm": 37350.0,
+      "x2_mm": 18364.216,
+      "y2_mm": 37350.0,
+      "id": "W-0290",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -6.243453499999999,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        -4.74159275,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 20952.789,
+      "y1_mm": 37350.0,
+      "x2_mm": 22466.86,
+      "y2_mm": 37350.0,
+      "id": "W-0291",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.1530197499999995,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        -0.6389487499999995,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 25287.427750000003,
+      "y1_mm": 37350.0,
+      "x2_mm": 26801.49875,
+      "y2_mm": 37350.0,
+      "id": "W-0292",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.181619000000002,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        3.6956899999999986,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 29390.07175,
+      "y1_mm": 37350.0,
+      "x2_mm": 30904.142750000003,
+      "y2_mm": 37350.0,
+      "id": "W-0293",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.284262999999999,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        7.798334000000002,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 33492.715749999996,
+      "y1_mm": 37350.0,
+      "x2_mm": 34994.5765,
+      "y2_mm": 37350.0,
+      "id": "W-0294",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        10.386906999999995,
+        -14.271836245050082
+      ],
+      "scene_end": [
+        11.888767750000003,
+        -14.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 5750.0,
+      "y1_mm": 39357.68739808992,
+      "x2_mm": 5750.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0295",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -17.35580875,
+        -16.27952364314
+      ],
+      "scene_end": [
+        -17.35580875,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 18350.0,
+      "y1_mm": 39357.68739808992,
+      "x2_mm": 18350.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0296",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -4.75580875,
+        -16.27952364314
+      ],
+      "scene_end": [
+        -4.75580875,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 26950.0,
+      "y1_mm": 39357.68739808992,
+      "x2_mm": 26950.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0297",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        3.8441912499999997,
+        -16.27952364314
+      ],
+      "scene_end": [
+        3.8441912499999997,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 40220.563500000004,
+      "y1_mm": 39650.0,
+      "x2_mm": 43480.70025,
+      "y2_mm": 39650.0,
+      "id": "W-0298",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.114754750000003,
+        -16.571836245050083
+      ],
+      "scene_end": [
+        20.3748915,
+        -16.571836245050083
+      ]
+    },
+    {
+      "x1_mm": 40220.563500000004,
+      "y1_mm": 39950.0,
+      "x2_mm": 44005.741,
+      "y2_mm": 39950.0,
+      "id": "W-0299",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        17.114754750000003,
+        -16.871836245050083
+      ],
+      "scene_end": [
+        20.899932250000003,
+        -16.871836245050083
+      ]
+    },
+    {
+      "x1_mm": 10150.0,
+      "y1_mm": 40334.60796645702,
+      "x2_mm": 10150.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0300",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -12.955808750000001,
+        -17.2564442115071
+      ],
+      "scene_end": [
+        -12.955808750000001,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 14250.0,
+      "y1_mm": 40334.60796645702,
+      "x2_mm": 14250.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0301",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -8.85580875,
+        -17.2564442115071
+      ],
+      "scene_end": [
+        -8.85580875,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 22450.0,
+      "y1_mm": 40334.60796645702,
+      "x2_mm": 22450.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0302",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -0.6558087500000002,
+        -17.2564442115071
+      ],
+      "scene_end": [
+        -0.6558087500000002,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 30900.0,
+      "y1_mm": 40334.60796645702,
+      "x2_mm": 30900.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0303",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        7.79419125,
+        -17.2564442115071
+      ],
+      "scene_end": [
+        7.79419125,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 35000.0,
+      "y1_mm": 40334.60796645702,
+      "x2_mm": 35000.0,
+      "y2_mm": 41848.83484742604,
+      "id": "W-0304",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        11.89419125,
+        -17.2564442115071
+      ],
+      "scene_end": [
+        11.89419125,
+        -18.770671092476125
+      ]
+    },
+    {
+      "x1_mm": 4261.37725,
+      "y1_mm": 40350.0,
+      "x2_mm": 5775.4482499999995,
+      "y2_mm": 40350.0,
+      "id": "W-0305",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -18.8444315,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        -17.3303605,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 8657.06725,
+      "y1_mm": 40350.0,
+      "x2_mm": 10171.13825,
+      "y2_mm": 40350.0,
+      "id": "W-0306",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -14.4487415,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        -12.9346705,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 12759.711249999998,
+      "y1_mm": 40350.0,
+      "x2_mm": 14273.78225,
+      "y2_mm": 40350.0,
+      "id": "W-0307",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -10.3460975,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        -8.8320265,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 16862.35525,
+      "y1_mm": 40350.0,
+      "x2_mm": 18364.216,
+      "y2_mm": 40350.0,
+      "id": "W-0308",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -6.243453499999999,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        -4.74159275,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 20952.789,
+      "y1_mm": 40350.0,
+      "x2_mm": 22466.86,
+      "y2_mm": 40350.0,
+      "id": "W-0309",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -2.1530197499999995,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        -0.6389487499999995,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 25287.427750000003,
+      "y1_mm": 40350.0,
+      "x2_mm": 26801.49875,
+      "y2_mm": 40350.0,
+      "id": "W-0310",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        2.181619000000002,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        3.6956899999999986,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 29390.07175,
+      "y1_mm": 40350.0,
+      "x2_mm": 30904.142750000003,
+      "y2_mm": 40350.0,
+      "id": "W-0311",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        6.284262999999999,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        7.798334000000002,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 33492.715749999996,
+      "y1_mm": 40350.0,
+      "x2_mm": 34994.5765,
+      "y2_mm": 40350.0,
+      "id": "W-0312",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        10.386906999999995,
+        -17.271836245050082
+      ],
+      "scene_end": [
+        11.888767750000003,
+        -17.271836245050082
+      ]
+    },
+    {
+      "x1_mm": 39350.0,
+      "y1_mm": 41433.64360587002,
+      "x2_mm": 39350.0,
+      "y2_mm": 43656.137898905195,
+      "id": "W-0313",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.24419125,
+        -18.3554798509201
+      ],
+      "scene_end": [
+        16.24419125,
+        -20.577974143955277
+      ]
+    },
+    {
+      "x1_mm": 39650.0,
+      "y1_mm": 41445.855112974605,
+      "x2_mm": 39650.0,
+      "y2_mm": 43656.137898905195,
+      "id": "W-0314",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        16.54419125,
+        -18.367691358024686
+      ],
+      "scene_end": [
+        16.54419125,
+        -20.577974143955277
+      ]
+    },
+    {
+      "x1_mm": 2100.163,
+      "y1_mm": 43750.0,
+      "x2_mm": 44005.741,
+      "y2_mm": 43750.0,
+      "id": "W-0315",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -21.00564575,
+        -20.671836245050084
+      ],
+      "scene_end": [
+        20.899932250000003,
+        -20.671836245050084
+      ]
+    },
+    {
+      "x1_mm": 1404.17875,
+      "y1_mm": 44700.0,
+      "x2_mm": 44811.6175,
+      "y2_mm": 44700.0,
+      "id": "W-0316",
+      "outer": false,
+      "source_layer": "rendered-CAD-wall-axis",
+      "method": "rendered_authority_axis_simplification",
+      "topology_role": "wall_axis",
+      "scene_start": [
+        -21.70163,
+        -21.621836245050083
+      ],
+      "scene_end": [
+        21.70580875,
+        -21.621836245050083
+      ]
+    }
+  ],
+  "doors": [],
+  "door_review_candidates": [],
+  "labels": [
+    {
+      "text": "前厅",
+      "x_mm": 37849.1,
+      "y_mm": 22894.7,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        14.743291249999999,
+        0.18346375494991662
+      ]
+    },
+    {
+      "text": "领导办公室",
+      "x_mm": 41150.9,
+      "y_mm": 35902.5,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        18.045091250000002,
+        -12.824336245050082
+      ]
+    },
+    {
+      "text": "备用间（非储藏功能）",
+      "x_mm": 41251.3,
+      "y_mm": 41625.6,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        18.145491250000003,
+        -18.547436245050083
+      ]
+    },
+    {
+      "text": "母婴室",
+      "x_mm": 35184.4,
+      "y_mm": 19134.2,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        12.07859125,
+        3.9439637549499165
+      ]
+    },
+    {
+      "text": "开放办公区（89人）",
+      "x_mm": 23693.5,
+      "y_mm": 35931.5,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        0.5876912499999999,
+        -12.853336245050082
+      ]
+    },
+    {
+      "text": "母婴室",
+      "x_mm": 32705.9,
+      "y_mm": 19183.2,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        9.600091250000002,
+        3.8949637549499165
+      ]
+    },
+    {
+      "text": "备用间（非储藏功能）",
+      "x_mm": 41194.6,
+      "y_mm": 10645.5,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        18.08879125,
+        12.432663754949917
+      ]
+    },
+    {
+      "text": "休闲区",
+      "x_mm": 40926.2,
+      "y_mm": 28911.3,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        17.820391249999997,
+        -5.833136245050082
+      ]
+    },
+    {
+      "text": "休闲区",
+      "x_mm": 40869.9,
+      "y_mm": 16859.0,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        17.76409125,
+        6.219163754949918
+      ]
+    },
+    {
+      "text": "小会议室/洽谈室1",
+      "x_mm": 42172.9,
+      "y_mm": 19631.8,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        19.06709125,
+        3.446363754949918
+      ]
+    },
+    {
+      "text": "小会议室/洽谈室2",
+      "x_mm": 42078.1,
+      "y_mm": 25708.5,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        18.972291249999998,
+        -2.6303362450500827
+      ]
+    },
+    {
+      "text": "中会议室",
+      "x_mm": 5144.0,
+      "y_mm": 14679.8,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        -17.96180875,
+        8.398363754949917
+      ]
+    },
+    {
+      "text": "中会议室",
+      "x_mm": 4865.5,
+      "y_mm": 30894.7,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        -18.24030875,
+        -7.8165362450500835
+      ]
+    },
+    {
+      "text": "前室",
+      "x_mm": 27953.4,
+      "y_mm": 15987.2,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        4.847591250000002,
+        7.090963754949916
+      ]
+    },
+    {
+      "text": "合用前室",
+      "x_mm": 19359.1,
+      "y_mm": 28807.2,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        -3.7467087500000016,
+        -5.729036245050083
+      ]
+    },
+    {
+      "text": "电梯厅",
+      "x_mm": 23670.7,
+      "y_mm": 22252.3,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        0.5648912500000006,
+        0.825863754949918
+      ]
+    },
+    {
+      "text": "茶水区",
+      "x_mm": 33858.0,
+      "y_mm": 16312.8,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        10.75219125,
+        6.765363754949918
+      ]
+    },
+    {
+      "text": "大会议室",
+      "x_mm": 4897.7,
+      "y_mm": 22665.7,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        -18.20810875,
+        0.4124637549499166
+      ]
+    },
+    {
+      "text": "设备机房",
+      "x_mm": 34060.2,
+      "y_mm": 26749.5,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        10.954391249999997,
+        -3.6713362450500826
+      ]
+    },
+    {
+      "text": "文印区",
+      "x_mm": 34154.6,
+      "y_mm": 31194.8,
+      "rotation_rad": 0.0,
+      "source_mapping": "security-or-CAD-derived-label-audit",
+      "scene": [
+        11.048791249999999,
+        -8.116636245050081
+      ]
+    }
+  ],
+  "excluded_labels": [],
+  "cameras": [
+    {
+      "id": "4FA-JK1",
+      "x_mm": 2832.5,
+      "y_mm": 11612.8,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025103",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -20.27330875,
+        11.465363754949918
+      ]
+    },
+    {
+      "id": "4FA-JK2",
+      "x_mm": 2876.1,
+      "y_mm": 13332.2,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025104",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -20.22970875,
+        9.745963754949917
+      ]
+    },
+    {
+      "id": "4FA-JK3",
+      "x_mm": 2791.5,
+      "y_mm": 14630.9,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025105",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -20.31430875,
+        8.447263754949917
+      ]
+    },
+    {
+      "id": "4FA-JK4",
+      "x_mm": 10272.1,
+      "y_mm": 14335.1,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025106",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -12.83370875,
+        8.743063754949917
+      ]
+    },
+    {
+      "id": "4FA-JK5",
+      "x_mm": 12303.9,
+      "y_mm": 14303.6,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025107",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -10.80190875,
+        8.774563754949916
+      ]
+    },
+    {
+      "id": "4FA-JK6",
+      "x_mm": 2766.3,
+      "y_mm": 19562.2,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025108",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -20.33950875,
+        3.5159637549499165
+      ]
+    },
+    {
+      "id": "4FA-JK7",
+      "x_mm": 10246.9,
+      "y_mm": 19266.4,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025109",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -12.858908750000001,
+        3.811763754949916
+      ]
+    },
+    {
+      "id": "4FA-JK8",
+      "x_mm": 18187.6,
+      "y_mm": 11595.8,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025110",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -4.918208750000002,
+        11.482363754949919
+      ]
+    },
+    {
+      "id": "4FA-JK9",
+      "x_mm": 19435.3,
+      "y_mm": 11595.8,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025111",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -3.6705087500000007,
+        11.482363754949919
+      ]
+    },
+    {
+      "id": "4FA-JK10",
+      "x_mm": 23011.7,
+      "y_mm": 13332.2,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025112",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -0.09410874999999942,
+        9.745963754949917
+      ]
+    },
+    {
+      "id": "4FA-JK11",
+      "x_mm": 23030.6,
+      "y_mm": 13332.2,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025113",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -0.0752087500000016,
+        9.745963754949917
+      ]
+    },
+    {
+      "id": "4FA-JK12",
+      "x_mm": 27851.4,
+      "y_mm": 11595.8,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025114",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        4.745591250000001,
+        11.482363754949919
+      ]
+    },
+    {
+      "id": "4FA-JK14",
+      "x_mm": 26104.4,
+      "y_mm": 17008.5,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025116",
+      "symbol_type": "fisheye",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        2.9985912500000014,
+        6.069663754949917
+      ]
+    },
+    {
+      "id": "4FA-JK15",
+      "x_mm": 39539.1,
+      "y_mm": 11705.8,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025117",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        16.43329125,
+        11.372363754949918
+      ]
+    },
+    {
+      "id": "4FA-JK16",
+      "x_mm": 43350.9,
+      "y_mm": 13332.2,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025118",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        20.24509125,
+        9.745963754949917
+      ]
+    },
+    {
+      "id": "4FA-JK17",
+      "x_mm": 43398.0,
+      "y_mm": 14680.3,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025119",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        20.29219125,
+        8.397863754949919
+      ]
+    },
+    {
+      "id": "4FA-JK18",
+      "x_mm": 38352.7,
+      "y_mm": 14296.3,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025120",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        15.246891249999997,
+        8.781863754949917
+      ]
+    },
+    {
+      "id": "4FA-JK19",
+      "x_mm": 38352.7,
+      "y_mm": 14303.6,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025121",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        15.246891249999997,
+        8.774563754949916
+      ]
+    },
+    {
+      "id": "4FA-JK20",
+      "x_mm": 36600.0,
+      "y_mm": 14426.8,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025122",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        13.49419125,
+        8.651363754949918
+      ]
+    },
+    {
+      "id": "4FA-JK21",
+      "x_mm": 31528.2,
+      "y_mm": 18466.4,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025123",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        8.42239125,
+        4.611763754949916
+      ]
+    },
+    {
+      "id": "4FA-JK22",
+      "x_mm": 43129.3,
+      "y_mm": 22928.8,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025124",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        20.023491250000003,
+        0.14936375494991808
+      ]
+    },
+    {
+      "id": "4FA-JK23",
+      "x_mm": 43145.0,
+      "y_mm": 23172.7,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025125",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        20.03919125,
+        -0.09453624505008339
+      ]
+    },
+    {
+      "id": "4FA-JK24",
+      "x_mm": 31675.1,
+      "y_mm": 23050.0,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025126",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        8.56929125,
+        0.02816375494991735
+      ]
+    },
+    {
+      "id": "4FA-JK25",
+      "x_mm": 31011.0,
+      "y_mm": 25457.4,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025127",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        7.90519125,
+        -2.379236245050084
+      ]
+    },
+    {
+      "id": "4FA-JK26",
+      "x_mm": 36690.6,
+      "y_mm": 28394.4,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025128",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        13.584791249999999,
+        -5.316236245050084
+      ]
+    },
+    {
+      "id": "4FA-JK27",
+      "x_mm": 43293.3,
+      "y_mm": 31400.0,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025129",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        20.187491250000004,
+        -8.321836245050083
+      ]
+    },
+    {
+      "id": "4FA-JK28",
+      "x_mm": 43354.6,
+      "y_mm": 32623.9,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025130",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        20.24879125,
+        -9.545736245050085
+      ]
+    },
+    {
+      "id": "4FA-JK29",
+      "x_mm": 38352.7,
+      "y_mm": 31690.5,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025131",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        15.246891249999997,
+        -8.612336245050082
+      ]
+    },
+    {
+      "id": "4FA-JK30",
+      "x_mm": 38352.7,
+      "y_mm": 31709.4,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025132",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        15.246891249999997,
+        -8.631236245050085
+      ]
+    },
+    {
+      "id": "4FA-JK31",
+      "x_mm": 32160.4,
+      "y_mm": 31580.2,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025133",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        9.054591250000001,
+        -8.502036245050084
+      ]
+    },
+    {
+      "id": "4FA-JK32",
+      "x_mm": 39539.6,
+      "y_mm": 40294.1,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025134",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        16.43379125,
+        -17.21593624505008
+      ]
+    },
+    {
+      "id": "4FA-JK33",
+      "x_mm": 27605.5,
+      "y_mm": 34488.9,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025135",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        4.49969125,
+        -11.410736245050083
+      ]
+    },
+    {
+      "id": "4FA-JK34",
+      "x_mm": 26795.5,
+      "y_mm": 34488.9,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025136",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        3.6896912499999996,
+        -11.410736245050083
+      ]
+    },
+    {
+      "id": "4FA-JK35",
+      "x_mm": 23030.6,
+      "y_mm": 32623.9,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025137",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -0.0752087500000016,
+        -9.545736245050085
+      ]
+    },
+    {
+      "id": "4FA-JK36",
+      "x_mm": 23011.7,
+      "y_mm": 32623.9,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025138",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -0.09410874999999942,
+        -9.545736245050085
+      ]
+    },
+    {
+      "id": "4FA-JK37",
+      "x_mm": 21702.9,
+      "y_mm": 31554.6,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025139",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -1.4029087499999986,
+        -8.476436245050081
+      ]
+    },
+    {
+      "id": "4FA-JK38",
+      "x_mm": 22929.3,
+      "y_mm": 28991.0,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025140",
+      "symbol_type": "fisheye",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -0.17650875000000088,
+        -5.912836245050083
+      ]
+    },
+    {
+      "id": "4FA-JK39",
+      "x_mm": 18375.2,
+      "y_mm": 34503.1,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025141",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -4.730608749999999,
+        -11.42493624505008
+      ]
+    },
+    {
+      "id": "4FA-JK40",
+      "x_mm": 12303.9,
+      "y_mm": 31709.4,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025142",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -10.80190875,
+        -8.631236245050085
+      ]
+    },
+    {
+      "id": "4FA-JK41",
+      "x_mm": 2702.9,
+      "y_mm": 34359.9,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025143",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -20.402908749999998,
+        -11.281736245050084
+      ]
+    },
+    {
+      "id": "4FA-JK42",
+      "x_mm": 2705.3,
+      "y_mm": 32623.9,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025144",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -20.40050875,
+        -9.545736245050085
+      ]
+    },
+    {
+      "id": "4FA-JK43",
+      "x_mm": 2946.8,
+      "y_mm": 27751.4,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025145",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -20.15900875,
+        -4.673236245050084
+      ]
+    },
+    {
+      "id": "4FA-JK44",
+      "x_mm": 10427.4,
+      "y_mm": 27455.6,
+      "rotation_rad": 0.0,
+      "state": "reserved",
+      "gb": "42011100001320025146",
+      "symbol_type": "reserved",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -12.678408750000001,
+        -4.377436245050081
+      ]
+    },
+    {
+      "id": "4FA-JK45",
+      "x_mm": 14268.9,
+      "y_mm": 23050.0,
+      "rotation_rad": 0.0,
+      "state": "online",
+      "gb": "42011100001320025147",
+      "symbol_type": "dome",
+      "placement": "interior_or_wall_edge",
+      "draft": false,
+      "source_mapping": "security-DWG-derived-camera-audit",
+      "scene": [
+        -8.836908750000001,
+        0.02816375494991735
+      ]
+    }
+  ],
+  "metrics": {
+    "walls": 316,
+    "labels": 20,
+    "cameras": 44,
+    "doors": 0,
+    "wall_axis_method": "long horizontal/vertical runs, double-line collapse, short-spur rejection"
+  },
+  "coordinate_system": {
+    "cad_units": "millimetres",
+    "scene_units": "metres",
+    "cad_origin_used_mm": [
+      23105.80875,
+      23078.163754949917
+    ],
+    "mapping": "scene_x=(x-origin_x)/1000; scene_z=-(y-origin_y)/1000"
+  }
+}

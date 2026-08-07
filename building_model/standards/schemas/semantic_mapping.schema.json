@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "monitor-semantic-mapping.schema.json",
+  "title": "CAD layer semantic mapping",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "standardId",
+    "status",
+    "scope",
+    "layerMappings",
+    "roomText",
+    "unknownLayerPolicy"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "standardId": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved",
+        "superseded"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "building",
+        "ownerBuildingName",
+        "floor"
+      ],
+      "properties": {
+        "building": {
+          "type": "string"
+        },
+        "ownerBuildingName": {
+          "type": "string"
+        },
+        "floor": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "layerMappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "layer",
+          "semantic",
+          "disposition"
+        ],
+        "properties": {
+          "layer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "semantic": {
+            "type": "string",
+            "minLength": 1
+          },
+          "disposition": {
+            "enum": [
+              "active_geometry",
+              "reference_only",
+              "disabled_candidate",
+              "text_source",
+              "exclude"
+            ]
+          },
+          "extractAs": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "roomText": {
+      "type": "object",
+      "required": [
+        "sourceLayers",
+        "excludedTerms",
+        "semanticSizeTiers",
+        "sizePolicy"
+      ],
+      "properties": {
+        "sourceLayers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "excludedTerms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "semanticSizeTiers": {
+          "const": false
+        },
+        "sizePolicy": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "unknownLayerPolicy": {
+      "enum": [
+        "report_only",
+        "exclude"
+      ]
+    }
+  },
+  "additionalProperties": true
+}
+

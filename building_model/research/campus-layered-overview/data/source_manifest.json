@@ -1,0 +1,141 @@
+{
+  "schema_version": "campus-source-manifest-v1",
+  "authority": "原始 DWG；DXF 仅为只读解析缓存",
+  "sources": {
+    "OUTDOOR_PARKING": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\室外图纸\\6-esd-停车平面-室外.dwg",
+      "size_bytes": 15212011,
+      "sha256": "9c7f85883da6c2268330ac65940428e1ab728811464f0542bb160a342b77c73e",
+      "read_only_input": true
+    },
+    "OUTDOOR_SECURITY": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\室外图纸\\2-secu-安防平面-室外.dwg",
+      "size_bytes": 12590557,
+      "sha256": "5e3a69249b9309dec5c32c85f9c35fa2a48575e44f4d59103500c66938cfe746",
+      "read_only_input": true
+    },
+    "T1_4F": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\06-T1-4F-P-01~T1-4F-P-10 K-T1楼 四层平面图.dwg",
+      "size_bytes": 7104448,
+      "sha256": "240e7fb61ccc996fa2593026f240a79be286279a641066d1e165038de23d6705",
+      "read_only_input": true
+    },
+    "T4_1F": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\2号楼\\028~042  1F.AR.1~2F.RC.3   一层平面系统图.dwg",
+      "size_bytes": 6719988,
+      "sha256": "146941b64348accc8a9c8c7ffafaee56662a5ca697e5b61ba5d3163bfc23f5d0",
+      "read_only_input": true
+    },
+    "P1_1F": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\02-P1-1F-P-01~P1-1F-P-10 K-P1楼 一层平面图_.dwg",
+      "size_bytes": 13139936,
+      "sha256": "7aa85377566146228d50471618768f6872d135813ea30281b1881e7baad8db38",
+      "read_only_input": true
+    },
+    "P1_B2_B3": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\01-P1-B2F-1P-01~P1-B3F-1P-01 K-P1楼 地下二层、三层放大平面图.dwg",
+      "size_bytes": 4546272,
+      "sha256": "09937810fb31a411def72fd40f91134c559d76fa718c2fe3b4c92029b2e2ce50",
+      "read_only_input": true
+    },
+    "T6_1F": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\02-6#1F总平面部分(1).dwg",
+      "size_bytes": 8284541,
+      "sha256": "c474f3de56cf7168cbabf45b03adaeca244be46751941f76bc54d3b98b0e2cf3",
+      "read_only_input": true
+    },
+    "T3_SECURITY": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T3图纸\\2-secu-安防平面-T3.dwg",
+      "size_bytes": 7667237,
+      "sha256": "38599e60f4a36f8593b0d2eae12a6a25a603f85775acb9f0a271eba6355ffbbc",
+      "read_only_input": true
+    },
+    "D_SECURITY": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\地下室图纸\\2-secu-安防平面-D.dwg",
+      "size_bytes": 4647408,
+      "sha256": "53b6e6b288a35d5db6e7082a8961fcb636225f1b4242d6738cecbbe2e7e4e25f",
+      "read_only_input": true
+    },
+    "D_PARKING": {
+      "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\地下室图纸\\4-esd-停车平面-D.dwg",
+      "size_bytes": 26569980,
+      "sha256": "23ac1c0aed51e8e1270f4157916594517dbe92b37b71a835e7287aec0fd27be6",
+      "read_only_input": true
+    },
+    "CAMERA_LEDGER": {
+      "path": "C:\\Users\\32077\\Documents\\武汉金山软件园监控信息表202501-V1.xlsx",
+      "size_bytes": 212563,
+      "sha256": "3a1cdc96621cbcbaf209c45ddddcadf1cadddc3ee713543c5c8145917bff39fb",
+      "read_only_input": true
+    }
+  },
+  "cache": {
+    "D-parking": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\D-parking\\4-esd-停车平面-D.dxf",
+      "size_bytes": 40091436,
+      "sha256": "3250d01dd69e8ebbe53b53d5e4de2c006522859880f92cecd0b0a37f16cc082c",
+      "read_only_input": true
+    },
+    "D-security": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\D-security\\2-secu-安防平面-D.dxf",
+      "size_bytes": 33220455,
+      "sha256": "d669d5f517ebe55785d04be648f57657ef8b8b8edba44afa2004d7591c4e845b",
+      "read_only_input": true
+    },
+    "outdoor": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\outdoor\\2-secu-安防平面-室外.dxf",
+      "size_bytes": 110215700,
+      "sha256": "cad9a5f7026515fb1ddbe104ad81e139096f101dbc5464dabc951dc4c58e802a",
+      "read_only_input": true
+    },
+    "outdoor-parking": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\outdoor-parking\\6-esd-停车平面-室外.dxf",
+      "size_bytes": 116526465,
+      "sha256": "338137a53f739518a63c2359ea7b801607b4cc41d0911b1d9364ff48e8a4af3d",
+      "read_only_input": true
+    },
+    "P1": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\P1\\02-P1-1F-P-01~P1-1F-P-10 K-P1楼 一层平面图_.dxf",
+      "size_bytes": 101768653,
+      "sha256": "3acc14cad98a5159501e37d32e435024ce13080fcda9d87062e07183794c7d4e",
+      "read_only_input": true
+    },
+    "T3": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\T3\\2-secu-安防平面-T3.dxf",
+      "size_bytes": 57252434,
+      "sha256": "547d7a05fe2562e9b0b4b779546385941e3d76df933008bd56f7e958d2eb8e2a",
+      "read_only_input": true
+    },
+    "T4": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\T4\\028~042  1F.AR.1~2F.RC.3   一层平面系统图.dxf",
+      "size_bytes": 37453448,
+      "sha256": "65a0ca0010269f81a7b58a3cea406e8c2b7bad43b96af54aee6779d94c777be2",
+      "read_only_input": true
+    },
+    "T6": {
+      "path": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\source-cache\\dxf\\T6\\02-6#1F总平面部分(1).dxf",
+      "size_bytes": 57093749,
+      "sha256": "8700e283b8fe38724aaddfcdec5f29cb9fca971d3ce9d2ed3237f06c94c987d5",
+      "read_only_input": true
+    }
+  },
+  "semantic_mapping_evidence": {
+    "method": "6-esd 室外总图空间拓扑 + 既有园区楼号语义；5号楼使用 P1 楼层包络自动配准",
+    "upper_row_left_to_right": [
+      "B8",
+      "B9",
+      "B1"
+    ],
+    "lower_row_left_to_right": [
+      "B5",
+      "B3(排除)",
+      "B2"
+    ],
+    "geometry_manual_adjustment": false
+  },
+  "outputs": {
+    "campus_scene": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\data\\campus_scene.json",
+    "review_overrides": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\data\\review_overrides.json",
+    "qa_svg": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\campus-layered-overview\\qa\\cad-footprints.svg"
+  }
+}

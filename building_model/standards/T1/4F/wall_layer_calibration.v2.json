@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "calibrationId": "T1-4F-wall-layer-calibration-v2",
+  "status": "calibrated_pending_combined_view",
+  "scope": {
+    "building": "T1",
+    "ownerBuildingName": "1号楼",
+    "floor": "4F"
+  },
+  "authority": {
+    "source": "CAD_DWG",
+    "method": "manual_laywalk_visual_calibration",
+    "discoveryPattern": "*WALL*",
+    "unknownLayerPolicy": "report_only"
+  },
+  "sourceIsolation": {
+    "authoritativeDwg": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\06-T1-4F-P-01~T1-4F-P-10 K-T1楼 四层平面图.dwg",
+    "rawTargetPlan": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\T1_4F_TARGET_PLAN_RAW.dwg",
+    "workingCopy": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\T1_4F_WALL_CLEAN_WORKING.dwg",
+    "wblockSelectionCount": 9417,
+    "basePointMm": [
+      0,
+      0,
+      0
+    ],
+    "insertUnits": "millimeters",
+    "retainSourceObjects": true
+  },
+  "roleModel": {
+    "geometryRole": "what spatial structure the layer defines",
+    "materialRole": "what material or CAD object family the layer represents",
+    "detailPolicy": "what is retained, simplified, referenced, or excluded in monitoring 3D"
+  },
+  "layers": [
+    {
+      "layer": "S-CURTAIN WALL 幕墙",
+      "visualEvidence": "单层显示形成连续完整的真实 H 型建筑外包络。",
+      "geometryRole": "outer_envelope_source",
+      "materialRole": "curtain_wall",
+      "detailPolicy": "simplify_to_single_clean_h_envelope",
+      "activation": "required_for_outer_envelope"
+    },
+    {
+      "layer": "S-S.WALL 墙（原有）",
+      "visualEvidence": "单层显示覆盖主要原有内部房间墙面，并包含柱位小方框。",
+      "geometryRole": "interior_wall_face_source",
+      "materialRole": "existing_solid_wall",
+      "detailPolicy": "derive_simple_internal_wall_lines",
+      "activation": "required_candidate"
+    },
+    {
+      "layer": "S-S.WALL 墙（新建）",
+      "visualEvidence": "单层显示补充新建内部墙体和中央区域分隔。",
+      "geometryRole": "interior_wall_face_source",
+      "materialRole": "new_solid_wall",
+      "detailPolicy": "derive_simple_internal_wall_lines",
+      "activation": "required_candidate"
+    },
+    {
+      "layer": "WALL",
+      "visualEvidence": "单层只出现少量离散竖线和短片，不能构成完整外墙或内墙网络。",
+      "geometryRole": "sparse_legacy_fragments",
+      "materialRole": "unknown_legacy_wall",
+      "detailPolicy": "exclude_unless_gap_proof",
+      "activation": "disabled_pending_gap_evidence"
+    }
+  ],
+  "additionalReferenceLayers": [
+    {
+      "layer": "W-CENTER LINE 墙体定位中线",
+      "geometryRole": "wall_center_reference",
+      "detailPolicy": "retain_for_alignment_and_comparison_not_as_sole_authority"
+    }
+  ],
+  "provisionalCandidateSet": [
+    "S-CURTAIN WALL 幕墙",
+    "S-S.WALL 墙（原有）",
+    "S-S.WALL 墙（新建）"
+  ],
+  "excludedFromProvisionalSet": [
+    "WALL"
+  ],
+  "supersedesAssumptions": [
+    "幕墙整层只属于默认关闭玻璃候选",
+    "手工生成的标准 H 可以替代 CAD 外包络权威源",
+    "W-CENTER LINE 是首版唯一启用内墙来源"
+  ],
+  "nextAcceptance": {
+    "combinedCandidateLayerViewPending": true,
+    "newSemanticMappingPending": true,
+    "wallGeometryRebuildPending": true,
+    "threeDimensionalAcceptancePending": true,
+    "manifestSwitchAllowed": false
+  }
+}
+

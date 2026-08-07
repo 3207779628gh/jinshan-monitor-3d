@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "standardId": "T1-4F-source-v1",
+  "status": "approved",
+  "scope": {
+    "building": "T1",
+    "ownerBuildingName": "1号楼",
+    "floor": "4F"
+  },
+  "authoritativeSource": {
+    "type": "CAD_DWG",
+    "storage": "external_read_only",
+    "absolutePath": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\06-T1-4F-P-01~T1-4F-P-10 K-T1楼 四层平面图.dwg",
+    "sizeBytes": 7104448,
+    "sha256": "240E7FB61CCC996FA2593026F240A79BE286279A641066D1E165038DE23D6705",
+    "copyIntoRepository": false
+  },
+  "coordinateFrameSource": {
+    "path": "building_model/zip/T1_4F_meta.json",
+    "viewerTransform": "viewer_x=world_x-X0; viewer_y=Y1-world_y",
+    "X0": 12411.566359291439,
+    "X1": 96440.03733917125,
+    "Y0": 20221.38531492265,
+    "Y1": 100751.79608900574
+  },
+  "cameraCoordinateSource": {
+    "path": "building_model/zip/T1_4F_cam_symbols.json",
+    "count": 73,
+    "sha256": "F59364265F9EB06EAE4CDED32B8B1C39BA850D28184D6A63ACD78B6621EBC7",
+    "manualCalibrationAllowed": false
+  },
+  "visualGoldStandard": {
+    "path": "building_model/standards/visual/style_T4_3F.png",
+    "sizeBytes": 556410,
+    "sha256": "42F7CE7E91BA410253B3A048212541EF308FB69A4E7D3315D5873E6F390E01D7"
+  }
+}
+

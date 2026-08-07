@@ -1,0 +1,32 @@
+{
+  "artifactHashes": {
+    "runtimeSha256": "3E963D17B841BE0E601965256E5DD02D0FDD0D61F93DD02AEBDC383322A50534",
+    "semanticMappingSha256": "31E804C90A0D7E81CD8E8C6EE5764BED3919EB48BF20172474F576A3108874F8",
+    "wallCandidatesSha256": "74474B225C9AF5362C71CDD2E40D4EFBD90D7CE355C4E8D8311B6CD7953C386D",
+    "wallGeometrySha256": "11898367B97EA21922E2E1A4089165A00686CE7F4E23137D75B61C81B82E5D65"
+  },
+  "checks": {
+    "activeWallCount": 101,
+    "architectureValidation": "pending",
+    "authoritativeDwgHashMatches": true,
+    "cadInternalWallCount": 89,
+    "cameraCoordinateMaxDeltaMm": 0.0,
+    "cameraCount": 73,
+    "disabledGlassCount": 19,
+    "disabledSupplementCount": 13,
+    "filteredCadRoomLabelCount": 50,
+    "manualCameraCalibration": false,
+    "outerWallCount": 12,
+    "rejectedLegacyGlassFalsePositiveCount": 43,
+    "threeScreenVisualAcceptance": "pending",
+    "visualGoldHashMatches": true
+  },
+  "schemaVersion": "1.0.0",
+  "scope": {
+    "building": "T1",
+    "floor": "4F",
+    "ownerBuildingName": "1号楼"
+  },
+  "standardId": "T1-4F-acceptance-v1",
+  "status": "structural_pass"
+}

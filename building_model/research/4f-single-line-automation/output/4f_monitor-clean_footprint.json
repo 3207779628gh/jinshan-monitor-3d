@@ -1,0 +1,79 @@
+{
+  "points": [
+    [
+      55131.3,
+      55835.1
+    ],
+    [
+      55131.3,
+      77552.6
+    ],
+    [
+      77723.3,
+      77552.6
+    ],
+    [
+      77723.3,
+      5429.4
+    ],
+    [
+      55131.3,
+      5429.4
+    ],
+    [
+      55131.3,
+      26481.4
+    ],
+    [
+      29124.3,
+      26481.4
+    ],
+    [
+      29124.3,
+      5429.4
+    ],
+    [
+      6339.8,
+      5429.4
+    ],
+    [
+      6339.8,
+      77552.6
+    ],
+    [
+      29124.3,
+      77552.6
+    ],
+    [
+      29124.3,
+      55835.1
+    ]
+  ],
+  "diagnostics": {
+    "raster_width": 2400,
+    "raster_height": 2300,
+    "closing_mm": 1400.0,
+    "component_count": 25,
+    "footprint_coverage_pct": 57.3,
+    "raw_contour_vertices": 194,
+    "simplification_tolerance_mm": 1400.0,
+    "simplified_vertices": 12,
+    "area_sqm": 4036.1,
+    "mode": "orthogonal_h",
+    "final_outline_source": "canonical_three_rectangle_h",
+    "detail_contour_vertices_ignored": 194,
+    "central_band_y_mm": [
+      26481.4,
+      55835.1
+    ],
+    "rectangles": 3,
+    "shared_axes_mm": {
+      "outer_left": 6339.8,
+      "inner_left": 29124.3,
+      "inner_right": 55131.3,
+      "outer_right": 77723.3
+    },
+    "camera_outside_count": 0,
+    "camera_outside_ids": []
+  }
+}

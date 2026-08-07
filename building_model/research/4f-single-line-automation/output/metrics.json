@@ -1,0 +1,122 @@
+{
+  "floor": "1号楼 4F",
+  "coordinate_contract": {
+    "frame_width": 84028,
+    "frame_height": 80530,
+    "camera_count": 73,
+    "camera_coordinate_hash": "0d31a024d12aea4327c36ffdb159d4221b8d8e875fe9a286e964577392c5b8af",
+    "camera_max_abs_delta_mm": 0.0,
+    "manual_camera_calibration": false
+  },
+  "source": {
+    "geometry_source": "C:\\Users\\32077\\Desktop\\楼栋文件包\\1楼\\06-T1-4F-P-01~T1-4F-P-10 K-T1楼 四层平面图.dwg",
+    "converted_dxf_cache": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\4f-single-line-automation\\source-cache\\T1_4F_arch.dxf",
+    "legacy_outline_vertices": 34,
+    "wall_segments": 4283,
+    "partition_segments": 1885,
+    "glass_segments": 16520,
+    "door_segments_removed_from_view": 6823,
+    "furniture_segments_removed_from_view": 5789,
+    "architectural_layer_counts": {
+      "wall_center": 107,
+      "wall": 4283,
+      "partition": 1885,
+      "glass": 17141,
+      "door": 6839,
+      "stair": 507,
+      "furn": 0
+    },
+    "polygon_counts": {
+      "wall": 758,
+      "partition": 162,
+      "glass": 5557
+    },
+    "raw_centerline_candidates": 608,
+    "room_label_source": "direct_dxf_text_entities",
+    "semantic_mapping_standard_id": "T1-4F-semantic-v1",
+    "direct_cad_room_label_count": 86,
+    "derived_floor_plan_room_json_used": false
+  },
+  "variants": {
+    "precision": {
+      "outline": {
+        "raster_width": 2400,
+        "raster_height": 2300,
+        "closing_mm": 1400.0,
+        "component_count": 25,
+        "footprint_coverage_pct": 57.3,
+        "raw_contour_vertices": 194,
+        "simplification_tolerance_mm": 1400.0,
+        "simplified_vertices": 12,
+        "area_sqm": 4036.1,
+        "mode": "orthogonal_h",
+        "final_outline_source": "canonical_three_rectangle_h",
+        "detail_contour_vertices_ignored": 194,
+        "central_band_y_mm": [
+          26481.4,
+          55835.1
+        ],
+        "rectangles": 3,
+        "shared_axes_mm": {
+          "outer_left": 6339.8,
+          "inner_left": 29124.3,
+          "inner_right": 55131.3,
+          "outer_right": 77723.3
+        },
+        "camera_outside_count": 0,
+        "camera_outside_ids": []
+      },
+      "centerline_count": 346,
+      "rendered_centerline_count": 0,
+      "room_label_count": 50,
+      "door_like_gap_count": 36,
+      "median_source_wall_width_mm": 150.0,
+      "fit": {
+        "source_segments_sampled": 3438,
+        "median_boundary_to_centerline_mm": 161.4,
+        "p90_boundary_to_centerline_mm": 3065.3,
+        "coverage_within_900mm_pct": 77.0
+      }
+    },
+    "monitor-clean": {
+      "outline": {
+        "raster_width": 2400,
+        "raster_height": 2300,
+        "closing_mm": 1400.0,
+        "component_count": 25,
+        "footprint_coverage_pct": 57.3,
+        "raw_contour_vertices": 194,
+        "simplification_tolerance_mm": 1400.0,
+        "simplified_vertices": 12,
+        "area_sqm": 4036.1,
+        "mode": "orthogonal_h",
+        "final_outline_source": "canonical_three_rectangle_h",
+        "detail_contour_vertices_ignored": 194,
+        "central_band_y_mm": [
+          26481.4,
+          55835.1
+        ],
+        "rectangles": 3,
+        "shared_axes_mm": {
+          "outer_left": 6339.8,
+          "inner_left": 29124.3,
+          "inner_right": 55131.3,
+          "outer_right": 77723.3
+        },
+        "camera_outside_count": 0,
+        "camera_outside_ids": []
+      },
+      "centerline_count": 101,
+      "rendered_centerline_count": 0,
+      "room_label_count": 40,
+      "door_like_gap_count": 6,
+      "median_source_wall_width_mm": 200.0,
+      "fit": {
+        "source_segments_sampled": 3438,
+        "median_boundary_to_centerline_mm": 651.2,
+        "p90_boundary_to_centerline_mm": 4067.4,
+        "coverage_within_900mm_pct": 57.7
+      }
+    }
+  }
+}

@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="icon" href="data:,"/>
+  <title>A · 完整房名纯轮廓版</title>
+  <style>
+    :root { color-scheme: light; --ink:#152739; --muted:#687b8e; --line:#d8e1e9; --accent:#1769aa; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-width:0; min-height:760px; overflow:hidden; color:var(--ink);
+        font-family:"HarmonyOS Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+      background:linear-gradient(145deg,#edf4fb,#f9fbfc 58%,#eaf0f5); }
+    .app { height:100vh; display:grid; grid-template-columns:clamp(270px,22vw,340px) minmax(0,1fr); }
+    aside { min-width:0; padding:25px 20px; border-right:1px solid rgba(40,73,103,.13);
+      background:rgba(255,255,255,.82); backdrop-filter:blur(16px); display:flex; flex-direction:column; gap:20px; }
+    .eyebrow { color:#2370aa; font-size:12px; font-weight:700; letter-spacing:.16em; }
+    h1 { font-size:23px; line-height:1.35; margin:7px 0 9px; }
+    .desc { margin:0; color:var(--muted); font-size:13px; line-height:1.75; }
+    .metrics { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .metric { border:1px solid var(--line); border-radius:12px; padding:12px; background:#fff; min-height:104px; }
+    .metric span,.metric small { display:block; color:var(--muted); font-size:11px; line-height:1.45; }
+    .metric strong { display:block; font-size:21px; margin:7px 0 4px; color:#173d5c; }
+    .controls { display:grid; gap:9px; }
+    button { border:1px solid #c7d4df; border-radius:10px; background:#fff; color:#264158; padding:11px 12px;
+      text-align:left; cursor:pointer; font:inherit; font-size:13px; }
+    button[aria-pressed="true"] { border-color:#2e81bd; background:#eaf5fd; color:#0f639f; }
+    .rule { margin-top:auto; border-top:1px solid var(--line); padding-top:16px; color:var(--muted); font-size:11px; line-height:1.7; }
+    main { position:relative; padding:14px; display:flex; align-items:stretch; min-width:0; }
+    .canvas { flex:1; border:1px solid rgba(61,91,119,.16); border-radius:18px; overflow:hidden;
+      background:rgba(255,255,255,.94); box-shadow:0 18px 50px rgba(34,60,84,.11); display:flex; align-items:center; justify-content:center; }
+    .canvas svg { width:97%; height:95%; display:block; }
+    .tooltip { position:fixed; z-index:5; pointer-events:none; display:none; padding:7px 9px; border-radius:8px;
+      background:#13283a; color:#fff; font-size:12px; box-shadow:0 6px 20px rgba(0,0,0,.18); }
+    .legend { position:absolute; right:40px; bottom:36px; display:flex; gap:14px; padding:9px 12px; border:1px solid var(--line);
+      border-radius:999px; background:rgba(255,255,255,.9); font-size:11px; color:var(--muted); }
+    .dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:5px; }
+  </style>
+</head>
+<body>
+  <!-- Assumptions: 4F uses the existing CAD frame; cameras are never visually calibrated;
+       door leaves/arcs and technical shafts are omitted; this is a reversible evaluation prototype. -->
+  <div class="app">
+    <aside>
+      <div>
+        <div class="eyebrow">1号楼 · 4F · 自动化试验</div>
+        <h1>A · 完整房名纯轮廓版</h1>
+        <p class="desc">只保留正交 H 外壳、房间名和监控点；内部墙线全部移除。</p>
+      </div>
+      <div class="metrics"><div class="metric"><span>监控坐标偏移</span><strong>0.0 mm</strong><small>73 点原值透传</small></div><div class="metric"><span>可见内部墙线</span><strong>0</strong><small>墙、隔断、门窗线全部不渲染</small></div><div class="metric"><span>显示房名</span><strong>50</strong><small>下一步转换为 3D 挤出文字</small></div><div class="metric"><span>外轮廓顶点</span><strong>12</strong><small>自动闭合且 0 点位出墙</small></div></div>
+      <div class="controls">
+        <button id="toggle-labels" aria-pressed="true">显示房间名</button>
+        <button id="toggle-cameras" aria-pressed="true">显示 73 个监控点</button>
+      </div>
+      <div class="rule">
+        摄像机坐标 SHA-256：<span title="0d31a024d12aea4327c36ffdb159d4221b8d8e875fe9a286e964577392c5b8af">0d31a024d12a…</span><br/>
+        轮廓规则：只允许 3 个共享轴正交矩形合成 H；幕墙、窗框和门线不得直接进入外轮廓。
+      </div>
+    </aside>
+    <main>
+      <div class="canvas" id="canvas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84028 80530"
+      role="img" aria-label="A · 完整房名纯轮廓版">
+      <style>
+        .floor-fill { fill: #fbfdff; stroke: #1e4d7a; stroke-width: 180; }
+        .room-label { fill: #24384c; paint-order: stroke; stroke: #fff; stroke-width: 90; stroke-linejoin: round;
+          font-family: "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; font-weight: 600; }
+        .camera circle { fill: #ffffff; stroke-width: 150; }
+        .camera-direction { stroke: none; opacity: .82; }
+        .camera.online circle { stroke: #00a86b; } .camera.online .camera-direction { fill: #00a86b; }
+        .camera.offline circle { stroke: #9aa6b2; } .camera.offline .camera-direction { fill: #9aa6b2; }
+        .camera.unknown circle { stroke: #d08b24; } .camera.unknown .camera-direction { fill: #d08b24; }
+        svg.hide-labels .room-label { display: none; }
+        svg.hide-cameras .camera { display: none; }
+      </style>
+      <path class="floor-fill" d="M55131.3 55835.1L55131.3 77552.6L77723.3 77552.6L77723.3 5429.4L55131.3 5429.4L55131.3 26481.4L29124.3 26481.4L29124.3 5429.4L6339.8 5429.4L6339.8 77552.6L29124.3 77552.6L29124.3 55835.1Z"/>
+      <g id="room-labels"><text class="room-label" x="11652.4" y="40158.4" font-size="520" text-anchor="middle">中会议室(20人)</text>
+<text class="room-label" x="71844.8" y="40158.4" font-size="520" text-anchor="middle">中会议室(20人)</text>
+<text class="room-label" x="22981.7" y="52598.3" font-size="520" text-anchor="middle">互动娱乐区</text>
+<text class="room-label" x="59632" y="52360.9" font-size="520" text-anchor="middle">互动娱乐区</text>
+<text class="room-label" x="18068" y="51779.6" font-size="520" text-anchor="middle">休息区</text>
+<text class="room-label" x="18586.8" y="29768.4" font-size="520" text-anchor="middle">休息区</text>
+<text class="room-label" x="65729.7" y="51407.7" font-size="520" text-anchor="middle">休息区</text>
+<text class="room-label" x="38591.4" y="30783.3" font-size="520" text-anchor="middle">休闲区</text>
+<text class="room-label" x="16563.9" y="14195.6" font-size="520" text-anchor="middle">会议室</text>
+<text class="room-label" x="41686.8" y="38751.1" font-size="520" text-anchor="middle">动捕室</text>
+<text class="room-label" x="26354.8" y="52484.7" font-size="520" text-anchor="middle">备用间（非储藏功能）</text>
+<text class="room-label" x="45027.4" y="53344.9" font-size="520" text-anchor="middle">备用间（非储藏功能）</text>
+<text class="room-label" x="57475.1" y="52779.8" font-size="520" text-anchor="middle">备用间（非储藏功能）</text>
+<text class="room-label" x="23739.9" y="45237.4" font-size="520" text-anchor="middle">女卫生间</text>
+<text class="room-label" x="59279.5" y="45183.3" font-size="520" text-anchor="middle">女卫生间</text>
+<text class="room-label" x="39644.2" y="53687.4" font-size="520" text-anchor="middle">女更衣室</text>
+<text class="room-label" x="67009.1" y="8063.6" font-size="520" text-anchor="middle">小会议1</text>
+<text class="room-label" x="9663.7" y="36499.4" font-size="520" text-anchor="middle">小会议3</text>
+<text class="room-label" x="74685.9" y="53461.9" font-size="520" text-anchor="middle">小会议室2</text>
+<text class="room-label" x="73428.6" y="36565.2" font-size="520" text-anchor="middle">小会议室4</text>
+<text class="room-label" x="75075.8" y="28382.7" font-size="520" text-anchor="middle">小会议室5</text>
+<text class="room-label" x="51790.3" y="28053.8" font-size="520" text-anchor="middle">打印区</text>
+<text class="room-label" x="36359.5" y="52201.2" font-size="520" text-anchor="middle">更衣室</text>
+<text class="room-label" x="17284.6" y="41142.4" font-size="520" text-anchor="middle">母婴室</text>
+<text class="room-label" x="29049.9" y="30121.2" font-size="520" text-anchor="middle">水吧</text>
+<text class="room-label" x="12892.5" y="18154.2" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="13337.1" y="64337.6" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="19755.7" y="64337.6" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="19802.9" y="18154.2" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="63737.1" y="18137.6" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="63737.1" y="64337.6" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="70155.7" y="18137.6" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="70155.7" y="64337.6" font-size="520" text-anchor="middle">洽谈区</text>
+<text class="room-label" x="29627.2" y="39816" font-size="520" text-anchor="middle">电梯厅</text>
+<text class="room-label" x="53717.2" y="39816" font-size="520" text-anchor="middle">电梯厅</text>
+<text class="room-label" x="21665.1" y="42439.3" font-size="520" text-anchor="middle">男卫生间</text>
+<text class="room-label" x="60983.9" y="42419.4" font-size="520" text-anchor="middle">男卫生间</text>
+<text class="room-label" x="35795.7" y="53680.7" font-size="520" text-anchor="middle">男更衣室</text>
+<text class="room-label" x="12139.4" y="52511.2" font-size="520" text-anchor="middle">茶水区</text>
+<text class="room-label" x="12207.2" y="30257.9" font-size="520" text-anchor="middle">茶水区</text>
+<text class="room-label" x="67756.8" y="29256.6" font-size="520" text-anchor="middle">茶水区</text>
+<text class="room-label" x="71128.8" y="52688.1" font-size="520" text-anchor="middle">茶水区</text>
+<text class="room-label" x="23824.2" y="30273.9" font-size="520" text-anchor="middle">行政库房</text>
+<text class="room-label" x="8580.4" y="52823.6" font-size="520" text-anchor="middle">讨论区</text>
+<text class="room-label" x="9156.7" y="29998.9" font-size="520" text-anchor="middle">领导办公室</text>
+<text class="room-label" x="73867.6" y="8197.1" font-size="520" text-anchor="middle">领导办公室</text>
+<text class="room-label" x="71383.2" y="73383.8" font-size="520" text-anchor="middle">领导办公室(方总)</text>
+<text class="room-label" x="61390.7" y="73349" font-size="520" text-anchor="middle">领导办公室(狸大)</text>
+<text class="room-label" x="59214.4" y="7927.4" font-size="520" text-anchor="middle">领导办公室(郑总)</text>
+<text class="room-label" x="66193.7" y="73530.4" font-size="520" text-anchor="middle">领导办公室(黄总)</text></g>
+      <g id="camera-layer">
+            <g class="camera online" data-label="4F-2JK10" data-state="online"
+               transform="translate(17716.8 35059.6) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK10</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK52" data-state="online"
+               transform="translate(66469.6 35165.8) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK52</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK11" data-state="online"
+               transform="translate(16897.3 37964.6) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK11</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK53" data-state="online"
+               transform="translate(66665.6 37832.3) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK53</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK7" data-state="online"
+               transform="translate(11408.3 33361.4) rotate(0)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK7</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK39" data-state="online"
+               transform="translate(50951.8 33361.4) rotate(0)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK39</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK36" data-state="online"
+               transform="translate(41520.7 33601.1) rotate(0)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK36</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK51" data-state="online"
+               transform="translate(77077.8 33361.4) rotate(0)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK51</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK38" data-state="online"
+               transform="translate(50661.2 32133.4) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK38</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK40" data-state="online"
+               transform="translate(54160.6 34865.1) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK40</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK31" data-state="online"
+               transform="translate(29911.5 34865.1) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK31</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK73" data-state="online"
+               transform="translate(15241.1 47485.1) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK73</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK58" data-state="online"
+               transform="translate(68831 47475.7) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK58</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK16" data-state="online"
+               transform="translate(7946.6 48991.5) rotate(0)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK16</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK59" data-state="online"
+               transform="translate(69776.1 48991.5) rotate(0)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK59</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK39" data-state="online"
+               transform="translate(50217.9 34162) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK39</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK33" data-state="online"
+               transform="translate(31169.7 27519) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK33</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK34" data-state="online"
+               transform="translate(41762.1 28107.5) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK34</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK60" data-state="online"
+               transform="translate(54160.6 47485.1) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK60</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK24" data-state="online"
+               transform="translate(29911.5 47485.1) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK24</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK43" data-state="online"
+               transform="translate(63284.1 27951.7) rotate(134.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK43</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK8" data-state="online"
+               transform="translate(22887.7 27953.5) rotate(225.1)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK8</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK25" data-state="online"
+               transform="translate(28236.1 54925) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK25</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK63" data-state="online"
+               transform="translate(55960.6 55097.9) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK63</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK6" data-state="online"
+               transform="translate(14371.2 27940.7) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK6</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK48" data-state="online"
+               transform="translate(70781.5 27516.4) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK48</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK19" data-state="online"
+               transform="translate(14308.6 54677) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK19</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK67" data-state="online"
+               transform="translate(69940 54579.7) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK67</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK66" data-state="online"
+               transform="translate(62267.1 54782.2) rotate(90)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK66</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK42" data-state="online"
+               transform="translate(56582.7 32133.4) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK42</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK33" data-state="online"
+               transform="translate(31169.7 27519) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK33</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK30" data-state="online"
+               transform="translate(27527.6 32063.5) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK30</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK29" data-state="online"
+               transform="translate(25297.2 32063.5) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK29</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK5" data-state="online"
+               transform="translate(13063.8 27953.5) rotate(225.1)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK5</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK65" data-state="online"
+               transform="translate(61061.5 54421.5) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK65</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK22" data-state="online"
+               transform="translate(22638 54294.8) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK22</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK22" data-state="online"
+               transform="translate(22994 54294.8) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK22</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK61" data-state="online"
+               transform="translate(50122.7 51909.5) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK61</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK17" data-state="online"
+               transform="translate(6981.1 50215.5) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK17</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK19" data-state="online"
+               transform="translate(13055.7 54465.3) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK19</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK23" data-state="online"
+               transform="translate(24992.5 50160.5) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK23</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK68" data-state="online"
+               transform="translate(71067.6 54485.5) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK68</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK62" data-state="online"
+               transform="translate(56384.9 50252.6) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK62</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK35" data-state="online"
+               transform="translate(42187.8 31904.8) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK35</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK14" data-state="online"
+               transform="translate(17030.8 45496) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK14</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK42" data-state="online"
+               transform="translate(57296.9 31918.8) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK42</title>
+            </g>
+
+            <g class="camera unknown" data-label="MJ4-19" data-state="unknown"
+               transform="translate(67288.1 42150.9) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>MJ4-19</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK1" data-state="online"
+               transform="translate(8486.7 5941.8) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK1</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK2" data-state="online"
+               transform="translate(25323.9 6145.5) rotate(223.2)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK2</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK4" data-state="online"
+               transform="translate(8524.9 27043.7) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK4</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK9" data-state="online"
+               transform="translate(25201.3 27086.2) rotate(135.1)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK9</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK44" data-state="online"
+               transform="translate(58927.1 27026.2) rotate(224.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK44</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK49" data-state="online"
+               transform="translate(75494.4 27035.4) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK49</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK47" data-state="online"
+               transform="translate(75706.1 10266.4) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK47</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK45" data-state="online"
+               transform="translate(58805.3 10268.3) rotate(134.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK45</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK20" data-state="online"
+               transform="translate(8326.5 55833.7) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK20</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK26" data-state="online"
+               transform="translate(25448.7 56092.6) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK26</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK27" data-state="online"
+               transform="translate(8510.8 76032.6) rotate(225)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK27</title>
+            </g>
+
+            <g class="camera online" data-label="4F-2JK28" data-state="online"
+               transform="translate(25288.2 76209.8) rotate(131.2)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK28</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK64" data-state="online"
+               transform="translate(58815 56167.4) rotate(135)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK64</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK70" data-state="online"
+               transform="translate(75580.3 55963.5) rotate(45)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK70</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK71" data-state="online"
+               transform="translate(58941.9 72283.1) rotate(230.5)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK71</title>
+            </g>
+
+            <g class="camera online" data-label="4F-1JK72" data-state="online"
+               transform="translate(75397.5 72026.2) rotate(315)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK72</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-2JK3" data-state="offline"
+               transform="translate(18107.4 10208.9) rotate(225.2)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK3</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-2JK12" data-state="offline"
+               transform="translate(7263.3 38646.2) rotate(45.2)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK12</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-2JK13" data-state="offline"
+               transform="translate(6918.1 39594.7) rotate(319.5)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK13</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-2JK15" data-state="offline"
+               transform="translate(7263.3 46882.5) rotate(45.2)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-2JK15</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-1JK46" data-state="offline"
+               transform="translate(69956.5 5973.9) rotate(225.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK46</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-1JK50" data-state="offline"
+               transform="translate(77255.1 31434.8) rotate(135.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK50</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-1JK54" data-state="offline"
+               transform="translate(70603 38808) rotate(45.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK54</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-1JK55" data-state="offline"
+               transform="translate(76680.5 39347.9) rotate(225.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK55</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-1JK57" data-state="offline"
+               transform="translate(76785.7 46790) rotate(135.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK57</title>
+            </g>
+
+            <g class="camera offline" data-label="4F-1JK69" data-state="offline"
+               transform="translate(76858 50230.4) rotate(225.9)">
+              <circle r="390"/>
+              <path class="camera-direction" d="M136.5 0L565.5 -214.5L565.5 214.5Z"/>
+              <title>4F-1JK69</title>
+            </g></g>
+    </svg></div>
+      <div class="legend">
+        <span><i class="dot" style="background:#00a86b"></i>在线</span>
+        <span><i class="dot" style="background:#9aa6b2"></i>离线/预留</span>
+        <span><i class="dot" style="background:#d08b24"></i>待核实</span>
+      </div>
+    </main>
+  </div>
+  <div class="tooltip" id="tooltip"></div>
+  <script>
+    const svg = document.querySelector("svg");
+    function bindToggle(id, className, visibleByDefault) {
+      const button = document.getElementById(id);
+      button.addEventListener("click", () => {
+        const pressed = button.getAttribute("aria-pressed") === "true";
+        button.setAttribute("aria-pressed", String(!pressed));
+        if (visibleByDefault) svg.classList.toggle(className, pressed);
+        else svg.classList.toggle(className, !pressed);
+      });
+    }
+    bindToggle("toggle-labels", "hide-labels", true);
+    bindToggle("toggle-cameras", "hide-cameras", true);
+    const tip = document.getElementById("tooltip");
+    document.querySelectorAll(".camera").forEach(node => {
+      node.addEventListener("pointerenter", event => {
+        tip.textContent = `${node.dataset.label} · ${node.dataset.state}`;
+        tip.style.display = "block";
+      });
+      node.addEventListener("pointermove", event => {
+        tip.style.left = `${event.clientX + 12}px`;
+        tip.style.top = `${event.clientY + 12}px`;
+      });
+      node.addEventListener("pointerleave", () => tip.style.display = "none");
+    });
+  </script>
+</body>
+</html>

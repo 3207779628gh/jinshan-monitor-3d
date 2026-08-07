@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="1号楼 1F/4F/5F 权威 CAD 无门闭墙 3D 验收页" />
+    <title>1号楼多楼层｜权威 CAD 闭墙 3D</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css?v=20260805-no-door-v1" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../../4f-authority-rebuild/viewer/vendor/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main id="app" aria-busy="true">
+      <aside class="panel">
+        <p class="eyebrow">AUTHORITY CAD · CLOSED WALL</p>
+        <h1>1号楼 <strong id="floor-title">—</strong></h1>
+        <p class="purpose">监控楼层 3D 验收样板</p>
+
+        <div class="floor-switch" aria-label="楼层切换">
+          <button type="button" data-floor="1F">1F</button>
+          <button type="button" data-floor="4F">4F</button>
+          <button type="button" data-floor="5F">5F</button>
+        </div>
+
+        <section class="metrics" aria-label="模型统计">
+          <article><b id="metric-walls">—</b><span>单线墙</span></article>
+          <article><b id="metric-labels">—</b><span>CAD 区域名</span></article>
+          <article><b id="metric-cameras">—</b><span>相机点位</span></article>
+          <article><b>0</b><span>门 / 门洞</span></article>
+        </section>
+
+        <section class="contract">
+          <h2>本版固定规则</h2>
+          <p>墙高 2.8m；门位已经补成连续墙；不显示门扇、门框、门弧或待核标记。</p>
+          <p id="source-status">正在读取权威 CAD 产物…</p>
+        </section>
+
+        <section class="controls" aria-label="视角与墙体检查">
+          <button type="button" id="view-iso">等轴视角</button>
+          <button type="button" id="view-top">俯视</button>
+          <button type="button" id="pan-mode">左键平移：关</button>
+          <button type="button" id="delete-mode">点墙删除：关</button>
+          <button type="button" id="restore-walls">恢复已删墙</button>
+        </section>
+
+        <p class="hint">默认：左键旋转、右键平移、滚轮缩放。打开“左键平移”后可直接拖动画面。</p>
+      </aside>
+
+      <section class="stage" aria-label="三维楼层视图">
+        <canvas id="scene-canvas"></canvas>
+        <div class="legend">
+          <span><i class="wall-dot"></i>墙</span>
+          <span><i class="camera-dot"></i>室内相机</span>
+          <span><i class="exterior-dot"></i>外围相机</span>
+        </div>
+        <div id="tooltip" role="status"></div>
+        <div id="loading">正在构建 3D 场景…</div>
+      </section>
+    </main>
+    <script type="module" src="./app.js?v=20260805-no-door-v1"></script>
+  </body>
+</html>

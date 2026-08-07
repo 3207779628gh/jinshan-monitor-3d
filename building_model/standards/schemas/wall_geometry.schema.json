@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "monitor-wall-geometry.schema.json",
+  "title": "Approved monitor wall geometry",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "standardId",
+    "status",
+    "floor",
+    "units",
+    "coordinateFrames",
+    "outline",
+    "activeGeometry",
+    "disabledCandidates",
+    "contract"
+  ],
+  "$defs": {
+    "segment": {
+      "type": "object",
+      "required": [
+        "id",
+        "role",
+        "source",
+        "sourceLayer",
+        "active",
+        "localMm",
+        "worldMm",
+        "widthMm",
+        "heightMm"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "outer_wall",
+            "internal_wall",
+            "wall_supplement_candidate",
+            "glass_candidate"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "sourceLayer": {
+          "type": "string"
+        },
+        "active": {
+          "type": "boolean"
+        },
+        "localMm": {
+          "$ref": "#/$defs/coordinates"
+        },
+        "worldMm": {
+          "$ref": "#/$defs/coordinates"
+        },
+        "widthMm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "heightMm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "coordinates": {
+      "type": "object",
+      "required": [
+        "x1",
+        "y1",
+        "x2",
+        "y2"
+      ],
+      "properties": {
+        "x1": {
+          "type": "number"
+        },
+        "y1": {
+          "type": "number"
+        },
+        "x2": {
+          "type": "number"
+        },
+        "y2": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "standardId": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved",
+        "superseded"
+      ]
+    },
+    "floor": {
+      "type": "string"
+    },
+    "units": {
+      "const": "millimeters"
+    },
+    "coordinateFrames": {
+      "type": "object"
+    },
+    "outline": {
+      "type": "object",
+      "required": [
+        "mode",
+        "vertexCount",
+        "verticesLocalMm"
+      ]
+    },
+    "activeGeometry": {
+      "type": "object",
+      "required": [
+        "wallCount",
+        "walls"
+      ],
+      "properties": {
+        "wallCount": {
+          "const": 101
+        },
+        "walls": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/segment"
+          },
+          "minItems": 101,
+          "maxItems": 101
+        }
+      }
+    },
+    "disabledCandidates": {
+      "type": "object",
+      "required": [
+        "wallFaceSupplements",
+        "glass"
+      ]
+    },
+    "contract": {
+      "type": "object",
+      "required": [
+        "outerWallCount",
+        "cadInternalWallCount",
+        "activeWallCount",
+        "defaultWallHeightMm",
+        "wallThicknessMm",
+        "manualCameraCalibration"
+      ],
+      "properties": {
+        "outerWallCount": {
+          "const": 12
+        },
+        "cadInternalWallCount": {
+          "const": 89
+        },
+        "activeWallCount": {
+          "const": 101
+        },
+        "defaultWallHeightMm": {
+          "const": 2800
+        },
+        "wallThicknessMm": {
+          "const": 200
+        },
+        "manualCameraCalibration": {
+          "const": false
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
+

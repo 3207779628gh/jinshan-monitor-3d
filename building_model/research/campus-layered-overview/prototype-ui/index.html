@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>园区分层 3D｜抛弃式原型</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../../4f-authority-rebuild/viewer/vendor/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main id="app" class="app-shell" data-space="surface">
+      <canvas id="campus-canvas" aria-label="园区分层三维场景"></canvas>
+
+      <header class="topbar glass-panel">
+        <div>
+          <p class="eyebrow">CAMPUS DIGITAL TWIN · CAD AUTHORITY</p>
+          <h1>金山园区分层总览</h1>
+        </div>
+        <div class="topbar-meta">
+          <span class="status-dot"></span>
+          <div class="space-switcher" role="group" aria-label="地上与地下场景切换">
+            <button type="button" data-space-mode="surface" aria-pressed="true">地上园区</button>
+            <button type="button" data-space-mode="underground" aria-pressed="false">地下车库</button>
+          </div>
+          <span id="scene-summary">5 栋 · 94/101 室外点位</span>
+          <button id="reset-view" type="button">复位视角</button>
+        </div>
+      </header>
+
+      <aside id="detail-panel" class="detail-panel glass-panel" aria-live="polite">
+        <div class="detail-kicker">当前对象</div>
+        <h2 id="detail-title">园区总览</h2>
+        <p id="detail-description">
+          默认接近平面图俯视。点击楼栋聚焦，其他楼栋淡化；悬停 1 号楼查看五层炸开。
+        </p>
+        <div id="floor-actions" class="floor-actions" hidden></div>
+        <button id="clear-focus" class="secondary-action" type="button" hidden>
+          返回园区
+        </button>
+      </aside>
+
+      <section class="legend glass-panel" aria-label="图例">
+        <div><i class="swatch surface"></i>地表楼栋</div>
+        <div><i class="swatch camera"></i>已核室外相机</div>
+        <div><i class="swatch underground"></i>地下层</div>
+        <div><i class="swatch draft"></i>待复核几何</div>
+      </section>
+
+      <section class="interaction-hint glass-panel">
+        <span>左键旋转</span>
+        <span>右键平移</span>
+        <span>滚轮缩放</span>
+        <span>点击空白复位</span>
+      </section>
+
+      <div id="hover-card" class="hover-card" hidden></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <div id="loading" class="loading-screen">
+        <div class="loading-mark"></div>
+        <p>正在读取 CAD 规范化数据…</p>
+      </div>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

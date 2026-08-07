@@ -1,0 +1,40 @@
+{
+  "_note": "★单一真相源: 监控可视化全部视觉令牌. 静态渲染脚本(overlay/png_clean)直接读本文件; build_viewer_geom.py 把本文件注入 geom.js 成 window.DTOK 供 wall.jsx/floor.jsx 引用. 改这里 = 全局生效. 任何硬编码颜色/尺寸都属违规.",
+  "version": 1,
+
+  "plan_bg": "#ffffff",
+  "wall_color": "#1d2430",
+  "wall_dilate_px": 1,
+
+  "room_label": {
+    "fill": "#34435c",
+    "halo": "#ffffff",
+    "halo_width_mm": 90,
+    "font_size_mm": 320,
+    "weight": 600,
+    "font_static": "C:\\Windows\\Fonts\\msyh.ttc"
+  },
+
+  "camera": {
+    "radius_mm": 330,
+    "core_radius_mm": 140,
+    "ring_width_mm": 80,
+    "hover_scale": 1.5,
+    "reserved_dashed": true,
+    "reserved_dash_mm": "130 95",
+    "state_color": {
+      "online":   "#16a34a",
+      "offline":  "#dc2626",
+      "reserved": "#9aa0ab",
+      "unknown":  "#b8860b",
+      "alarm":    "#e0453f"
+    },
+    "state_label": {
+      "online": "在线",
+      "offline": "离线",
+      "reserved": "预留",
+      "unknown": "未知",
+      "alarm": "报警"
+    }
+  }
+}

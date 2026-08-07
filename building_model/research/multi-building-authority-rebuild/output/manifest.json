@@ -1,0 +1,763 @@
+{
+  "schema": "multi-building-authority-source-manifest/v1",
+  "generated_at": "2026-08-05T07:52:02.493155+00:00",
+  "entries": [
+    {
+      "id": "B2_T4_1F",
+      "building": "2号楼",
+      "floor": "1F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_1F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_1F_qa.png",
+      "wall_count": 192,
+      "label_count": 26,
+      "camera_count": 30,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\2号楼\\028~042  1F.AR.1~2F.RC.3   一层平面系统图.dwg",
+        "role": "architecture",
+        "size_bytes": 6719988,
+        "sha256": "146941b64348accc8a9c8c7ffafaee56662a5ca697e5b61ba5d3163bfc23f5d0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T4图纸\\2-secu-安防平面-T4.dwg",
+        "role": "security",
+        "size_bytes": 4365516,
+        "sha256": "154122a6b5262e014c56b6ca05a48c5a9e446d54e4f8c73e100363789da76a7d",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B2_T4_2F",
+      "building": "2号楼",
+      "floor": "2F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_2F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_2F_qa.png",
+      "wall_count": 119,
+      "label_count": 7,
+      "camera_count": 5,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\2号楼\\055~058 2F.AR.1~2F.FC'EM.1  二层平面系统图.dwg",
+        "role": "architecture",
+        "size_bytes": 692875,
+        "sha256": "98704ef7ede572769ea5b1f0e4e285348419fe25a815215e850a7d2c87689f4c",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T4图纸\\2-secu-安防平面-T4.dwg",
+        "role": "security",
+        "size_bytes": 4365516,
+        "sha256": "154122a6b5262e014c56b6ca05a48c5a9e446d54e4f8c73e100363789da76a7d",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B2_T4_JC",
+      "building": "2号楼",
+      "floor": "夹层",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_JC_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_JC_qa.png",
+      "wall_count": 33,
+      "label_count": 6,
+      "camera_count": 3,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\2号楼\\080~081 5F.FF.1~6F.FF.1 马道层平面布置图~屋面层.dwg",
+        "role": "architecture",
+        "size_bytes": 1034788,
+        "sha256": "ab8f3e0da2385e95489b1a77138868de80db51c2e406f688aec01b4b2b6b37ed",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T4图纸\\2-secu-安防平面-T4.dwg",
+        "role": "security",
+        "size_bytes": 4365516,
+        "sha256": "154122a6b5262e014c56b6ca05a48c5a9e446d54e4f8c73e100363789da76a7d",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B2_T4_3F",
+      "building": "2号楼",
+      "floor": "3F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_3F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_3F_qa.png",
+      "wall_count": 464,
+      "label_count": 56,
+      "camera_count": 25,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\2号楼\\010~022 3F.EP.1~ DS1.EM.1 三层原建筑设计平面图及.dwg",
+        "role": "architecture",
+        "size_bytes": 3453874,
+        "sha256": "1a4c6a753e8bc22b3d021622d98d62958d2ea46eb15f3e96a31d35ad7b7d89eb",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T4图纸\\2-secu-安防平面-T4.dwg",
+        "role": "security",
+        "size_bytes": 4365516,
+        "sha256": "154122a6b5262e014c56b6ca05a48c5a9e446d54e4f8c73e100363789da76a7d",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B2_T4_4F",
+      "building": "2号楼",
+      "floor": "4F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_4F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_4F_qa.png",
+      "wall_count": 357,
+      "label_count": 51,
+      "camera_count": 39,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\2号楼\\060~070  4F.AR.1~4F.EM.2 四层平面系统图.dwg",
+        "role": "architecture",
+        "size_bytes": 6527363,
+        "sha256": "f679e4c2898b1f114af591da45b3d6a9a5d310c8154b81a5f394527bfa8f42dd",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T4图纸\\2-secu-安防平面-T4.dwg",
+        "role": "security",
+        "size_bytes": 4365516,
+        "sha256": "154122a6b5262e014c56b6ca05a48c5a9e446d54e4f8c73e100363789da76a7d",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B2_T4_WD",
+      "building": "2号楼",
+      "floor": "屋面",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_WD_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B2_T4_WD_qa.png",
+      "wall_count": 28,
+      "label_count": 0,
+      "camera_count": 3,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\2号楼\\080~081 5F.FF.1~6F.FF.1 马道层平面布置图~屋面层.dwg",
+        "role": "architecture",
+        "size_bytes": 1034788,
+        "sha256": "ab8f3e0da2385e95489b1a77138868de80db51c2e406f688aec01b4b2b6b37ed",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T4图纸\\2-secu-安防平面-T4.dwg",
+        "role": "security",
+        "size_bytes": 4365516,
+        "sha256": "154122a6b5262e014c56b6ca05a48c5a9e446d54e4f8c73e100363789da76a7d",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B5_P1_1F",
+      "building": "5号楼",
+      "floor": "1F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_1F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_1F_qa.png",
+      "wall_count": 377,
+      "label_count": 84,
+      "camera_count": 185,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\02-P1-1F-P-01~P1-1F-P-10 K-P1楼 一层平面图_.dwg",
+        "role": "architecture",
+        "size_bytes": 13139936,
+        "sha256": "7aa85377566146228d50471618768f6872d135813ea30281b1881e7baad8db38",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\P1图纸\\2-secu-安防平面-P1.dwg",
+        "role": "security",
+        "size_bytes": 81364578,
+        "sha256": "1206067f77867f8cd929b62c076f7708ffd149dcd81a8e1c7d2dbb505250dc28",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B5_P1_2F",
+      "building": "5号楼",
+      "floor": "2F",
+      "status": "authority_backed_preview",
+      "source_quality": "recover_architecture_source",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_2F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_2F_qa.png",
+      "wall_count": 184,
+      "label_count": 53,
+      "camera_count": 108,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\03-P1-2F-P-01~P1-2F-P-10 K-P1楼 二层平面图+卫生间放大AAA_recover.dwg",
+        "role": "architecture",
+        "size_bytes": 41382688,
+        "sha256": "54d662be7aad43f53af3824803018a644b40d5e568251abc13b23f0a5dd42825",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\P1图纸\\2-secu-安防平面-P1.dwg",
+        "role": "security",
+        "size_bytes": 81364578,
+        "sha256": "1206067f77867f8cd929b62c076f7708ffd149dcd81a8e1c7d2dbb505250dc28",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B5_P1_3F",
+      "building": "5号楼",
+      "floor": "3F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_3F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_3F_qa.png",
+      "wall_count": 255,
+      "label_count": 22,
+      "camera_count": 65,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\04-P1-3F-P-01~P1-3F-P-10 K-P1楼 三层平面图.dwg",
+        "role": "architecture",
+        "size_bytes": 7857760,
+        "sha256": "cb78d5526ebd299e6d7fb146dbae292b9bec255a078d763b1844eddfe1fb800d",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\P1图纸\\2-secu-安防平面-P1.dwg",
+        "role": "security",
+        "size_bytes": 81364578,
+        "sha256": "1206067f77867f8cd929b62c076f7708ffd149dcd81a8e1c7d2dbb505250dc28",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B5_P1_4F",
+      "building": "5号楼",
+      "floor": "4F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_4F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_4F_qa.png",
+      "wall_count": 316,
+      "label_count": 20,
+      "camera_count": 44,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\05-P1-4F-P-01~P1-5F-P-10 K-P1楼 四、五层平面图.dwg",
+        "role": "architecture",
+        "size_bytes": 27577952,
+        "sha256": "1dc5f713fc8267891aedb40a5c840921f2d721245841d02330ac43b8128019f2",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\P1图纸\\2-secu-安防平面-P1.dwg",
+        "role": "security",
+        "size_bytes": 81364578,
+        "sha256": "1206067f77867f8cd929b62c076f7708ffd149dcd81a8e1c7d2dbb505250dc28",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B5_P1_5F",
+      "building": "5号楼",
+      "floor": "5F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_5F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B5_P1_5F_qa.png",
+      "wall_count": 282,
+      "label_count": 22,
+      "camera_count": 44,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\5号楼\\02-P1总平面及放大平面图\\05-P1-4F-P-01~P1-5F-P-10 K-P1楼 四、五层平面图.dwg",
+        "role": "architecture",
+        "size_bytes": 27577952,
+        "sha256": "1dc5f713fc8267891aedb40a5c840921f2d721245841d02330ac43b8128019f2",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\P1图纸\\2-secu-安防平面-P1.dwg",
+        "role": "security",
+        "size_bytes": 81364578,
+        "sha256": "1206067f77867f8cd929b62c076f7708ffd149dcd81a8e1c7d2dbb505250dc28",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_1F",
+      "building": "8号楼",
+      "floor": "1F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_1F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_1F_qa.png",
+      "wall_count": 363,
+      "label_count": 25,
+      "camera_count": 28,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\02-6#1F总平面部分(1).dwg",
+        "role": "architecture",
+        "size_bytes": 8284541,
+        "sha256": "c474f3de56cf7168cbabf45b03adaeca244be46751941f76bc54d3b98b0e2cf3",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_2F",
+      "building": "8号楼",
+      "floor": "2F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_2F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_2F_qa.png",
+      "wall_count": 481,
+      "label_count": 9,
+      "camera_count": 14,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-2.T6#2F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 4063084,
+        "sha256": "bf9050a7e7452eb81d39cf0fa112a05a7556a0d3c2a1fedb3c29485e4e4deafb",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_3F",
+      "building": "8号楼",
+      "floor": "3F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_3F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_3F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_4F",
+      "building": "8号楼",
+      "floor": "4F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_4F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_4F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_5F",
+      "building": "8号楼",
+      "floor": "5F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_5F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_5F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_6F",
+      "building": "8号楼",
+      "floor": "6F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_6F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_6F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_7F",
+      "building": "8号楼",
+      "floor": "7F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_7F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_7F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_8F",
+      "building": "8号楼",
+      "floor": "8F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_8F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_8F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_9F",
+      "building": "8号楼",
+      "floor": "9F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_9F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_9F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_10F",
+      "building": "8号楼",
+      "floor": "10F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_10F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_10F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_11F",
+      "building": "8号楼",
+      "floor": "11F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_11F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_11F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_12F",
+      "building": "8号楼",
+      "floor": "12F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_12F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_12F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_13F",
+      "building": "8号楼",
+      "floor": "13F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_13F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_13F_qa.png",
+      "wall_count": 516,
+      "label_count": 7,
+      "camera_count": 12,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-3.T6#3-13F总平底图.dwg",
+        "role": "architecture",
+        "size_bytes": 3389442,
+        "sha256": "c443e839a0a240191272f686da57589388c74ae389d57e62bcce0fb78ff84df0",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_14F",
+      "building": "8号楼",
+      "floor": "14F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_14F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_14F_qa.png",
+      "wall_count": 559,
+      "label_count": 7,
+      "camera_count": 13,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-1.T6#14F总平底图(1).dwg",
+        "role": "architecture",
+        "size_bytes": 6961233,
+        "sha256": "6ca1c5593a0d9fbfc988d1073ef0d726d6655e73f189b331ea702e3e90fd8a56",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B8_T6_15F",
+      "building": "8号楼",
+      "floor": "15F",
+      "status": "authority_backed_preview",
+      "source_quality": "authority_backed_preview",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_15F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B8_T6_15F_qa.png",
+      "wall_count": 547,
+      "label_count": 7,
+      "camera_count": 14,
+      "source_architecture": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\8楼1-15层\\01-2.T6#15F总平底图(1).dwg",
+        "role": "architecture",
+        "size_bytes": 7024673,
+        "sha256": "7e4da09133c323707cb3ce301a8779eb479f09188f5035d96df9549d6f9cc937",
+        "read_only_input": true
+      },
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T6图纸\\2-secu-安防平面-T6.dwg",
+        "role": "security",
+        "size_bytes": 9434385,
+        "sha256": "b562e817bb05af63828e73f2fbea7aed6c953f9676616b0bd5309d04e16096ee",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B9_T3_1F",
+      "building": "9号楼",
+      "floor": "1F",
+      "status": "security_only_draft",
+      "source_quality": "security_only_no_architecture",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_1F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_1F_qa.png",
+      "wall_count": 212,
+      "label_count": 34,
+      "camera_count": 64,
+      "source_architecture": null,
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T3图纸\\2-secu-安防平面-T3.dwg",
+        "role": "security",
+        "size_bytes": 7667237,
+        "sha256": "38599e60f4a36f8593b0d2eae12a6a25a603f85775acb9f0a271eba6355ffbbc",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B9_T3_2F",
+      "building": "9号楼",
+      "floor": "2F",
+      "status": "security_only_draft",
+      "source_quality": "security_only_no_architecture",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_2F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_2F_qa.png",
+      "wall_count": 241,
+      "label_count": 23,
+      "camera_count": 50,
+      "source_architecture": null,
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T3图纸\\2-secu-安防平面-T3.dwg",
+        "role": "security",
+        "size_bytes": 7667237,
+        "sha256": "38599e60f4a36f8593b0d2eae12a6a25a603f85775acb9f0a271eba6355ffbbc",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B9_T3_3F",
+      "building": "9号楼",
+      "floor": "3F",
+      "status": "security_only_draft",
+      "source_quality": "security_only_no_architecture",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_3F_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_3F_qa.png",
+      "wall_count": 325,
+      "label_count": 27,
+      "camera_count": 57,
+      "source_architecture": null,
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T3图纸\\2-secu-安防平面-T3.dwg",
+        "role": "security",
+        "size_bytes": 7667237,
+        "sha256": "38599e60f4a36f8593b0d2eae12a6a25a603f85775acb9f0a271eba6355ffbbc",
+        "read_only_input": true
+      }
+    },
+    {
+      "id": "B9_T3_WM",
+      "building": "9号楼",
+      "floor": "屋面",
+      "status": "security_only_draft",
+      "source_quality": "security_only_no_architecture",
+      "output": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_WM_scene.json",
+      "qa_png": "C:\\Users\\32077\\.codex\\worktrees\\4371\\监控管理max-shell\\building_model\\research\\multi-building-authority-rebuild\\output\\B9_T3_WM_qa.png",
+      "wall_count": 52,
+      "label_count": 10,
+      "camera_count": 12,
+      "source_architecture": null,
+      "source_security": {
+        "path": "C:\\Users\\32077\\Desktop\\楼栋文件包\\金山一期11号地块 智能化竣工图纸 2025\\T3图纸\\2-secu-安防平面-T3.dwg",
+        "role": "security",
+        "size_bytes": 7667237,
+        "sha256": "38599e60f4a36f8593b0d2eae12a6a25a603f85775acb9f0a271eba6355ffbbc",
+        "read_only_input": true
+      }
+    }
+  ],
+  "blocked": []
+}

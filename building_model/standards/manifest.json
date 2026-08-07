@@ -1,0 +1,28 @@
+{
+  "activeStandards": {
+    "T1/4F": {
+      "runtime": {
+        "path": "../research/4f-single-line-automation/runtime/T1_4F_monitor_runtime.json",
+        "sha256": "3E963D17B841BE0E601965256E5DD02D0FDD0D61F93DD02AEBDC383322A50534"
+      },
+      "semanticMapping": {
+        "path": "T1/4F/semantic_mapping.json",
+        "sha256": "31E804C90A0D7E81CD8E8C6EE5764BED3919EB48BF20172474F576A3108874F8"
+      },
+      "sourceManifest": {
+        "path": "T1/4F/source-manifest.json",
+        "sha256": "C4B7CDC31FCEFA21C6F4B0046576F4EE327B17EC083F44E84547FF5EE3F799CE"
+      },
+      "wallGeometry": {
+        "path": "T1/4F/wall_geometry.json",
+        "sha256": "11898367B97EA21922E2E1A4089165A00686CE7F4E23137D75B61C81B82E5D65"
+      }
+    },
+    "visual": {
+      "path": "visual/style_T4_3F.png",
+      "sha256": "42F7CE7E91BA410253B3A048212541EF308FB69A4E7D3315D5873E6F390E01D7"
+    }
+  },
+  "manifestId": "monitor-3d-standards-v1",
+  "schemaVersion": "1.0.0"
+}
