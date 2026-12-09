@@ -110,9 +110,7 @@ export function EventStream({ maxRows = 50, expanded = false, onToggleExpand }) 
               index={i}
               hour={hour}
               onPick={() => focusBuilding(eventItem.buildingId)}
-            >
-              {eventItem.id}
-            </EventItem>
+            />
           ))
         )}
       </div>

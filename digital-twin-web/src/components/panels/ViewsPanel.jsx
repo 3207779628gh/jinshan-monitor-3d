@@ -78,9 +78,7 @@ export function ViewsPanel({ compact = false }) {
             text={preset.label}
             active={viewPreset === preset.id}
             onClick={() => applyViewPreset(preset.id)}
-          >
-            {preset.id}
-          </PresetButton>
+          />
         ))}
       </div>
       <p className="dt-slider-hint">点击后相机 1.2s 缓动到位；拖拽可随时打断</p>
@@ -119,9 +117,7 @@ export function ViewsPanel({ compact = false }) {
             text={speedLabel}
             active={cruiseSpeed === speedIndex}
             onClick={() => setCruiseSpeed(speedIndex)}
-          >
-            {speedLabel}
-          </PresetButton>
+          />
         ))}
       </div>
       <SectionLabel en="QUALITY" title="画质档位" />
@@ -133,9 +129,7 @@ export function ViewsPanel({ compact = false }) {
             active={quality === option.id}
             title={option.hint}
             onClick={() => setQuality(option.id)}
-          >
-            {option.id}
-          </PresetButton>
+          />
         ))}
       </div>
       <p className="dt-slider-hint">

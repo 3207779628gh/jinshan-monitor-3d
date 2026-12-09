@@ -76,9 +76,7 @@ export function IntroPage() {
             </IntroCard>
             <div className="grid grid-cols-2 gap-3 xl:grid-cols-3">
               {INTRO_STATS.map((stat) => (
-                <IntroStat key={stat.label} {...stat}>
-                  {stat.label}
-                </IntroStat>
+                <IntroStat key={stat.label} {...stat} />
               ))}
             </div>
             <IntroCard en="STACK" title="技术栈">
@@ -203,9 +201,7 @@ export function IntroPage() {
           <IntroSection meta={getIntroSection("todo")}>
             <div className="grid gap-3 xl:grid-cols-2">
               {INTRO_TODO_GROUPS.map((group) => (
-                <IntroTodoGroup key={group.group} group={group}>
-                  {group.group}
-                </IntroTodoGroup>
+                <IntroTodoGroup key={group.group} group={group} />
               ))}
             </div>
             <p className="text-[11px] leading-relaxed text-[var(--kd-color-text-secondary)]">

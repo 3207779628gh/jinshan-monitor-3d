@@ -193,9 +193,7 @@ export function DonutChart({ slices, centerLabel, centerValue }) {
                 strokeDasharray={`${segLength.toFixed(1)} ${(circumference - segLength).toFixed(1)}`}
                 strokeDashoffset={dashOffset.toFixed(1)}
                 transform="rotate(-90 54 54)"
-              >
-                {slice.label}
-              </circle>
+              />
             );
           })}
         </svg>

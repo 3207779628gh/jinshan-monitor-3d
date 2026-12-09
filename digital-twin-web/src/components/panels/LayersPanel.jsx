@@ -83,9 +83,7 @@ export function LayersPanel() {
             primary={layer.label}
             on={layers[layer.id]}
             onToggle={() => toggleLayer(layer.id)}
-          >
-            {layer.id}
-          </SwitchRow>
+          />
         ))}
       </div>
     </>

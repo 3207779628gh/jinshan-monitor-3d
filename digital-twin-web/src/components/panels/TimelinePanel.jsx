@@ -141,9 +141,7 @@ export function TimelinePanel() {
                         title={`${String(Math.floor(mark.hour)).padStart(2, "0")}:${String(
                           Math.round((mark.hour % 1) * 60),
                         ).padStart(2, "0")} ${mark.message}`}
-                      >
-                        {`${mark.hour}-${i}`}
-                      </span>
+                      />
                     ))}
                     <div
                       className="kd-slider-button-wrapper"

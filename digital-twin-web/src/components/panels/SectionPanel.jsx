@@ -177,9 +177,7 @@ export function SectionPanel() {
                       focusFloor: floor,
                     })
                   }
-                >
-                  {floor}
-                </PresetButton>
+                />
               ))}
             </div>
           </>
@@ -196,9 +194,7 @@ export function SectionPanel() {
             key={preset.label}
             text={preset.label}
             onClick={() => setSection(preset.patch)}
-          >
-            {preset.label}
-          </PresetButton>
+          />
         ))}
       </div>
     </>

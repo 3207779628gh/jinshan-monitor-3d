@@ -67,9 +67,7 @@ export function Compass({ engineRef }) {
               style={{
                 transform: `rotate(${angle}deg)`,
               }}
-            >
-              {angle}
-            </span>
+            />
           ))}
           <span className="dt-compass-cardinal is-north dt-compass-cardinal--n">N</span>
           <span className="dt-compass-cardinal dt-compass-cardinal--e">E</span>

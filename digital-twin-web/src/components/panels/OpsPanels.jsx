@@ -86,9 +86,7 @@ export function TrafficPanel() {
             unit="人次"
             pct={Math.round((gate.total / maxGateTotal) * 100)}
             warn={gate.total > maxGateTotal * 0.8}
-          >
-            {gate.id}
-          </RankBar>
+          />
         ))
       )}
       <SectionLabel en="PARKING" title="车场占用" />
@@ -100,9 +98,7 @@ export function TrafficPanel() {
           total={lot.capacity}
           unit="车位"
           warn={lot.occupancy / lot.capacity > 0.9}
-        >
-          {lot.id}
-        </UsageBar>
+        />
       ))}
       <SectionLabel en="ELEVATOR" title="控梯状态" />
       {elevators.map((elevator) => (
@@ -123,9 +119,7 @@ export function TrafficPanel() {
               focusBuilding(building.id);
             }
           }}
-        >
-          {elevator.id}
-        </ListRow>
+        />
       ))}
       <SectionLabel en="SHUTTLE" title="班车 / 接驳" />
       <ListRow
@@ -165,9 +159,7 @@ export function TrafficPanel() {
             status={toRowStatus(stat.status)}
             active={selectedBuildingId === stat.id}
             onClick={() => focusBuilding(stat.id)}
-          >
-            {stat.id}
-          </ListRow>
+          />
         ))}
     </>
   );
@@ -248,9 +240,7 @@ export function EnergyPanel() {
             pct={Math.round((stat.powerKw / maxBuildingPower) * 100)}
             warn={stat.powerKw > maxBuildingPower * 0.75}
             onClick={() => focusBuilding(stat.id)}
-          >
-            {stat.id}
-          </RankBar>
+          />
         ))}
       <SectionLabel en="CHARGING" title="充电桩负荷" />
       {chargers.map((charger) => (
@@ -261,9 +251,7 @@ export function EnergyPanel() {
           total={charger.total}
           unit={`枪 · ${charger.powerKw}kW`}
           warn={!!charger.faults}
-        >
-          {charger.id}
-        </UsageBar>
+        />
       ))}
       <SectionLabel en="ENVIRONMENT" title="环境读数" />
       <div className="dt-env-grid">
@@ -274,9 +262,7 @@ export function EnergyPanel() {
             value={reading.value.toFixed(reading.unit === "°C" ? 1 : 0)}
             unit={reading.unit}
             hint={reading.hint}
-          >
-            {reading.label}
-          </EnvCard>
+          />
         ))}
       </div>
       <ListRow
@@ -338,9 +324,7 @@ export function SecurityPanel() {
               <AiOpsQuickButton buildingId={stat.id} hour={hour} />
             ) : undefined
           }
-        >
-          {stat.id}
-        </ListRow>
+        />
       ))}
       <SectionLabel en="CAMERA" title="重点视频点位" />
       <ListRow
