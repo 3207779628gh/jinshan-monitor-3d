@@ -1,6 +1,6 @@
 {
   "schema_version": "campus-layered-prototype-v1",
-  "generated_from": "6-esd 场地权威 + P1 楼层外形 + 安防 CAD 相机坐标 + 摄像机台账身份",
+  "generated_from": "仓库原有公开建筑模型及独立生成的演示点位",
   "coordinate_contract": {
     "source_unit": "millimeter",
     "scene_unit": "meter",
@@ -134,7 +134,42 @@
         0.0,
         0.0
       ],
-      "draft": false
+      "draft": false,
+      "floors_list": [
+        {
+          "id": "F1",
+          "label": "1F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/T1_1F_scene.json",
+          "scene_schema": "t1-multifloor-authority-scene/v1"
+        },
+        {
+          "id": "F2_PENDING",
+          "label": "2F",
+          "availability": "pending",
+          "status_text": "敬请期待"
+        },
+        {
+          "id": "F3_PENDING",
+          "label": "3F",
+          "availability": "pending",
+          "status_text": "敬请期待"
+        },
+        {
+          "id": "F4",
+          "label": "4F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/authority_4f_scene.json",
+          "scene_schema": "authority-4f-scene/v3"
+        },
+        {
+          "id": "F5",
+          "label": "5F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/T1_5F_scene.json",
+          "scene_schema": "t1-multifloor-authority-scene/v1"
+        }
+      ]
     },
     {
       "id": "B2",
@@ -256,7 +291,51 @@
         0.0,
         0.0
       ],
-      "draft": false
+      "draft": false,
+      "floors_list": [
+        {
+          "id": "B2_T4_1F",
+          "label": "1F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B2_T4_1F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B2_T4_2F",
+          "label": "2F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B2_T4_2F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B2_T4_JC",
+          "label": "夹层",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B2_T4_JC_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B2_T4_3F",
+          "label": "3F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B2_T4_3F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B2_T4_4F",
+          "label": "4F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B2_T4_4F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B2_T4_WD",
+          "label": "屋面",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B2_T4_WD_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        }
+      ]
     },
     {
       "id": "B5",
@@ -315,207 +394,43 @@
         0.0
       ],
       "draft": false,
-      "floor_groups": [
+      "floors_list": [
         {
-          "id": "1F",
-          "floors": [
-            "1F"
-          ],
-          "base_y_m": 0.0,
-          "height_m": 3.4,
-          "raw_polygon_m": [
-            [
-              813995.511,
-              369146.5704
-            ],
-            [
-              814071.111,
-              369146.5704
-            ],
-            [
-              814071.111,
-              369265.2204
-            ],
-            [
-              813995.511,
-              369265.2204
-            ]
-          ],
-          "scene_polygon_m": [
-            [
-              -159.1257,
-              78.8911
-            ],
-            [
-              -83.5257,
-              78.8911
-            ],
-            [
-              -83.5257,
-              -39.7589
-            ],
-            [
-              -159.1257,
-              -39.7589
-            ]
-          ],
-          "source_scenes": [
-            "B5_P1_1F_scene.json"
-          ],
-          "registration": "P1 envelope ratio -> 6-esd B5 centroid/bounds",
-          "manual_registration": false
+          "id": "B5_P1_1F",
+          "label": "1F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B5_P1_1F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
         },
         {
-          "id": "2F",
-          "floors": [
-            "2F"
-          ],
-          "base_y_m": 3.4,
-          "height_m": 3.4,
-          "raw_polygon_m": [
-            [
-              814004.6357,
-              369151.7005
-            ],
-            [
-              814061.9864,
-              369151.7005
-            ],
-            [
-              814061.9864,
-              369260.0903
-            ],
-            [
-              814004.6357,
-              369260.0903
-            ]
-          ],
-          "scene_polygon_m": [
-            [
-              -150.0011,
-              73.761
-            ],
-            [
-              -92.6504,
-              73.761
-            ],
-            [
-              -92.6504,
-              -34.6287
-            ],
-            [
-              -150.0011,
-              -34.6287
-            ]
-          ],
-          "source_scenes": [
-            "B5_P1_2F_scene.json"
-          ],
-          "registration": "P1 envelope ratio -> 6-esd B5 centroid/bounds",
-          "manual_registration": false
+          "id": "B5_P1_2F",
+          "label": "2F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B5_P1_2F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
         },
         {
-          "id": "3F",
-          "floors": [
-            "3F"
-          ],
-          "base_y_m": 6.8,
-          "height_m": 3.4,
-          "raw_polygon_m": [
-            [
-              814019.9672,
-              369187.8674
-            ],
-            [
-              814046.6549,
-              369187.8674
-            ],
-            [
-              814046.6549,
-              369223.9234
-            ],
-            [
-              814019.9672,
-              369223.9234
-            ]
-          ],
-          "scene_polygon_m": [
-            [
-              -134.6696,
-              37.5941
-            ],
-            [
-              -107.9819,
-              37.5941
-            ],
-            [
-              -107.9819,
-              1.5381
-            ],
-            [
-              -134.6696,
-              1.5381
-            ]
-          ],
-          "source_scenes": [
-            "B5_P1_3F_scene.json"
-          ],
-          "registration": "P1 envelope ratio -> 6-esd B5 centroid/bounds",
-          "manual_registration": false
+          "id": "B5_P1_3F",
+          "label": "3F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B5_P1_3F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
         },
         {
-          "id": "4F-5F",
-          "floors": [
-            "4F",
-            "5F"
-          ],
-          "base_y_m": 10.2,
-          "height_m": 6.8,
-          "raw_polygon_m": [
-            [
-              814018.5094,
-              369186.1395
-            ],
-            [
-              814048.1127,
-              369186.1395
-            ],
-            [
-              814048.1127,
-              369225.6513
-            ],
-            [
-              814018.5094,
-              369225.6513
-            ]
-          ],
-          "scene_polygon_m": [
-            [
-              -136.1274,
-              39.3221
-            ],
-            [
-              -106.5241,
-              39.3221
-            ],
-            [
-              -106.5241,
-              -0.1898
-            ],
-            [
-              -136.1274,
-              -0.1898
-            ]
-          ],
-          "source_scenes": [
-            "B5_P1_4F_scene.json",
-            "B5_P1_5F_scene.json"
-          ],
-          "registration": "P1 envelope ratio -> 6-esd B5 centroid/bounds",
-          "manual_registration": false
+          "id": "B5_P1_4F",
+          "label": "4F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B5_P1_4F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B5_P1_5F",
+          "label": "5F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B5_P1_5F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
         }
-      ],
-      "manual_floor_registration": false
+      ]
     },
     {
       "id": "B8",
@@ -621,7 +536,114 @@
         0.0,
         0.0
       ],
-      "draft": false
+      "draft": false,
+      "floors_list": [
+        {
+          "id": "B8_T6_1F",
+          "label": "1F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_1F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_2F",
+          "label": "2F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_2F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_3F",
+          "label": "3F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_3F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_4F",
+          "label": "4F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_4F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_5F",
+          "label": "5F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_5F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_6F",
+          "label": "6F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_6F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_7F",
+          "label": "7F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_7F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_8F",
+          "label": "8F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_8F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_9F",
+          "label": "9F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_9F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_10F",
+          "label": "10F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_10F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_11F",
+          "label": "11F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_11F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_12F",
+          "label": "12F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_12F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_13F",
+          "label": "13F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_13F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_14F",
+          "label": "14F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_14F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B8_T6_15F",
+          "label": "15F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B8_T6_15F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        }
+      ]
     },
     {
       "id": "B9",
@@ -679,7 +701,37 @@
         0.0,
         0.0
       ],
-      "draft": true
+      "draft": true,
+      "floors_list": [
+        {
+          "id": "B9_T3_1F",
+          "label": "1F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B9_T3_1F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B9_T3_2F",
+          "label": "2F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B9_T3_2F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B9_T3_3F",
+          "label": "3F",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B9_T3_3F_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        },
+        {
+          "id": "B9_T3_WM",
+          "label": "屋面",
+          "availability": "ready",
+          "scene_source": "../interview-scenes/B9_T3_WM_scene.json",
+          "scene_schema": "multi-building-authority-preview-scene/v1"
+        }
+      ]
     }
   ],
   "excluded_buildings": [
@@ -23382,2078 +23434,146 @@
     ]
   },
   "outdoor_cameras": {
-    "official_total": 101,
-    "positioned_official": 94,
-    "unpositioned_official": 7,
-    "ledger_location_fallbacks": 4,
-    "cad_only_pending": 4,
+    "official_total": 10,
+    "positioned_official": 10,
+    "unpositioned_official": 0,
+    "ledger_location_fallbacks": 0,
+    "cad_only_pending": 0,
     "visible_cad_only_pending": 0,
     "cameras": [
       {
-        "place": "O#1F-QJ-01",
-        "weak_id": "",
-        "display_label": "O#1F-QJ-01",
-        "display_label_source": "ledger.location_fallback",
-        "gb": "42011100001320036098",
-        "type": "face",
-        "rotation_deg": 0.0,
-        "raw_cad_mm": [
-          814368451.5,
-          369231638.7
-        ],
-        "scene": [
-          213.8147,
-          -6.1772
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QJ-02",
-        "weak_id": "",
-        "display_label": "O#1F-QJ-02",
-        "display_label_source": "ledger.location_fallback",
-        "gb": "42011100001320036099",
-        "type": "face",
-        "rotation_deg": 0.0,
-        "raw_cad_mm": [
-          814379660.1,
-          369143225.0
-        ],
-        "scene": [
-          225.0233,
-          82.2365
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QJ-03",
-        "weak_id": "",
-        "display_label": "O#1F-QJ-03",
-        "display_label_source": "ledger.location_fallback",
-        "gb": "42011100001320036100",
-        "type": "face",
-        "rotation_deg": 0.0,
-        "raw_cad_mm": [
-          814292379.5,
-          369140216.2
-        ],
-        "scene": [
-          137.7427,
-          85.2453
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-01",
-        "weak_id": "室外-QX-01",
-        "display_label": "室外-QX-01",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036001",
-        "type": "bullet",
-        "rotation_deg": 260.4,
-        "raw_cad_mm": [
-          814272094.9,
-          369143583.4
-        ],
-        "scene": [
-          117.4581,
-          81.8781
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-02",
-        "weak_id": "室外-QX-02",
-        "display_label": "室外-QX-02",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036002",
-        "type": "bullet",
-        "rotation_deg": 346.7,
-        "raw_cad_mm": [
-          814272851.1,
-          369142310.6
-        ],
-        "scene": [
-          118.2143,
-          83.1509
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-03",
-        "weak_id": "室外-QX-03",
-        "display_label": "室外-QX-03",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036003",
-        "type": "bullet",
-        "rotation_deg": 77.1,
-        "raw_cad_mm": [
-          814272610.0,
-          369142270.4
-        ],
-        "scene": [
-          117.9732,
-          83.1911
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-04",
-        "weak_id": "室外-QX-04",
-        "display_label": "室外-QX-04",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036004",
-        "type": "bullet",
-        "rotation_deg": 52.9,
-        "raw_cad_mm": [
-          814269797.4,
-          369129679.4
-        ],
-        "scene": [
-          115.1606,
-          95.7821
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-05",
-        "weak_id": "室外-QX-05",
-        "display_label": "室外-QX-05",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036005",
-        "type": "bullet",
-        "rotation_deg": 153.3,
-        "raw_cad_mm": [
-          814253622.3,
-          369127581.9
-        ],
-        "scene": [
-          98.9855,
-          97.8796
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-06",
-        "weak_id": "室外-QX-06",
-        "display_label": "室外-QX-06",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036006",
-        "type": "bullet",
-        "rotation_deg": 167.0,
-        "raw_cad_mm": [
-          814238484.8,
-          369126420.1
-        ],
-        "scene": [
-          83.848,
-          99.0414
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-07",
-        "weak_id": "室外-QX-07",
-        "display_label": "室外-QX-07",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036007",
-        "type": "bullet",
-        "rotation_deg": 339.4,
-        "raw_cad_mm": [
-          814272424.5,
-          369169944.9
-        ],
-        "scene": [
-          117.7877,
-          55.5166
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-08",
-        "weak_id": "室外-QX-08",
-        "display_label": "室外-QX-08",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036008",
-        "type": "bullet",
-        "rotation_deg": 7.1,
-        "raw_cad_mm": [
-          814140651.1,
-          369259950.1
-        ],
-        "scene": [
-          -13.9857,
-          -34.4886
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-09",
-        "weak_id": "室外-QX-09",
-        "display_label": "室外-QX-09",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036009",
-        "type": "bullet",
-        "rotation_deg": 128.7,
-        "raw_cad_mm": [
-          814274342.4,
-          369169381.8
-        ],
-        "scene": [
-          119.7056,
-          56.0797
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-10",
-        "weak_id": "室外-QX-10",
-        "display_label": "室外-QX-10",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036010",
-        "type": "bullet",
-        "rotation_deg": 159.6,
-        "raw_cad_mm": [
-          814263845.0,
-          369226539.5
-        ],
-        "scene": [
-          109.2082,
-          -1.078
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-16",
-        "weak_id": "室外-QX-16",
-        "display_label": "室外-QX-16",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036016",
-        "type": "bullet",
-        "rotation_deg": 208.5,
-        "raw_cad_mm": [
-          814316193.2,
-          369232346.0
-        ],
-        "scene": [
-          161.5564,
-          -6.8845
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-17",
-        "weak_id": "室外-QX-17",
-        "display_label": "室外-QX-17",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036017",
-        "type": "bullet",
-        "rotation_deg": 118.4,
-        "raw_cad_mm": [
-          814368340.9,
-          369233454.0
-        ],
-        "scene": [
-          213.7041,
-          -7.9925
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-18",
-        "weak_id": "室外-QX-18",
-        "display_label": "室外-QX-18",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036018",
-        "type": "bullet",
-        "rotation_deg": 202.2,
-        "raw_cad_mm": [
-          814341554.0,
-          369232547.1
-        ],
-        "scene": [
-          186.9172,
-          -7.0856
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-19",
-        "weak_id": "室外-QX-19",
-        "display_label": "室外-QX-19",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036019",
-        "type": "bullet",
-        "rotation_deg": 129.2,
-        "raw_cad_mm": [
-          814342405.3,
-          369233852.3
-        ],
-        "scene": [
-          187.7685,
-          -8.3908
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-20",
-        "weak_id": "室外-QX-20",
-        "display_label": "室外-QX-20",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036020",
-        "type": "bullet",
-        "rotation_deg": 39.8,
-        "raw_cad_mm": [
-          814343427.0,
-          369233196.8
-        ],
-        "scene": [
-          188.7902,
-          -7.7353
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-21",
-        "weak_id": "室外-QX-21",
-        "display_label": "室外-QX-21",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036021",
-        "type": "bullet",
-        "rotation_deg": 332.9,
-        "raw_cad_mm": [
-          814317384.0,
-          369231648.3
-        ],
-        "scene": [
-          162.7472,
-          -6.1868
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-22",
-        "weak_id": "室外-QX-22",
-        "display_label": "室外-QX-22",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036022",
-        "type": "bullet",
-        "rotation_deg": 338.3,
-        "raw_cad_mm": [
-          814294238.6,
-          369137521.1
-        ],
-        "scene": [
-          139.6018,
-          87.9404
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-23",
-        "weak_id": "室外-QX-23",
-        "display_label": "室外-QX-23",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036023",
-        "type": "bullet",
-        "rotation_deg": 251.7,
-        "raw_cad_mm": [
-          814290650.3,
-          369237142.5
-        ],
-        "scene": [
-          136.0135,
-          -11.681
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-24",
-        "weak_id": "室外-QX-24",
-        "display_label": "室外-QX-24",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036024",
-        "type": "bullet",
-        "rotation_deg": 124.3,
-        "raw_cad_mm": [
-          814291375.3,
-          369237934.3
-        ],
-        "scene": [
-          136.7385,
-          -12.4728
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-25",
-        "weak_id": "室外-QX-25",
-        "display_label": "室外-QX-25",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036025",
-        "type": "bullet",
-        "rotation_deg": 292.8,
-        "raw_cad_mm": [
-          814323874.8,
-          369284461.0
-        ],
-        "scene": [
-          169.238,
-          -58.9995
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-26",
-        "weak_id": "室外-QX-26",
-        "display_label": "室外-QX-26",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036026",
-        "type": "bullet",
-        "rotation_deg": 67.6,
-        "raw_cad_mm": [
-          814324582.2,
-          369285371.7
-        ],
-        "scene": [
-          169.9454,
-          -59.9102
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-27",
-        "weak_id": "室外-QX-27",
-        "display_label": "室外-QX-27",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036027",
-        "type": "bullet",
-        "rotation_deg": 350.2,
-        "raw_cad_mm": [
-          814324514.7,
-          369284700.5
-        ],
-        "scene": [
-          169.8779,
-          -59.239
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-28",
-        "weak_id": "室外-QX-28",
-        "display_label": "室外-QX-28",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036028",
-        "type": "bullet",
-        "rotation_deg": 47.3,
-        "raw_cad_mm": [
-          814317057.2,
-          369310362.5
-        ],
-        "scene": [
-          162.4204,
-          -84.901
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-29",
-        "weak_id": "室外-QX-29",
-        "display_label": "室外-QX-29",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036029",
-        "type": "bullet",
-        "rotation_deg": 176.1,
-        "raw_cad_mm": [
-          814315540.7,
-          369310990.9
-        ],
-        "scene": [
-          160.9039,
-          -85.5294
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-30",
-        "weak_id": "室外-QX-30",
-        "display_label": "室外-QX-30",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036030",
-        "type": "bullet",
-        "rotation_deg": 347.5,
-        "raw_cad_mm": [
-          814316486.4,
-          369310095.8
-        ],
-        "scene": [
-          161.8496,
-          -84.6343
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-31",
-        "weak_id": "室外-QX-31",
-        "display_label": "室外-QX-31",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036031",
-        "type": "bullet",
-        "rotation_deg": 7.0,
-        "raw_cad_mm": [
-          814290170.9,
-          369308592.8
-        ],
-        "scene": [
-          135.5341,
-          -83.1313
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-32",
-        "weak_id": "室外-QX-32",
-        "display_label": "室外-QX-32",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036032",
-        "type": "bullet",
-        "rotation_deg": 181.0,
-        "raw_cad_mm": [
-          814355044.3,
-          369316724.1
-        ],
-        "scene": [
-          200.4075,
-          -91.2626
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-33",
-        "weak_id": "室外-QX-33",
-        "display_label": "室外-QX-33",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036033",
-        "type": "bullet",
-        "rotation_deg": 273.6,
-        "raw_cad_mm": [
-          814355523.8,
-          369315602.7
-        ],
-        "scene": [
-          200.887,
-          -90.1412
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-34",
-        "weak_id": "室外-QX-34",
-        "display_label": "室外-QX-34",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036034",
-        "type": "bullet",
-        "rotation_deg": 281.8,
-        "raw_cad_mm": [
-          814289452.3,
-          369308557.8
-        ],
-        "scene": [
-          134.8155,
-          -83.0963
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-35",
-        "weak_id": "室外-QX-35",
-        "display_label": "室外-QX-35",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036035",
-        "type": "bullet",
-        "rotation_deg": 257.5,
-        "raw_cad_mm": [
-          814276358.1,
-          369308940.8
-        ],
-        "scene": [
-          121.7213,
-          -83.4793
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-36",
-        "weak_id": "室外-QX-36",
-        "display_label": "室外-QX-36",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036036",
-        "type": "bullet",
-        "rotation_deg": 174.3,
-        "raw_cad_mm": [
-          814276753.4,
-          369309668.2
-        ],
-        "scene": [
-          122.1166,
-          -84.2067
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-37",
-        "weak_id": "室外-QX-37",
-        "display_label": "室外-QX-37",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036037",
-        "type": "bullet",
-        "rotation_deg": 146.3,
-        "raw_cad_mm": [
-          814250920.1,
-          369311305.2
-        ],
-        "scene": [
-          96.2833,
-          -85.8437
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-38",
-        "weak_id": "室外-QX-38",
-        "display_label": "室外-QX-38",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036038",
-        "type": "bullet",
-        "rotation_deg": 180.0,
-        "raw_cad_mm": [
-          814250348.8,
-          369310812.9
-        ],
-        "scene": [
-          95.712,
-          -85.3514
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-39",
-        "weak_id": "室外-QX-39",
-        "display_label": "室外-QX-39",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036039",
-        "type": "bullet",
-        "rotation_deg": 38.6,
-        "raw_cad_mm": [
-          814251151.6,
-          369310656.5
-        ],
-        "scene": [
-          96.5148,
-          -85.195
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-40",
-        "weak_id": "室外-QX-40",
-        "display_label": "室外-QX-40",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036040",
-        "type": "bullet",
-        "rotation_deg": 7.0,
-        "raw_cad_mm": [
-          814251062.2,
-          369310001.2
-        ],
-        "scene": [
-          96.4254,
-          -84.5397
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-41",
-        "weak_id": "室外-QX-41",
-        "display_label": "室外-QX-41",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036041",
-        "type": "bullet",
-        "rotation_deg": 255.2,
-        "raw_cad_mm": [
-          814237526.2,
-          369302060.2
-        ],
-        "scene": [
-          82.8894,
-          -76.5987
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-42",
-        "weak_id": "室外-QX-42",
-        "display_label": "室外-QX-42",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036042",
-        "type": "bullet",
-        "rotation_deg": 98.0,
-        "raw_cad_mm": [
-          814245705.8,
-          369269473.3
-        ],
-        "scene": [
-          91.069,
-          -44.0118
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-43",
-        "weak_id": "室外-QX-43",
-        "display_label": "室外-QX-43",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036043",
-        "type": "bullet",
-        "rotation_deg": 98.0,
-        "raw_cad_mm": [
-          814245892.9,
-          369239458.5
-        ],
-        "scene": [
-          91.2561,
-          -13.997
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-44",
-        "weak_id": "室外-QX-44",
-        "display_label": "室外-QX-44",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036044",
-        "type": "bullet",
-        "rotation_deg": 21.7,
-        "raw_cad_mm": [
-          814380183.7,
-          369143550.5
-        ],
-        "scene": [
-          225.5469,
-          81.911
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-45",
-        "weak_id": "室外-QX-45",
-        "display_label": "室外-QX-45",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036045",
-        "type": "bullet",
-        "rotation_deg": 210.6,
-        "raw_cad_mm": [
-          814265217.1,
-          369226514.0
-        ],
-        "scene": [
-          110.5803,
-          -1.0525
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-46",
-        "weak_id": "室外-QX-46",
-        "display_label": "室外-QX-46",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036046",
-        "type": "bullet",
-        "rotation_deg": 144.3,
-        "raw_cad_mm": [
-          814274627.1,
-          369213159.2
-        ],
-        "scene": [
-          119.9903,
-          12.3023
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-47",
-        "weak_id": "室外-QX-47",
-        "display_label": "室外-QX-47",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036047",
-        "type": "bullet",
-        "rotation_deg": 101.9,
-        "raw_cad_mm": [
-          814273958.8,
-          369212171.8
-        ],
-        "scene": [
-          119.322,
-          13.2897
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-48",
-        "weak_id": "室外-QX-48",
-        "display_label": "室外-QX-48",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036048",
-        "type": "bullet",
-        "rotation_deg": 163.0,
-        "raw_cad_mm": [
-          814218126.1,
-          369226514.2
-        ],
-        "scene": [
-          63.4893,
-          -1.0527
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-49",
-        "weak_id": "室外-QX-49",
-        "display_label": "室外-QX-49",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036049",
-        "type": "bullet",
-        "rotation_deg": 15.8,
-        "raw_cad_mm": [
-          814202385.1,
-          369225695.0
-        ],
-        "scene": [
-          47.7483,
-          -0.2335
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-50",
-        "weak_id": "室外-QX-50",
-        "display_label": "室外-QX-50",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036050",
-        "type": "bullet",
-        "rotation_deg": 104.2,
-        "raw_cad_mm": [
-          814183984.1,
-          369205747.0
-        ],
-        "scene": [
-          29.3473,
-          19.7145
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-51",
-        "weak_id": "室外-QX-51",
-        "display_label": "室外-QX-51",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036051",
-        "type": "bullet",
-        "rotation_deg": 291.0,
-        "raw_cad_mm": [
-          814191527.8,
-          369236009.2
-        ],
-        "scene": [
-          36.891,
-          -10.5477
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-52",
-        "weak_id": "室外-QX-52",
-        "display_label": "室外-QX-52",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036052",
-        "type": "bullet",
-        "rotation_deg": 247.0,
-        "raw_cad_mm": [
-          814191573.7,
-          369235482.3
-        ],
-        "scene": [
-          36.9369,
-          -10.0208
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-53",
-        "weak_id": "室外-QX-53",
-        "display_label": "室外-QX-53",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036053",
-        "type": "bullet",
-        "rotation_deg": 188.1,
-        "raw_cad_mm": [
-          814194228.4,
-          369265914.7
-        ],
-        "scene": [
-          39.5916,
-          -40.4532
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-54",
-        "weak_id": "室外-QX-54",
-        "display_label": "室外-QX-54",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036054",
-        "type": "bullet",
-        "rotation_deg": 353.8,
-        "raw_cad_mm": [
-          814193427.6,
-          369265105.9
-        ],
-        "scene": [
-          38.7908,
-          -39.6444
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-55",
-        "weak_id": "室外-QX-55",
-        "display_label": "室外-QX-55",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036055",
-        "type": "bullet",
-        "rotation_deg": 285.9,
-        "raw_cad_mm": [
-          814178422.9,
-          369251864.7
-        ],
-        "scene": [
-          23.7861,
-          -26.4032
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-56",
-        "weak_id": "室外-QX-56",
-        "display_label": "室外-QX-56",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036056",
-        "type": "bullet",
-        "rotation_deg": 71.1,
-        "raw_cad_mm": [
-          814157469.1,
-          369260934.8
-        ],
-        "scene": [
-          2.8323,
-          -35.4733
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-57",
-        "weak_id": "室外-QX-57",
-        "display_label": "室外-QX-57",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036057",
-        "type": "bullet",
-        "rotation_deg": 170.9,
-        "raw_cad_mm": [
-          814156543.6,
-          369261097.9
-        ],
-        "scene": [
-          1.9068,
-          -35.6364
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-59",
-        "weak_id": "室外-QX-59",
-        "display_label": "室外-QX-59",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036059",
-        "type": "bullet",
-        "rotation_deg": 289.0,
-        "raw_cad_mm": [
-          814085983.9,
-          369232261.9
-        ],
-        "scene": [
-          -68.6529,
-          -6.8004
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-60",
-        "weak_id": "室外-QX-60",
-        "display_label": "室外-QX-60",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036060",
-        "type": "bullet",
-        "rotation_deg": 80.0,
-        "raw_cad_mm": [
-          814086803.0,
-          369230937.8
-        ],
-        "scene": [
-          -67.8338,
-          -5.4763
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-61",
-        "weak_id": "室外-QX-61",
-        "display_label": "室外-QX-61",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036061",
-        "type": "bullet",
-        "rotation_deg": 76.3,
-        "raw_cad_mm": [
-          814088100.7,
-          369201265.6
-        ],
-        "scene": [
-          -66.5361,
-          24.1959
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-62",
-        "weak_id": "室外-QX-62",
-        "display_label": "室外-QX-62",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036062",
-        "type": "bullet",
-        "rotation_deg": 280.8,
-        "raw_cad_mm": [
-          814087984.5,
-          369140452.4
-        ],
-        "scene": [
-          -66.6523,
-          85.0091
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-63",
-        "weak_id": "室外-QX-63",
-        "display_label": "室外-QX-63",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036063",
-        "type": "bullet",
-        "rotation_deg": 204.6,
-        "raw_cad_mm": [
-          814087606.6,
-          369139992.2
-        ],
-        "scene": [
-          -67.0302,
-          85.4693
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-64",
-        "weak_id": "室外-QX-64",
-        "display_label": "室外-QX-64",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036064",
-        "type": "bullet",
-        "rotation_deg": 263.3,
-        "raw_cad_mm": [
-          814088109.5,
-          369139020.3
-        ],
-        "scene": [
-          -66.5273,
-          86.4412
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-65",
-        "weak_id": "室外-QX-65",
-        "display_label": "室外-QX-65",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036065",
-        "type": "bullet",
-        "rotation_deg": 172.0,
-        "raw_cad_mm": [
-          814096655.1,
-          369261173.0
-        ],
-        "scene": [
-          -57.9817,
-          -35.7115
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-66",
-        "weak_id": "室外-QX-66",
-        "display_label": "室外-QX-66",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036066",
-        "type": "bullet",
-        "rotation_deg": 186.1,
-        "raw_cad_mm": [
-          814122045.2,
-          369274568.1
-        ],
-        "scene": [
-          -32.5916,
-          -49.1066
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-67",
-        "weak_id": "室外-QX-67",
-        "display_label": "室外-QX-67",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036067",
-        "type": "bullet",
-        "rotation_deg": 349.9,
-        "raw_cad_mm": [
-          814092813.8,
-          369273429.4
-        ],
-        "scene": [
-          -61.823,
-          -47.9679
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-68",
-        "weak_id": "室外-QX-68",
-        "display_label": "室外-QX-68",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036068",
-        "type": "bullet",
-        "rotation_deg": 37.2,
-        "raw_cad_mm": [
-          814093167.1,
-          369274157.5
-        ],
-        "scene": [
-          -61.4697,
-          -48.696
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-69",
-        "weak_id": "室外-QX-69",
-        "display_label": "室外-QX-69",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036069",
-        "type": "bullet",
-        "rotation_deg": 152.5,
-        "raw_cad_mm": [
-          814092323.7,
-          369274755.7
-        ],
-        "scene": [
-          -62.3131,
-          -49.2942
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-70",
-        "weak_id": "室外-QX-70",
-        "display_label": "室外-QX-70",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036070",
-        "type": "bullet",
-        "rotation_deg": 352.3,
-        "raw_cad_mm": [
-          814104520.2,
-          369285199.3
-        ],
-        "scene": [
-          -50.1166,
-          -59.7378
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-71",
-        "weak_id": "室外-QX-71",
-        "display_label": "室外-QX-71",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036071",
-        "type": "bullet",
-        "rotation_deg": 161.8,
-        "raw_cad_mm": [
-          814085620.0,
-          369288158.1
-        ],
-        "scene": [
-          -69.0168,
-          -62.6966
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-72",
-        "weak_id": "室外-QX-72",
-        "display_label": "室外-QX-72",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036072",
-        "type": "bullet",
-        "rotation_deg": 93.2,
-        "raw_cad_mm": [
-          814086405.3,
-          369288249.4
-        ],
-        "scene": [
-          -68.2315,
-          -62.7879
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-73",
-        "weak_id": "室外-QX-73",
-        "display_label": "室外-QX-73",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036073",
-        "type": "bullet",
-        "rotation_deg": 43.2,
-        "raw_cad_mm": [
-          814097796.7,
-          369312743.4
-        ],
-        "scene": [
-          -56.8401,
-          -87.2819
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-74",
-        "weak_id": "室外-QX-74",
-        "display_label": "室外-QX-74",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036074",
-        "type": "bullet",
-        "rotation_deg": 179.8,
-        "raw_cad_mm": [
-          814096850.3,
-          369312855.4
-        ],
-        "scene": [
-          -57.7865,
-          -87.3939
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-75",
-        "weak_id": "室外-QX-75",
-        "display_label": "室外-QX-75",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036075",
-        "type": "bullet",
-        "rotation_deg": 0.7,
-        "raw_cad_mm": [
-          814097825.8,
-          369312038.8
-        ],
-        "scene": [
-          -56.811,
-          -86.5773
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-76",
-        "weak_id": "室外-QX-76",
-        "display_label": "室外-QX-76",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036076",
-        "type": "bullet",
-        "rotation_deg": 11.3,
-        "raw_cad_mm": [
-          814173009.5,
-          369314119.9
-        ],
-        "scene": [
-          18.3727,
-          -88.6584
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-77",
-        "weak_id": "室外-QX-77",
-        "display_label": "室外-QX-77",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036077",
-        "type": "bullet",
-        "rotation_deg": 78.1,
-        "raw_cad_mm": [
-          814172738.3,
-          369314875.2
-        ],
-        "scene": [
-          18.1015,
-          -89.4137
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-78",
-        "weak_id": "室外-QX-78",
-        "display_label": "室外-QX-78",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036078",
-        "type": "bullet",
-        "rotation_deg": 170.2,
-        "raw_cad_mm": [
-          814171671.2,
-          369314880.5
-        ],
-        "scene": [
-          17.0344,
-          -89.419
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-79",
-        "weak_id": "室外-QX-79",
-        "display_label": "室外-QX-79",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036079",
-        "type": "bullet",
-        "rotation_deg": 69.6,
-        "raw_cad_mm": [
-          814159678.1,
-          369288921.6
-        ],
+        "id": "DEMO-067",
+        "gb": "99000000001320000067",
+        "type": "演示设备",
+        "display_label": "室外演示点 01",
+        "place": "室外演示点 01",
         "scene": [
-          5.0413,
-          -63.4601
+          90.125,
+          -46.875
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-QX-80",
-        "weak_id": "室外-QX-80",
-        "display_label": "室外-QX-80",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036080",
-        "type": "bullet",
-        "rotation_deg": 206.7,
-        "raw_cad_mm": [
-          814158853.3,
-          369288871.6
-        ],
-        "scene": [
-          4.2165,
-          -63.4101
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-81",
-        "weak_id": "室外-QX-81",
-        "display_label": "室外-QX-81",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036081",
-        "type": "bullet",
-        "rotation_deg": 182.3,
-        "raw_cad_mm": [
-          814136617.9,
-          369278295.3
-        ],
-        "scene": [
-          -18.0189,
-          -52.8338
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-82",
-        "weak_id": "室外-QX-82",
-        "display_label": "室外-QX-82",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036082",
-        "type": "bullet",
-        "rotation_deg": 190.1,
-        "raw_cad_mm": [
-          814183940.4,
-          369176178.0
-        ],
-        "scene": [
-          29.3036,
-          49.2835
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-83",
-        "weak_id": "室外-QX-83",
-        "display_label": "室外-QX-83",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036083",
-        "type": "bullet",
-        "rotation_deg": 100.1,
-        "raw_cad_mm": [
-          814184048.3,
-          369175375.5
-        ],
-        "scene": [
-          29.4115,
-          50.086
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-84",
-        "weak_id": "室外-QX-84",
-        "display_label": "室外-QX-84",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036084",
-        "type": "bullet",
-        "rotation_deg": 168.4,
-        "raw_cad_mm": [
-          814223641.2,
-          369125573.4
-        ],
-        "scene": [
-          69.0044,
-          99.8881
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-85",
-        "weak_id": "室外-QX-85",
-        "display_label": "室外-QX-85",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036085",
-        "type": "bullet",
-        "rotation_deg": 23.5,
-        "raw_cad_mm": [
-          814224361.7,
-          369124917.0
-        ],
-        "scene": [
-          69.7249,
-          100.5445
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-86",
-        "weak_id": "室外-QX-86",
-        "display_label": "室外-QX-86",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036086",
-        "type": "bullet",
-        "rotation_deg": 168.4,
-        "raw_cad_mm": [
-          814208755.7,
-          369124921.3
-        ],
-        "scene": [
-          54.1189,
-          100.5402
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-87",
-        "weak_id": "室外-QX-87",
-        "display_label": "室外-QX-87",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036087",
-        "type": "bullet",
-        "rotation_deg": 60.1,
-        "raw_cad_mm": [
-          814209124.4,
-          369124483.1
-        ],
-        "scene": [
-          54.4876,
-          100.9784
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-88",
-        "weak_id": "室外-QX-88",
-        "display_label": "室外-QX-88",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036088",
-        "type": "bullet",
-        "rotation_deg": 359.7,
-        "raw_cad_mm": [
-          814184015.1,
-          369136315.6
-        ],
-        "scene": [
-          29.3783,
-          89.1459
-        ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
-      },
-      {
-        "place": "O#1F-QX-89",
-        "weak_id": "室外-QX-89",
-        "display_label": "室外-QX-89",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036089",
-        "type": "bullet",
-        "rotation_deg": 251.7,
-        "raw_cad_mm": [
-          814183242.9,
-          369137156.7
-        ],
+        "id": "DEMO-068",
+        "gb": "99000000001320000068",
+        "type": "演示设备",
+        "display_label": "室外演示点 02",
+        "place": "室外演示点 02",
         "scene": [
-          28.6061,
-          88.3048
+          167.525,
+          -46.875
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-QX-90",
-        "weak_id": "室外-QX-90",
-        "display_label": "室外-QX-90",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036090",
-        "type": "bullet",
-        "rotation_deg": 9.0,
-        "raw_cad_mm": [
-          814159097.2,
-          369124754.2
-        ],
+        "id": "DEMO-069",
+        "gb": "99000000001320000069",
+        "type": "演示设备",
+        "display_label": "室外演示点 03",
+        "place": "室外演示点 03",
         "scene": [
-          4.4604,
-          100.7073
+          39.975,
+          47.425
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-QX-91",
-        "weak_id": "室外-QX-91",
-        "display_label": "室外-QX-91",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036091",
-        "type": "bullet",
-        "rotation_deg": 359.5,
-        "raw_cad_mm": [
-          814159935.2,
-          369125499.8
-        ],
+        "id": "DEMO-070",
+        "gb": "99000000001320000070",
+        "type": "演示设备",
+        "display_label": "室外演示点 04",
+        "place": "室外演示点 04",
         "scene": [
-          5.2984,
-          99.9617
+          117.375,
+          47.425
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-QX-92",
-        "weak_id": "室外-QX-92",
-        "display_label": "室外-QX-92",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036092",
-        "type": "bullet",
-        "rotation_deg": 187.1,
-        "raw_cad_mm": [
-          814116580.7,
-          369124695.9
-        ],
+        "id": "DEMO-071",
+        "gb": "99000000001320000071",
+        "type": "演示设备",
+        "display_label": "室外演示点 05",
+        "place": "室外演示点 05",
         "scene": [
-          -38.0561,
-          100.7656
+          -162.126,
+          19.566
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-QX-93",
-        "weak_id": "室外-QX-93",
-        "display_label": "室外-QX-93",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036093",
-        "type": "bullet",
-        "rotation_deg": 350.3,
-        "raw_cad_mm": [
-          814117228.1,
-          369123874.6
-        ],
+        "id": "DEMO-072",
+        "gb": "99000000001320000072",
+        "type": "演示设备",
+        "display_label": "室外演示点 06",
+        "place": "室外演示点 06",
         "scene": [
-          -37.4087,
-          101.5869
+          -80.526,
+          19.566
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-RL-01",
-        "weak_id": "室外-RL-01",
-        "display_label": "室外-RL-01",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036094",
-        "type": "face",
-        "rotation_deg": 0.0,
-        "raw_cad_mm": [
-          814278713.1,
-          369158897.2
-        ],
+        "id": "DEMO-073",
+        "gb": "99000000001320000073",
+        "type": "演示设备",
+        "display_label": "室外演示点 07",
+        "place": "室外演示点 07",
         "scene": [
-          124.0763,
-          66.5643
+          -166.525,
+          -71.025
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-RL-02",
-        "weak_id": "室外-RL-02",
-        "display_label": "室外-RL-02",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036095",
-        "type": "face",
-        "rotation_deg": 0.0,
-        "raw_cad_mm": [
-          814278706.5,
-          369154026.5
-        ],
+        "id": "DEMO-074",
+        "gb": "99000000001320000074",
+        "type": "演示设备",
+        "display_label": "室外演示点 08",
+        "place": "室外演示点 08",
         "scene": [
-          124.0697,
-          71.435
+          -96.925,
+          -71.025
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-RL-03",
-        "weak_id": "室外-RL-03",
-        "display_label": "室外-RL-03",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036096",
-        "type": "face",
-        "rotation_deg": 0.0,
-        "raw_cad_mm": [
-          814342287.4,
-          369282856.5
-        ],
+        "id": "DEMO-075",
+        "gb": "99000000001320000075",
+        "type": "演示设备",
+        "display_label": "室外演示点 09",
+        "place": "室外演示点 09",
         "scene": [
-          187.6506,
-          -57.395
+          16.875,
+          -66.125
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       },
       {
-        "place": "O#1F-RL-04",
-        "weak_id": "室外-RL-04",
-        "display_label": "室外-RL-04",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036097",
-        "type": "face",
-        "rotation_deg": 0.0,
-        "raw_cad_mm": [
-          814344796.2,
-          369282856.5
-        ],
+        "id": "DEMO-076",
+        "gb": "99000000001320000076",
+        "type": "演示设备",
+        "display_label": "室外演示点 10",
+        "place": "室外演示点 10",
         "scene": [
-          190.1594,
-          -57.395
+          64.875,
+          -66.125
         ],
-        "verified": true,
-        "coordinate_source": "OUTDOOR_SECURITY_CAD",
-        "rotation_source": "OUTDOOR_SECURITY_CAD",
-        "identity_source": "CAMERA_LEDGER"
+        "demo": true,
+        "state": "unknown"
       }
     ],
-    "unpositioned": [
-      {
-        "place": "O#1F-QX-11",
-        "weak_id": "室外-QX-11",
-        "display_label": "室外-QX-11",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036011"
-      },
-      {
-        "place": "O#1F-QX-12",
-        "weak_id": "室外-QX-12",
-        "display_label": "室外-QX-12",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036012"
-      },
-      {
-        "place": "O#1F-QX-13",
-        "weak_id": "室外-QX-13",
-        "display_label": "室外-QX-13",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036013"
-      },
-      {
-        "place": "O#1F-QX-14",
-        "weak_id": "室外-QX-14",
-        "display_label": "室外-QX-14",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036014"
-      },
-      {
-        "place": "O#1F-QX-15",
-        "weak_id": "室外-QX-15",
-        "display_label": "室外-QX-15",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036015"
-      },
-      {
-        "place": "O#1F-QX-58",
-        "weak_id": "室外-QX-58",
-        "display_label": "室外-QX-58",
-        "display_label_source": "ledger.weak_id",
-        "gb": "42011100001320036058"
-      },
-      {
-        "place": "O#1F-QJ-04",
-        "weak_id": "",
-        "display_label": "O#1F-QJ-04",
-        "display_label_source": "ledger.location_fallback",
-        "gb": "42011100001320036101"
-      }
-    ],
-    "cad_pending": [
-      {
-        "block": "$equip$00002965",
-        "raw_cad_mm": [
-          814250675.7,
-          369053634.2
-        ],
-        "visible": false,
-        "reason": "outside accepted campus frame; retained as CAD-only review evidence"
-      },
-      {
-        "block": "人脸识别球形摄像机",
-        "raw_cad_mm": [
-          814250488.7,
-          369048217.5
-        ],
-        "visible": false,
-        "reason": "outside accepted campus frame; retained as CAD-only review evidence"
-      },
-      {
-        "block": "快速球型摄像机",
-        "raw_cad_mm": [
-          814250488.8,
-          369044557.2
-        ],
-        "visible": false,
-        "reason": "outside accepted campus frame; retained as CAD-only review evidence"
-      },
-      {
-        "block": "$equip$00002966",
-        "raw_cad_mm": [
-          814250195.0,
-          369050096.8
-        ],
-        "visible": false,
-        "reason": "outside accepted campus frame; retained as CAD-only review evidence"
-      }
-    ],
-    "click_policy": "only verified ledger+CAD points may request media",
+    "unpositioned": [],
+    "cad_pending": [],
     "manual_coordinate_adjustments": 0
   },
   "t1_floors": [
@@ -25461,7 +23581,7 @@
       "id": "F1",
       "label": "1F",
       "availability": "ready",
-      "scene_source": "../../t1-multifloor-authority-rebuild/output/T1_1F_scene.json",
+      "scene_source": "../interview-scenes/T1_1F_scene.json",
       "scene_schema": "t1-multifloor-authority-scene/v1"
     },
     {
@@ -25480,24 +23600,20 @@
       "id": "F4",
       "label": "4F",
       "availability": "ready",
-      "scene_source": "../../4f-authority-rebuild/output/authority_4f_scene.json",
+      "scene_source": "../interview-scenes/authority_4f_scene.json",
       "scene_schema": "authority-4f-scene/v3"
     },
     {
       "id": "F5",
       "label": "5F",
       "availability": "ready",
-      "scene_source": "../../t1-multifloor-authority-rebuild/output/T1_5F_scene.json",
+      "scene_source": "../interview-scenes/T1_5F_scene.json",
       "scene_schema": "t1-multifloor-authority-scene/v1"
     }
   ],
   "review_overrides": [],
   "known_limits": [
-    "楼栋高度暂无立面/剖面证据，按楼层数生成示意高度。",
-    "B2 地下底图墙线未形成可靠闭合外环，首版使用 WALL 线包围盒并标 draft。",
-    "地下各层在 DWG 中以独立图框排布，当前只为展示而按各自中心放到园区中心；尚未证明与地表楼栋上下对应。",
-    "P1 B2/B3 仅登记为局部补充来源，本次园区级外观不做静默几何合并。",
-    "5号楼楼层外形来自 P1 各层权威场景的外包络比例，并自动配准到 6-esd 的楼栋中心和占地范围；没有手动拖移。",
-    "室外摄像机只有台账身份与安防 CAD 坐标同时存在的 94 个点可点击；其余证据保留但不伪造位置。"
+    "设备编号与位置为面试演示生成，无实况视频。",
+    "地下只展示公开轮廓。"
   ]
 }

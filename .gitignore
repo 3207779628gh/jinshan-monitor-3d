@@ -58,3 +58,15 @@ building_model/research/**/__pycache__/
 *.bak_crude
 # Windows 误建的 NUL 设备名文件
 NUL
+
+# 本机运行数据、虚拟环境和个人凭据
+/.venv/
+/building_model/config/
+/building_model/downloads/
+/building_model/research/_edits/
+**/__pycache__/
+*.dpapi
+*.pyc
+.env
+.env.*
+!.env.example

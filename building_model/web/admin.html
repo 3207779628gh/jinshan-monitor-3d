@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>用户与权限 · 金山园区监控</title>
+    <style>
+      :root {
+        --bg: #050d18;
+        --panel: rgba(12, 26, 42, 0.9);
+        --border: rgba(120, 170, 220, 0.26);
+        --cyan: #6de1ff;
+        --text: #e8f4ff;
+        --muted: #8fa9c0;
+        --danger: #ff6b6b;
+        --ok: #38e3b1;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--text);
+        font: 13.5px/1.6 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 12px 20px;
+        border-bottom: 1px solid var(--border);
+        background: rgba(6, 16, 28, 0.96);
+      }
+      header h1 { margin: 0; font-size: 16px; font-weight: 650; }
+      header .spacer { flex: 1; }
+      main { display: grid; grid-template-columns: 300px 1fr; gap: 16px; padding: 16px 20px 40px; }
+      @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+      .panel {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: var(--panel);
+        padding: 14px;
+      }
+      h2 { margin: 0 0 10px; font-size: 13px; font-weight: 650; color: var(--cyan); }
+      .user-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 10px;
+        border: 1px solid transparent;
+        border-radius: 9px;
+        cursor: pointer;
+      }
+      .user-row:hover { background: rgba(109, 225, 255, 0.08); }
+      .user-row.active { border-color: var(--cyan); background: rgba(109, 225, 255, 0.12); }
+      .user-row b { font-weight: 600; }
+      .tag {
+        padding: 1px 6px;
+        border-radius: 999px;
+        font-size: 10.5px;
+        border: 1px solid var(--border);
+        color: var(--muted);
+      }
+      .tag.admin { color: #ffd47a; border-color: rgba(255, 212, 122, 0.5); }
+      .tag.off { color: var(--danger); border-color: rgba(255, 107, 107, 0.5); }
+      button, input, select {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: rgba(6, 16, 28, 0.85);
+        color: var(--text);
+        font: inherit;
+        padding: 7px 10px;
+      }
+      button { cursor: pointer; }
+      button:hover { border-color: var(--cyan); }
+      button.primary { background: var(--cyan); color: #04121f; border-color: var(--cyan); font-weight: 650; }
+      button.danger { color: var(--danger); border-color: rgba(255, 107, 107, 0.45); }
+      button:disabled { opacity: 0.5; cursor: not-allowed; }
+      .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+      .grid-b {
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+      }
+      .grid-b-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+      .grid-b-head b { font-size: 13.5px; }
+      .floors { display: flex; flex-wrap: wrap; gap: 6px; }
+      .chk {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        padding: 4px 9px;
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        cursor: pointer;
+        font-size: 12px;
+        user-select: none;
+      }
+      .chk input { padding: 0; margin: 0; accent-color: var(--cyan); }
+      .chk.on { border-color: var(--cyan); background: rgba(109, 225, 255, 0.14); }
+      .chk.empty { opacity: 0.55; }
+      .muted { color: var(--muted); font-size: 12px; }
+      .msg { min-height: 20px; color: var(--danger); font-size: 12.5px; }
+      .msg.ok { color: var(--ok); }
+      .hint {
+        margin: 10px 0 0;
+        padding: 9px 11px;
+        border-left: 2px solid rgba(255, 212, 122, 0.6);
+        background: rgba(255, 212, 122, 0.07);
+        color: #d7c49a;
+        font-size: 12px;
+      }
+      dialog {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: var(--panel);
+        color: var(--text);
+        padding: 18px;
+        min-width: 300px;
+      }
+      dialog::backdrop { background: rgba(3, 10, 18, 0.7); }
+      label.f { display: block; margin-bottom: 10px; color: var(--muted); font-size: 12px; }
+      label.f input, label.f select { width: 100%; margin-top: 4px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>用户与权限</h1>
+      <span class="muted" id="whoami"></span>
+      <span class="spacer"></span>
+      <button id="btn-new">＋ 新建用户</button>
+      <button id="btn-back">← 回监控大屏</button>
+      <button id="btn-logout">退出登录</button>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>账号</h2>
+        <div id="user-list"></div>
+      </section>
+
+      <section class="panel">
+        <h2 id="perm-title">权限</h2>
+        <div class="row" id="perm-actions"></div>
+        <div id="perm-body"></div>
+        <p class="msg" id="msg"></p>
+      </section>
+    </main>
+
+    <dialog id="dlg-reset">
+      <form method="dialog">
+        <h2 id="reset-title">设置临时密码</h2>
+        <label class="f">新密码（至少 8 位，不能全是数字）
+          <input id="reset-password" type="password" autocomplete="new-password" required />
+        </label>
+        <p id="reset-msg" class="msg" role="status"></p>
+        <div class="actions"><button type="button" id="reset-cancel">取消</button>
+          <button type="submit" class="primary">保存</button></div>
+      </form>
+    </dialog>
+    <dialog id="dlg-new">
+      <h2>新建用户</h2>
+      <label class="f">用户名（登录用，字母/数字/._-）
+        <input id="nu-username" autocomplete="off" />
+      </label>
+      <label class="f">显示名
+        <input id="nu-display" autocomplete="off" placeholder="例如：值班室-张" />
+      </label>
+      <label class="f">初始密码（至少 8 位，不能全是数字）
+        <input id="nu-password" type="password" autocomplete="new-password" />
+      </label>
+      <label class="f">角色
+        <select id="nu-role">
+          <option value="viewer">普通用户（按分配的楼层看监控）</option>
+          <option value="admin">管理员（全部权限 + 能分配权限）</option>
+        </select>
+      </label>
+      <p class="muted">建好之后在右边勾选他能看的楼层。首次登录会强制改密码。</p>
+      <p class="msg" id="nu-msg"></p>
+      <div class="row" style="justify-content: flex-end; margin: 0">
+        <button id="nu-cancel">取消</button>
+        <button id="nu-ok" class="primary">创建</button>
+      </div>
+    </dialog>
+
+    <script src="/login/forge.min.js"></script>
+    <script src="/login/local-password.js"></script>
+    <script>
+      const $ = (id) => document.getElementById(id);
+      let catalog = null;      // 可分配的权限点目录
+      let users = [];
+      let selected = null;     // 当前选中的用户名
+      let draft = new Set();   // 选中用户的权限草稿（改完点保存才落库）
+      let me = null;
+
+      const say = (t, ok) => { const m = $("msg"); m.textContent = t || ""; m.classList.toggle("ok", !!ok); };
+
+      async function api(url, options) {
+        const r = await fetch(url, Object.assign({ headers: { "Content-Type": "application/json" } }, options));
+        let data = {};
+        try { data = await r.json(); } catch (e) {}
+        if (!r.ok) throw new Error(data.error || ("HTTP " + r.status));
+        return data;
+      }
+
+      function renderUsers() {
+        const box = $("user-list");
+        box.replaceChildren();
+        users.forEach((u) => {
+          const row = document.createElement("div");
+          row.className = "user-row" + (u.username === selected ? " active" : "");
+          const isAdmin = u.role === "admin";
+          row.innerHTML =
+            `<b>${u.display}</b><span class="muted">${u.username}</span>` +
+            (isAdmin ? '<span class="tag admin">管理员</span>' : `<span class="tag">${u.scopes.length} 层</span>`) +
+            (u.disabled ? '<span class="tag off">已停用</span>' : "");
+          row.addEventListener("click", () => selectUser(u.username));
+          box.append(row);
+        });
+      }
+
+      function floorKeyList() {
+        const keys = ["OUTDOOR"];
+        catalog.buildings.forEach((b) => b.floors.forEach((f) => keys.push(f.key)));
+        catalog.underground.forEach((u) => keys.push(u.key));
+        return keys;
+      }
+
+      let draftPerms = {};
+
+      function selectUser(username) {
+        selected = username;
+        const u = users.find((x) => x.username === username);
+        draft = new Set(u ? u.scopes : []);
+        draftPerms = { ...((u && u.perms) || {}) };
+        say("");
+        renderUsers();
+        renderPerms();
+      }
+
+      // 功能权限的勾选框。和楼层 chip 长得一样，但写的是 draftPerms 不是 draft。
+      function permChip(key, label, help) {
+        const el = document.createElement("label");
+        el.className = "chip" + (draftPerms[key] ? " on" : "");
+        el.title = help;
+        const cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.checked = !!draftPerms[key];
+        cb.addEventListener("change", () => {
+          draftPerms[key] = cb.checked;
+          renderPerms();
+        });
+        el.append(cb, document.createTextNode(" " + label));
+        return el;
+      }
+
+      function chip(key, label, count, disabled) {
+        const on = draft.has(key);
+        const el = document.createElement("label");
+        el.className = "chk" + (on ? " on" : "") + (count === 0 ? " empty" : "");
+        el.title = count === 0 ? "这一层目前没有相机点位" : `${count} 个点位`;
+        const box = document.createElement("input");
+        box.type = "checkbox";
+        box.checked = on;
+        box.disabled = !!disabled;
+        box.addEventListener("change", () => {
+          if (box.checked) draft.add(key); else draft.delete(key);
+          renderPerms();
+        });
+        el.append(box, document.createTextNode(`${label}${count ? " · " + count : ""}`));
+        return el;
+      }
+
+      function renderPerms() {
+        const body = $("perm-body");
+        const actions = $("perm-actions");
+        body.replaceChildren();
+        actions.replaceChildren();
+        const u = users.find((x) => x.username === selected);
+        if (!u) {
+          $("perm-title").textContent = "权限";
+          body.innerHTML = '<p class="muted">左边选一个账号，勾选他能看哪几栋楼、哪几层。</p>';
+          return;
+        }
+        const isAdmin = u.role === "admin";
+        $("perm-title").textContent = `${u.display} 的可见范围`;
+
+        // 顶部操作
+        const mk = (text, cls, fn) => { const b = document.createElement("button"); b.textContent = text; if (cls) b.className = cls; b.addEventListener("click", fn); return b; };
+        if (!isAdmin) {
+          actions.append(
+            mk("保存权限", "primary", saveScopes),
+            mk("全选", "", () => { draft = new Set(floorKeyList()); renderPerms(); }),
+            mk("全不选", "", () => { draft = new Set(); renderPerms(); }),
+          );
+        }
+        actions.append(mk("重置密码", "", resetPassword));
+        actions.append(mk("改用户名", "", renameUser));
+        actions.append(mk(u.disabled ? "启用账号" : "停用账号", "", toggleDisabled));
+        actions.append(mk("删除账号", "danger", deleteUser));
+
+        if (isAdmin) {
+          body.innerHTML =
+            '<p class="hint">管理员默认拥有<b>全部楼栋、全部楼层</b>的权限，不需要逐层勾选；'
+            + '以后新增楼层也自动可见。<b>添加相机点位</b>等功能权限也一样，角色自带。'
+            + '要限制范围，把角色改成普通用户。</p>';
+          return;
+        }
+
+        // 功能权限（2026-09-15）。和"能看哪几层"是两回事：它管的是**能不能改**。
+        // 用户：「只让管理员才有添加相机、添加相机点位的权利，
+        //        在权限分配的时候也要加上这个功能」。
+        const fx = document.createElement("div");
+        fx.className = "grid-b";
+        fx.innerHTML = '<div class="grid-b-head"><b>功能权限</b>'
+          + '<span class="muted">能不能改数据，和上面"能看哪几层"是两回事</span></div>';
+        const fxWrap = document.createElement("div");
+        fxWrap.className = "floors";
+        fxWrap.append(permChip(
+          "add_camera", "添加相机点位",
+          "允许他在 3D 楼层里搜相机名录、把图纸上没有的点位加进场景。"
+          + "⚠ 加进来的相机他就能看画面 —— 等于在他已授权的楼层范围内自己扩点位。"));
+        fx.append(fxWrap);
+        body.append(fx);
+
+        // 室外
+        const out = document.createElement("div");
+        out.className = "grid-b";
+        out.innerHTML = '<div class="grid-b-head"><b>室外</b><span class="muted">园区总览上的室外点位</span></div>';
+        const outWrap = document.createElement("div");
+        outWrap.className = "floors";
+        outWrap.append(chip("OUTDOOR", "室外点位", catalog.outdoor.camera_count));
+        out.append(outWrap);
+        body.append(out);
+
+        // 各楼栋
+        catalog.buildings.forEach((b) => {
+          if (!b.floors.length) return;      // 3号楼没有楼层数据，不摆一个空框
+          const card = document.createElement("div");
+          card.className = "grid-b";
+          const head = document.createElement("div");
+          head.className = "grid-b-head";
+          const keys = b.floors.map((f) => f.key);
+          const allOn = keys.every((k) => draft.has(k));
+          head.innerHTML = `<b>${b.name}</b><span class="muted">${b.floors.length} 层</span>`;
+          const toggle = document.createElement("button");
+          toggle.textContent = allOn ? "取消整栋" : "整栋全选";
+          toggle.addEventListener("click", () => {
+            keys.forEach((k) => (allOn ? draft.delete(k) : draft.add(k)));
+            renderPerms();
+          });
+          head.append(toggle);
+          card.append(head);
+          const wrap = document.createElement("div");
+          wrap.className = "floors";
+          b.floors.forEach((f) => wrap.append(chip(f.key, f.label, f.camera_count, !f.available)));
+          card.append(wrap);
+          body.append(card);
+        });
+
+        // 地下
+        if (catalog.underground.length) {
+          const card = document.createElement("div");
+          card.className = "grid-b";
+          card.innerHTML = '<div class="grid-b-head"><b>地下车库</b><span class="muted">独立场景</span></div>';
+          const wrap = document.createElement("div");
+          wrap.className = "floors";
+          catalog.underground.forEach((u2) => wrap.append(chip(u2.key, u2.label, u2.camera_count)));
+          card.append(wrap);
+          body.append(card);
+        }
+
+        const tip = document.createElement("p");
+        tip.className = "muted";
+        tip.textContent = `已勾选 ${draft.size} 项（改动要点「保存权限」才生效）`;
+        body.append(tip);
+      }
+
+      async function saveScopes() {
+        try {
+          const r = await api(`/api/admin/users/${encodeURIComponent(selected)}`, {
+            method: "PATCH",
+            body: JSON.stringify({ scopes: [...draft], perms: draftPerms }),
+          });
+          users = users.map((u) => (u.username === selected ? r.user : u));
+          const extra = r.user.perms && r.user.perms.add_camera ? "，可添加相机点位" : "";
+          say(`已保存：${r.user.display} 现在可见 ${r.user.scopes.length} 层${extra}`, true);
+          renderUsers();
+        } catch (err) { say(err.message); }
+      }
+
+      function resetPassword() {
+        $("reset-title").textContent = "为 " + selected + " 设置临时密码";
+        $("reset-password").value = "";
+        $("reset-msg").textContent = "";
+        $("dlg-reset").showModal();
+      }
+      $("reset-cancel").onclick = () => $("dlg-reset").close();
+      $("dlg-reset").querySelector("form").onsubmit = async (event) => {
+        event.preventDefault();
+        try {
+          const password_enc = await encryptLocalPassword($("reset-password").value);
+          await api('/api/admin/users/' + encodeURIComponent(selected), {
+            method: "PATCH", body: JSON.stringify({password_enc}),
+          });
+          $("reset-password").value = "";
+          $("dlg-reset").close();
+          say("已设置临时密码，首次登录时需要修改", true);
+          await reload();
+        } catch (err) { $("reset-msg").textContent = err.message; }
+      };
+
+      async function renameUser() {
+        const name = prompt("新的登录用户名", selected);
+        if (!name || name.trim() === selected) return;
+        try {
+          const result = await api('/api/admin/users/' + encodeURIComponent(selected), {
+            method: "PATCH", body: JSON.stringify({username: name.trim()}),
+          });
+          selected = result.user.username;
+          await reload();
+        } catch (err) { say(err.message); }
+      }
+
+      async function toggleDisabled() {
+        const u = users.find((x) => x.username === selected);
+        try {
+          await api(`/api/admin/users/${encodeURIComponent(selected)}`, {
+            method: "PATCH", body: JSON.stringify({ disabled: !u.disabled }),
+          });
+          say(u.disabled ? "账号已启用" : "账号已停用，他当前的会话立刻失效", true);
+          await reload();
+        } catch (err) { say(err.message); }
+      }
+
+      async function deleteUser() {
+        if (!confirm(`确定删除账号 ${selected}？此人将无法再登录。`)) return;
+        try {
+          await api(`/api/admin/users/${encodeURIComponent(selected)}`, { method: "DELETE" });
+          selected = null;
+          await reload();
+          say("已删除", true);
+        } catch (err) { say(err.message); }
+      }
+
+      async function reload() {
+        const data = await api("/api/admin/users");
+        users = data.users;
+        if (!users.some((u) => u.username === selected)) selected = users[0]?.username ?? null;
+        const u = users.find((x) => x.username === selected);
+        draft = new Set(u ? u.scopes : []);
+        renderUsers();
+        renderPerms();
+      }
+
+      // 新建用户
+      $("btn-new").addEventListener("click", () => { $("nu-msg").textContent = ""; $("dlg-new").showModal(); });
+      $("nu-cancel").addEventListener("click", () => $("dlg-new").close());
+      $("nu-ok").addEventListener("click", async () => {
+        const body = {
+          username: $("nu-username").value.trim(),
+          display: $("nu-display").value.trim(),
+          role: $("nu-role").value,
+          scopes: [],
+        };
+        try {
+          body.password_enc = await encryptLocalPassword($("nu-password").value);
+          await api("/api/admin/users", { method: "POST", body: JSON.stringify(body) });
+          $("dlg-new").close();
+          selected = body.username;
+          await reload();
+          say(`已创建 ${body.username}，现在给他勾选可见楼层`, true);
+          ["nu-username", "nu-display", "nu-password"].forEach((id) => ($(id).value = ""));
+        } catch (err) { $("nu-msg").textContent = err.message; }
+      });
+
+      $("btn-back").addEventListener("click", () => location.assign("/"));
+      $("btn-logout").addEventListener("click", async () => {
+        await fetch("/api/auth/logout", { method: "POST" });
+        location.assign("/login");
+      });
+
+      (async function boot() {
+        try {
+          me = await api("/api/auth/session");
+          $("whoami").textContent = `当前：${me.display}（管理员）`;
+          catalog = await api("/api/admin/scopes");
+          await reload();
+        } catch (err) {
+          document.body.innerHTML =
+            `<p style="padding:24px">打不开用户管理：${err.message}。`
+            + `<a href="/login" style="color:#6de1ff">去登录</a></p>`;
+        }
+      })();
+    </script>
+  </body>
+</html>

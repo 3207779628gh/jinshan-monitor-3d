@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>客户端插件下载 · 金山园区监控可视化</title>
+    <style>
+      /* 和登录页同一套配色，同样刻意不引 design_tokens.json：
+         这一页是**别人打不开画面时才会来**的地方，依赖越少越好。 */
+      :root {
+        --bg: #050d18;
+        --panel: rgba(12, 26, 42, 0.92);
+        --border: rgba(120, 170, 220, 0.28);
+        --cyan: #6de1ff;
+        --text: #e8f4ff;
+        --muted: #8fa9c0;
+        --amber: #ffd166;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: 32px 16px 56px;
+        background:
+          radial-gradient(1200px 600px at 20% -10%, rgba(28, 84, 122, 0.5), transparent 60%),
+          radial-gradient(900px 500px at 100% 100%, rgba(20, 60, 96, 0.45), transparent 55%),
+          var(--bg);
+        color: var(--text);
+        font: 14px/1.7 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+      }
+      .wrap { width: min(760px, 100%); margin: 0 auto; }
+      h1 { margin: 0 0 6px; font-size: 20px; font-weight: 600; }
+      .sub { margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+      .card {
+        margin-bottom: 18px;
+        padding: 20px 22px;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        background: var(--panel);
+      }
+      .card h2 { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+      .why { border-left: 3px solid var(--amber); }
+      .why h2 { color: var(--amber); }
+      .why code {
+        padding: 1px 5px;
+        border-radius: 4px;
+        background: rgba(255, 209, 102, 0.12);
+        color: var(--amber);
+        font-size: 12.5px;
+      }
+      ol, ul { margin: 8px 0 0; padding-left: 20px; }
+      li { margin-bottom: 5px; }
+      .file {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 13px 0;
+        border-top: 1px solid rgba(120, 170, 220, 0.14);
+      }
+      .file:first-of-type { border-top: 0; }
+      .file .meta { flex: 1 1 auto; min-width: 0; }
+      .file .nm {
+        overflow: hidden;
+        font-size: 13.5px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .file .sz { color: var(--muted); font-size: 12px; }
+      .dl {
+        flex: 0 0 auto;
+        padding: 7px 16px;
+        border: 1px solid var(--cyan);
+        border-radius: 8px;
+        color: var(--cyan);
+        font-size: 13px;
+        text-decoration: none;
+      }
+      .dl:hover { background: rgba(109, 225, 255, 0.12); }
+      .empty { color: var(--muted); font-size: 13px; }
+      .back { display: inline-block; margin-top: 8px; color: var(--cyan); font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>客户端插件下载</h1>
+      <p class="sub">本机面试版浏览园区和示例监控点无需安装插件。</p>
+      <section class="card">
+        <h2>本机提供的安装包</h2>
+        <div id="list"><p class="empty">读取中…</p></div>
+      </section>
+      <a class="back" href="/">← 返回园区 3D</a>
+    </div>
+
+    <script>
+      const fmtSize = (n) => {
+        if (n >= 1024 * 1024 * 1024) return (n / 1024 / 1024 / 1024).toFixed(2) + " GB";
+        if (n >= 1024 * 1024) return (n / 1024 / 1024).toFixed(1) + " MB";
+        return Math.max(1, Math.round(n / 1024)) + " KB";
+      };
+      (async () => {
+        const box = document.querySelector("#list");
+        try {
+          const r = await fetch("/api/downloads", { cache: "no-store" });
+          if (r.status === 401) { location.assign("/login?next=/downloads"); return; }
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          const { files } = await r.json();
+          if (!files || !files.length) {
+            box.textContent = "当前没有安装包。";
+            return;
+          }
+          box.replaceChildren(...files.map((f) => {
+            const row = document.createElement("div");
+            row.className = "file";
+            const meta = document.createElement("div");
+            meta.className = "meta";
+            const nm = document.createElement("div");
+            nm.className = "nm";
+            nm.textContent = f.name;
+            const sz = document.createElement("div");
+            sz.className = "sz";
+            sz.textContent = fmtSize(f.size);
+            meta.append(nm, sz);
+            const a = document.createElement("a");
+            a.className = "dl";
+            a.href = "/downloads/" + encodeURIComponent(f.name);
+            a.textContent = "下载";
+            row.append(meta, a);
+            return row;
+          }));
+        } catch (e) {
+          box.innerHTML = '<p class="empty">读取失败：' + (e.message || e) + "</p>";
+        }
+      })();
+    </script>
+  </body>
+</html>

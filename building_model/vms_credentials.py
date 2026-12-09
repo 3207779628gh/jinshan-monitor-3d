@@ -37,6 +37,11 @@ def get_viid_credentials():
         capture_output=True,
         text=True,
         encoding='utf-8',
+        # PowerShell 的**报错**是按系统 ANSI 码页输出的(中文 Windows 上是 GBK),
+        # 拿 utf-8 去解会在 subprocess 的读取线程里抛 UnicodeDecodeError ——
+        # 那是后台线程, 异常打成一段 traceback 但拦不住, 于是真正的原因
+        # (保险库里没有这条凭据)被淹在噪音里。2026-09-19 在服务器上实测到。
+        errors='replace',
         timeout=10,
     )
     if result.returncode or '\0' not in result.stdout:

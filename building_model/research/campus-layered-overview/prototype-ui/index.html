@@ -9,14 +9,27 @@
     <script type="importmap">
       {
         "imports": {
-          "three": "../../4f-authority-rebuild/viewer/vendor/three.module.js"
+          "three": "../../_vendor/three.module.js"
         }
       }
     </script>
   </head>
   <body>
     <main id="app" class="app-shell" data-space="surface">
-      <canvas id="campus-canvas" aria-label="园区分层三维场景"></canvas>
+      <!-- canvas 外套一层 stage：看板展开时由 stage 的 right 收窄，canvas 始终
+           填满 stage。宽度的取值/吸附/持久化都在 JS 里算（见 applyDockGeometry），
+           这里的 CSS 只提供 closed 态的默认值。 -->
+      <div id="canvas-stage" class="canvas-stage">
+        <canvas id="campus-canvas" aria-label="园区分层三维场景"></canvas>
+        <!-- 房间名改成屏幕空间 DOM 标签：3D Sprite 做不了逐帧碰撞剔除，
+             而房间名互相遮挡正是要解决的问题。见 app.js updateRoomLabels()。 -->
+        <div id="floor-labels" class="floor-labels" aria-hidden="true"></div>
+        <!-- 方位标注（2026-09-14 重做）。四个字是**屏幕空间 DOM**，不是 3D 物体：
+             世界坐标里没有地方放它们——楼板外面是虚空（贴上去就是"漂浮在建筑之上"），
+             楼板里面是墙（贴上去就是"出现在墙内"）。样式有四种，点左下角罗盘循环切换，
+             见 app.js updateOrientMarks()。 -->
+        <div id="orient-marks" class="orient-marks" aria-hidden="true"></div>
+      </div>
 
       <header class="topbar glass-panel">
         <div>
@@ -29,36 +42,435 @@
             <button type="button" data-space-mode="surface" aria-pressed="true">地上园区</button>
             <button type="button" data-space-mode="underground" aria-pressed="false">地下车库</button>
           </div>
-          <span id="scene-summary">5 栋 · 94/101 室外点位</span>
+          <span id="scene-summary">正在载入园区…</span>
+          <!-- 车位搜索：只在地下模式出现。安保接到的诉求通常是"XX 车位那边出事了"，
+               手上只有一个车位号；这里把车位号直接翻成"该去看哪几路监控"。 -->
+          <div id="stall-search" class="stall-search" hidden>
+            <input id="stall-q" type="search" placeholder="车位号，如 F085 / H142"
+                   autocomplete="off" spellcheck="false" />
+            <div id="stall-hits" class="stall-hits" hidden></div>
+          </div>
+          <!-- 显式导航模式：旋转与平移互斥（AGENTS/CLAUDE §6.7）。右键平移一直可用，
+               这里解决的是"只会左键拖、以为不能平移"的问题。 -->
+          <div class="space-switcher" role="group" aria-label="导航模式切换">
+            <button type="button" data-nav-mode="orbit" aria-pressed="true" title="左键拖动＝旋转 (R)">旋转</button>
+            <button type="button" data-nav-mode="pan" aria-pressed="false" title="左键拖动＝平移 (R)">平移</button>
+          </div>
+          <!-- 2026-09-07 用户："点位就选择中固定下来不用再有选项了"。
+               档位机制保留在 app.js（applyCameraMarkerSize），只是不再给下拉，
+               默认恒为"中"(30px)。要改大小改那一个常量即可。 -->
           <button id="reset-view" type="button">复位视角</button>
         </div>
       </header>
 
-      <aside id="detail-panel" class="detail-panel glass-panel" aria-live="polite">
-        <div class="detail-kicker">当前对象</div>
-        <h2 id="detail-title">园区总览</h2>
-        <p id="detail-description">
-          默认接近平面图俯视。点击楼栋聚焦，其他楼栋淡化；悬停 1 号楼查看五层炸开。
-        </p>
-        <div id="floor-actions" class="floor-actions" hidden></div>
-        <button id="clear-focus" class="secondary-action" type="button" hidden>
-          返回园区
-        </button>
+      <!-- 左侧边栏（2026-09-07 重做）
+           ------------------------------------------------------------------
+           用户："这个卡片也全部删除；返回园区和标注编辑放到左侧边栏；
+                 管理员用户和退出那里也是"。
+
+           原来右下角那张浮动卡片压在 3D 上，越到楼层态越挡事。现在把
+           **导航与操作**全部收进左侧一条边栏，画布中间彻底让出来。
+
+           ★ 楼层按钮（1F/2F/…）跟着搬过来、**没有删** —— 用户说的"卡片全删"
+             指的是那张浮动卡片本身，楼层导航是这个系统的主路径，删了就进不去层。
+           边栏可以整条收起（⟨），收起后只剩 30px，3D 全屏。 -->
+      <aside id="side-rail" class="side-rail glass-panel" aria-label="导航与操作">
+        <div class="sr-head">
+          <h2 id="detail-title">园区总览</h2>
+          <button id="sr-collapse" class="sr-collapse" type="button"
+                  aria-expanded="true" title="收起左侧栏">⟨</button>
+        </div>
+        <!-- 拖宽手柄（2026-09-15 用户：「目前左侧栏很窄，很难操作和看，
+             最好可以手动调节」）。宽度记在 localStorage，换页面也还在。 -->
+        <div id="sr-resize" class="sr-resize" role="separator" aria-orientation="vertical"
+             title="拖动调整侧栏宽度（双击恢复默认）"></div>
+        <div id="sr-body" class="sr-body">
+          <div id="floor-actions" class="floor-actions" hidden></div>
+          <button id="clear-focus" class="secondary-action" type="button" hidden>
+            返回园区
+          </button>
+
+        <!-- 编辑入口：两件事**并列**，不再嵌在一个「标注编辑」里
+             （2026-09-15 用户：「把添加，删除点位和标注编辑房间名这两个功能
+             并列放在侧边栏」）。两者共用同一个编辑会话（同一份 _edits、同一套
+             保存/撤销/历史），只是面板上露出哪几块不同 —— 见 fe-panel 的
+             data-mode，以及 floor-edit.js 的 state.panelMode。 -->
+        <div id="floor-edit" class="floor-edit" hidden>
+          <div class="fe-entries">
+            <button id="fe-mode-camera" class="secondary-action fe-entry" type="button">
+              📍 相机点位
+            </button>
+            <button id="fe-mode-label" class="secondary-action fe-entry" type="button">
+              ✎ 房间名标注
+            </button>
+            <!-- 版本控制从编辑面板里独立出来，和上面两个并列（2026-09-20 用户要求）。
+                 以前它折在面板底部的 <details> 里，要先进「相机点位」或「房间名标注」
+                 才看得见 —— 可"我想看看历史版本"和"我要改点位"根本是两件事。 -->
+            <button id="fe-mode-history" class="secondary-action fe-entry" type="button">
+              🕘 历史版本
+            </button>
+          </div>
+          <button id="fe-toggle" class="secondary-action" type="button" hidden>✎ 标注编辑</button>
+          <div id="fe-panel" class="fe-panel" hidden>
+            <p class="fe-hint fe-hint-camera">
+              <b>搜一台相机</b> → <b>在楼板上点一下</b> 就放到那儿<br />
+              <b>点已有点位</b> 选中它：可校准位置 / 朝向 / 删除<br />
+              <kbd>Ctrl+Z</kbd> 撤销　<kbd>Ctrl+S</kbd> 保存　<kbd>Esc</kbd> 退出
+            </p>
+            <p class="fe-hint fe-hint-label">
+              <b>点房间名</b> 选中它：可改名 / 改颜色 / 删除；<b>拖它</b>＝挪位置<br />
+              <b>点空白楼板</b> 新增一条房间名<br />
+              <kbd>Ctrl+Z</kbd> 撤销　<kbd>Ctrl+S</kbd> 保存　<kbd>Esc</kbd> 退出
+            </p>
+
+            <!-- 添加相机点位（2026-09-15）。用户：「让用户输入一些关于相机的
+                 一些信息之后就可以将这个监控点位添加到咱们的 3d 场景中」。
+                 以前图纸上没画到的相机，要进场景只能重跑整条 CAD 管线。
+                 ★ 不让人手敲 20 位国标码 —— 搜业主监控表 + 平台台账合成的名录，
+                   搜到了点一下楼板就放上去。写 _edits/<scope>.json 的 cameras.added。 -->
+            <details id="fe-add" class="fe-add">
+              <summary>＋ 添加相机点位 <span id="fe-add-count" class="fe-add-count"></span></summary>
+              <p class="fe-note">
+                搜<b>位置编号</b>（4F-BQ-16）、<b>房间名</b>（茶水间）或<b>国标码</b>都行。
+                选中一台后，<b>在楼板上点一下</b>就放到那儿。
+              </p>
+              <input id="fe-add-q" class="fe-add-q" type="search" autocomplete="off"
+                     placeholder="搜相机…留空＝列出本层还没加的" />
+              <!-- 不用 .fe-row：室外校准态有一条
+                   `[data-floor-edit-scope="outdoor"] .fe-row { display:none }`
+                   会把它连带藏掉，而室外也能加点位。 -->
+              <div class="fe-add-row">
+                <label title="默认只列本层的候选；勾上后搜全部你有权限的楼层">
+                  <input type="checkbox" id="fe-add-all" /> 搜全部楼层
+                </label>
+              </div>
+              <div id="fe-add-list" class="fe-add-list">展开后自动加载…</div>
+              <p class="fe-note" id="fe-add-note"></p>
+
+              <!-- 手动输入国标码（2026-09-15）。用户：「还是没有实现只需要国标码
+                   等手动输入的信息来达成添加相机」。
+                   ★ 名录是**构建期产物**，平台上新装的相机它不知道 —— 必须留一条
+                     不依赖名录的路，否则"平台里刚加的相机"永远加不进 3D。 -->
+              <details id="fe-manual" class="fe-manual">
+                <summary>名录里没有？手动输入国标码</summary>
+                <p class="fe-note">
+                  填 <b>20 位国标码</b>。会先去平台核一次「这个码能不能出画面」，
+                  再让你放到楼板上 —— 名录查不到不代表不能用，平台新装的相机
+                  名录里还没有。
+                </p>
+                <input id="fe-manual-gb" class="fe-add-q" type="text" inputmode="numeric"
+                       autocomplete="off" maxlength="20"
+                       placeholder="请输入 20 位设备编号" />
+                <input id="fe-manual-name" class="fe-add-q" type="text" autocomplete="off"
+                       maxlength="60" placeholder="名称（可选，如 1栋4层茶水间）" />
+                <div id="fe-manual-state" class="fe-manual-state"></div>
+                <div class="fe-actions">
+                  <button id="fe-manual-check" class="secondary-action" type="button">
+                    核验并选中
+                  </button>
+                </div>
+              </details>
+            </details>
+
+            <!-- 本层已加的点位（2026-09-15 用户：「能添加相机就要有对应的删除的功能」）。
+                 原来删除只能"在 3D 里点中那个点位再删"，加完却看不到自己加过什么 ——
+                 添加和删除不对称。这里把本层加过的列出来，每条自带删除。 -->
+            <div id="fe-mine" class="fe-mine" hidden>
+              <div class="fe-mine-head">本层已加的点位 <span id="fe-mine-count"></span></div>
+              <div id="fe-mine-list" class="fe-mine-list"></div>
+            </div>
+
+            <!-- 点位校准（2026-09-06）。图纸画的是设计位，现场施工挪过是常态；
+                 这里让运维自己把点位拖到实际安装位置、并改朝向。
+                 写的是 _edits/<scope>.json 的 cameras.moved，产物一个字节不动。 -->
+            <div id="fe-cam" class="fe-cam" hidden>
+              <div class="fe-cam-head">
+                选中点位 <b id="fe-cam-name">—</b>
+                <button id="fe-cam-clear" class="fe-cam-x" type="button"
+                        title="取消选中">×</button>
+              </div>
+              <div id="fe-cam-state" class="fe-note"></div>
+              <div class="fe-actions">
+                <button id="fe-cam-move" class="secondary-action" type="button">◎ 挪动位置</button>
+              </div>
+              <div class="fe-row fe-cam-turn">
+                <span>朝向</span>
+                <button type="button" data-cam-turn="-15" title="逆时针 15°">↺</button>
+                <input id="fe-cam-deg" type="number" step="1" min="0" max="359"
+                       aria-label="朝向角度（度）" />
+                <button type="button" data-cam-turn="15" title="顺时针 15°">↻</button>
+              </div>
+              <button id="fe-cam-reset" class="secondary-action" type="button">
+                ⟲ 复位到图纸位置
+              </button>
+              <!-- 只对**人工加的**点位显示：图纸提取的点位不能在这里删
+                   （那是产物内容，删它得走「选墙删除」那种明确的删除语义，
+                   而且删了会和下次重跑的产物打架）。 -->
+              <button id="fe-cam-delete" class="secondary-action fe-danger" type="button" hidden>
+                🗑 删除这个点位
+              </button>
+            </div>
+            <!-- ★ 墙线的增删**不在这个面板里**（2026-09-15 用户：「标注编辑去掉
+                 对于墙线的修改」）。原来这里有「选墙删除」和「画墙」两块，撤掉理由：
+                   · 这个面板的语义是**标注**（房间名 / 标记区 / 点位校准），
+                     墙线是几何，改它属于核查页那个正式入口
+                     （/research/wall-extraction-review/，2D 正射、对着源图描）；
+                   · 在 3D 透视里点墙本来就难对准，误删一条墙是不可复现的损失
+                     （地下 B2 有 818 条手描墙、8号楼屋顶 31 条）。
+                 **数据一个字节不动**：`_edits/<scope>.json` 里已有的 walls.added /
+                 walls.removed 照常生效、照常渲染，只是这个页面不再提供增删入口。 -->
+
+            <!-- 人工标记区（2026-09-08）。用户："我要标注好地下车库电梯厅、
+                 楼栋的位置，让你通过某种手法高亮显示出来，但是现在我没有工具来标注"。
+                 落库进 _edits/<scope>.json 的 marks.added，产物一个字节不动。 -->
+            <div class="fe-row">
+              <label><input type="checkbox" id="fe-mark-draw" /> <b>圈标记区</b></label>
+            </div>
+            <p class="fe-note" id="fe-mark-hint"></p>
+            <p class="fe-note">
+              点两下圈一块矩形（第一个角 → 对角），然后填名字。场景里画成
+              <b>贴地的白色线框</b>，不挡底下的墙和点位。<br />
+              这个开关开着时<b>点中已有标记＝选中它</b>，可改名或按 <kbd>Delete</kbd> 删除。
+            </p>
+            <div id="fe-mark" class="fe-cam" hidden>
+              <div class="fe-cam-head">
+                选中标记 <b id="fe-mark-name">—</b>
+                <button id="fe-mark-clear" class="fe-cam-x" type="button"
+                        title="取消选中">×</button>
+              </div>
+              <div id="fe-mark-state" class="fe-note"></div>
+              <div class="fe-actions">
+                <button id="fe-mark-rename" class="secondary-action" type="button">✎ 改名</button>
+                <button id="fe-mark-delete" class="secondary-action fe-danger"
+                        type="button">🗑 删除这块</button>
+              </div>
+            </div>
+
+            <!-- 选中的房间名（2026-09-13，用户："给编辑功能加一个编辑房间名称
+                 标签颜色的功能"）。以前点房间名是直接弹改名框，没有"选中"这个态，
+                 也就没地方挂颜色。现在和「选中标记」同一套：先选中，再改名 /
+                 改颜色 / 删除。颜色存 labels.edited[key].color（手工新增的存自己
+                 那条 added[].color），是**桶内新字段**，不是新桶，所以不牵动
+                 emptyEdits/normalizeEdits/isEmptyEdits/mergeEdits 那五处。 -->
+            <div id="fe-lab" class="fe-cam" hidden>
+              <div class="fe-cam-head">
+                选中房间名 <b id="fe-lab-name">—</b>
+                <button id="fe-lab-clear" class="fe-cam-x" type="button"
+                        title="取消选中">×</button>
+              </div>
+              <div id="fe-lab-state" class="fe-note"></div>
+              <div class="fe-row fe-lab-colors" id="fe-lab-colors"></div>
+              <div class="fe-actions">
+                <button id="fe-lab-rename" class="secondary-action" type="button">✎ 改名</button>
+                <button id="fe-lab-delete" class="secondary-action fe-danger"
+                        type="button">🗑 删除这条</button>
+              </div>
+            </div>
+
+            <div id="fe-status" class="fe-status"></div>
+            <!-- 保存备注（2026-09-07）：历史列表里靠它认出"哪一版是我要的"。
+                 只有时间戳和条数的话，十几个版本长得一模一样。 -->
+            <input id="fe-note-input" class="fe-note-input" type="text" maxlength="80"
+                   placeholder="给这一版写句话（可选，会显示在历史里）" />
+            <div class="fe-actions">
+              <button id="fe-save" class="secondary-action" type="button">保存修正</button>
+              <button id="fe-undo" class="secondary-action" type="button"
+                      title="退一步。只在还没保存的这一批里退，保存过的东西翻不出来">撤销一步</button>
+              <button id="fe-revert" class="secondary-action fe-danger" type="button"
+                      title="丢掉还没保存的改动，回到上次「保存修正」之后的样子。不写文件，已保存的内容毁不掉。想退回更早的版本用下面的「历史版本」">撤销全部</button>
+            </div>
+            <p class="fe-note" id="fe-scope"></p>
+
+            <!-- 版本控制：每次保存/撤销前服务端都会把当前版本归档（留 20 份），
+                 这里把它列出来，点一下就能回到任意一版。
+                 还原本身也会先归档当前版本，所以点错了还能再回来。
+                 ★ 2026-09-20 起它是**独立的一个模式**（data-mode="history"），
+                   不再是折叠块 —— 进了这个模式整块面板就是它，不用再点一次展开。 -->
+            <section id="fe-history" class="fe-history">
+              <p class="fe-hint fe-hint-history">
+                每次<b>保存</b>或<b>还原</b>前，系统都会自动把当前版本归档。
+                点「还原到这一版」回到任意一版；还原本身也会先归档，所以点错了能再回来。
+              </p>
+              <div class="fe-history-head">历史版本 <span id="fe-history-count"></span></div>
+              <div id="fe-history-list" class="fe-history-list">读取中…</div>
+            </section>
+          </div>
+        </div>
+
+
+          <!-- 播放插件下载。常驻一个入口，而不是只在取流失败时才冒出来 ——
+               回放要靠**观看者本机**的原生播放器解码，新同事第一次用这台电脑
+               打开系统时必然缺它，报的却是看不懂的 `[55030]: 解码错误`。 -->
+          <a class="sr-link" href="/downloads" target="_blank" rel="noopener"
+             title="回放画面出不来（[55030] 解码错误）时，在自己电脑上装这个">
+            ⤓ 播放插件下载
+          </a>
+
+          <!-- 登录态：谁在用、管理员入口、退出。2026-09-07 从顶栏移到这里。 -->
+          <div id="session-bar" class="session-bar" hidden>
+            <span id="session-user" class="session-user"></span>
+            <button id="session-admin" type="button" hidden title="用户与权限管理">用户</button>
+            <button id="session-logout" type="button" title="退出登录">退出</button>
+          </div>
+        </div>
       </aside>
 
-      <section class="legend glass-panel" aria-label="图例">
-        <div><i class="swatch surface"></i>地表楼栋</div>
-        <div><i class="swatch camera"></i>已核室外相机</div>
-        <div><i class="swatch underground"></i>地下层</div>
-        <div><i class="swatch draft"></i>待复核几何</div>
+      <!-- 监控看板：统一走 imosPlayer 原生播放器取流（打开即播当天当前时刻 = 实时画面，
+           时间轴可回看历史）。原生窗按普通 DOM 节点的位置"挖孔"叠在浏览器上层，既不裁剪
+           也不认 z-index/transform，所以看板必须是画布右侧一块真实尺寸的普通 DOM 区域，
+           不能浮在 WebGL canvas 上。画布同时收窄，canvas 仍然只有 1 个。
+           2026-09-03 起不再区分"实时 / 回放"两档（go2rtc 实时链路代码保留但 UI 不上入口）。 -->
+      <section id="monitor-board" class="monitor-board" hidden aria-label="监控看板">
+        <!-- 拖动改宽：原生窗按锚点几何定位，只在松手时提交一次几何变化并重建窗格，
+             否则播放窗会在中间态追不上锚点。 -->
+        <div id="mb-resize" class="mb-resize" role="separator" aria-orientation="vertical"
+             aria-label="拖动调整看板宽度" title="拖动调整宽度 · 双击复位"></div>
+
+        <!-- 收纳边条：看板收起后只留 56px。此处刻意不放迷你画面——
+             收纳的意义就是退掉浏览器端解码，服务端温流由 /api/live/keep 维持。 -->
+        <aside id="mb-rail" class="mb-rail" hidden aria-label="监控通道收纳条">
+          <button id="mb-expand" class="mb-rail-toggle" type="button"
+                  title="展开监控看板 (B)" aria-label="展开监控看板">◀</button>
+          <div class="mb-rail-word" aria-hidden="true">看<br />板</div>
+          <div id="mb-rail-badge" class="mb-rail-badge" title="当前模式"></div>
+          <div id="mb-rail-chips" class="mb-rail-chips"></div>
+          <div id="mb-rail-empty" class="mb-rail-empty">点位<br />接入<br />这里</div>
+        </aside>
+
+        <div id="mb-body" class="mb-body">
+          <header class="mb-head">
+            <div class="mb-headline">
+              <strong>监控看板</strong>
+              <span id="mb-summary">通道 0/4</span>
+            </div>
+            <!-- 2026-09-03：不再提供"实时 / 回放"切换，看板统一走 imosPlayer 取流。 -->
+            <div class="mb-dock-actions">
+              <button id="mb-theater" type="button" title="剧场模式 · 双击画面同样可进 (T)" aria-label="剧场模式">⛶</button>
+              <!-- 2026-09-07：原来只有一个 ▶ 箭头，用户根本没发现看板能收起来。
+                   给它文字，并且做成整条里最显眼的那个动作。 -->
+              <button id="mb-collapse" class="mb-collapse" type="button"
+                      title="收起看板，只留右侧细边条 (B)" aria-label="收起看板">▶ 收起</button>
+              <button id="mb-close" type="button" title="关闭看板并释放全部占用" aria-label="关闭看板">×</button>
+            </div>
+          </header>
+
+          <div class="mb-toolbar">
+            <span class="mb-tb-label">分屏</span>
+            <!-- 2026-09-06：分屏从 1/4 扩到 1/4/9/16/24（用户要求回放支持 16、24 路）。
+                 上限由 serve_live 的 REPLAY_MAX_SLOTS 给（默认 24），前端不得自定义更宽。
+                 高分屏是串行建窗，最后一格要排队几十秒，格子上会显示排队进度。 -->
+            <div class="mb-splits" role="group" aria-label="分屏数">
+              <button type="button" data-split="1">1</button>
+              <button type="button" data-split="4" class="active">4</button>
+              <button type="button" data-split="9">9</button>
+              <button type="button" data-split="16">16</button>
+              <button type="button" data-split="24">24</button>
+            </div>
+            <span class="mb-tb-gap"></span>
+            <button id="mb-clear" type="button" title="清空所有通道">✕ 清空</button>
+          </div>
+
+          <div id="mb-grid" class="mb-grid"></div>
+
+        <section id="mb-playback" class="mb-playback" aria-label="画面时间轴控制">
+          <div class="mb-pb-row">
+            <div class="mb-datebox">
+              <button id="mb-prev-day" type="button" title="前一天">‹</button>
+              <input id="mb-date" type="date" aria-label="日期" />
+              <button id="mb-next-day" type="button" title="后一天">›</button>
+            </div>
+            <div class="mb-transport">
+              <button id="mb-back10" type="button" title="后退 10 秒">⟲10s</button>
+              <button id="mb-play" type="button" class="mb-play" title="播放 / 暂停">▶</button>
+              <button id="mb-stop" type="button" title="停止">■</button>
+              <button id="mb-fwd10" type="button" title="前进 10 秒">10s⟳</button>
+            </div>
+            <span id="mb-clock" class="mb-clock">00:00:00</span>
+            <!-- 各路可以停在不同时刻（2026-09-07 用户要求），这个按钮把它们拉回同一时刻。 -->
+            <button id="mb-align" type="button" class="mb-align"
+                    title="把所有通道对齐到主时刻（上方红线）">⇊ 全部对齐</button>
+            <label class="mb-speed">倍速
+              <select id="mb-speed" aria-label="倍速">
+                <option value="0.5">0.5×</option>
+                <option value="1" selected>1×</option>
+                <option value="2">2×</option>
+                <option value="4">4×</option>
+                <option value="8">8×</option>
+                <option value="16">16×</option>
+              </select>
+            </label>
+          </div>
+
+          <!-- 时间轴：**每路各有各的时刻**（2026-09-07 用户要求"不是一根红线同时
+               只能看一个时刻"）。两种拖法分工明确：
+                 · 拖某一行的轨道 → 只动那一路
+                 · 拖顶部标尺     → 所有路一起动（原来的同步手势收敛到这里）
+               原先盖在通道行上方的 #mb-hit 已删除 —— 它吃掉了所有指针事件，
+               有它在就不可能做出"只动一路"。 -->
+          <div class="mb-timeline">
+            <div id="mb-ruler" class="mb-ruler" title="拖动标尺：所有通道一起定位"></div>
+            <div id="mb-track-area" class="mb-track-area">
+              <div id="mb-channels" class="mb-channels"></div>
+              <div id="mb-playhead" class="mb-playhead"><i></i></div>
+            </div>
+            <div class="mb-legend">
+              <span><i class="mb-bar-on"></i>有录像</span>
+              <span><i class="mb-bar-off"></i>无录像</span>
+              <span><i class="mb-bar-head"></i>该路游标</span>
+              <span id="mb-legend-note">拖单行只动那一路，拖标尺全部同步；游标为本地推算，非播放器回读</span>
+            </div>
+          </div>
+        </section>
+
+          <p id="mb-note" class="mb-note"></p>
+        </div>
       </section>
 
+      <!-- 方位罗盘（2026-09-06，用户要求"标出东南西北，图标尽量小一点"）。
+           北的来源是**图纸实证**，不是猜的：室外总图（6-esd 停车平面 / 2-secu 安防平面）
+           各有一个 `windrose` 风玫瑰块，插入旋转角 0、块内 "N" 字朝 +Y，
+           所以 CAD +Y = 正北。场景映射 scene_z = -(CAD_Y - cy)，于是 **北 = 场景 -Z**。
+           指针每帧按当前相机把北向投影到屏幕，视角一转它就跟着转。 -->
+      <div id="compass" class="compass" role="img"
+           aria-label="方位罗盘：指针指向正北" title="正北（依据总图风玫瑰块，CAD +Y）">
+        <svg viewBox="0 0 44 44" aria-hidden="true">
+          <circle class="cp-ring" cx="22" cy="22" r="16" />
+          <g id="cp-rose">
+            <path class="cp-n" d="M22 5 L26.6 21 L22 18.4 L17.4 21 Z" />
+            <path class="cp-s" d="M22 39 L17.4 23 L22 25.6 L26.6 23 Z" />
+            <text class="cp-l cp-l-n" x="22" y="4.8">北</text>
+            <text class="cp-l" x="40.6" y="24.8">东</text>
+            <text class="cp-l" x="22" y="43.8">南</text>
+            <text class="cp-l" x="3.4" y="24.8">西</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- 图例已删（2026-09-07 用户要求）：颜色语义在悬停卡片和边栏里都能看到，
+           常驻一块图例只是又一个压住 3D 的卡片。 -->
+
       <section class="interaction-hint glass-panel">
-        <span>左键旋转</span>
+        <span id="hint-drag">左键旋转</span>
         <span>右键平移</span>
         <span>滚轮缩放</span>
-        <span>点击空白复位</span>
+        <span class="hint-key">R 切换旋转/平移</span>
+        <span>单击点位接入</span>
+        <span>双击点位单画面</span>
+        <span class="hint-key">B 收纳看板</span>
+        <span class="hint-key">1–9 选格</span>
+        <span class="hint-key">空格 播放</span>
+        <span class="hint-key">Esc 逐级退出</span>
       </section>
+
+      <!-- 加载浮层（2026-09-07）：地下一层要建几万个对象，实测 4.8 秒。
+           时间消不掉，但要让它说话、并且平滑落地（遮罩淡出＝场景淡入）。 -->
+      <div id="busy" class="busy-veil" hidden aria-live="polite">
+        <div class="busy-card">
+          <span class="busy-spin" aria-hidden="true"></span>
+          <b id="busy-text">正在加载</b>
+          <span id="busy-detail" class="busy-detail"></span>
+        </div>
+      </div>
 
       <div id="hover-card" class="hover-card" hidden></div>
       <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -68,6 +480,10 @@
       </div>
     </main>
 
+    <!-- 看板画面依赖正式监控服务的 PlaybackSDK（经 dev-server 反代到 8090）。
+         imosPlayer.min.js 由 SDK 自己从 VM 动态加载，这里不能静态引入。
+         加载失败时看板会给出明确提示（2026-09-03 起画面统一走这条链路）。 -->
+    <script src="/monitor-assets/playback_sdk.js" onerror="window.__pbSdkLoadFailed = true"></script>
     <script type="module" src="./app.js"></script>
   </body>
 </html>

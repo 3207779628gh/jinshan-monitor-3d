@@ -10,6 +10,8 @@
   --panel: rgba(8, 24, 42, 0.72);
   --panel-border: rgba(128, 207, 255, 0.17);
   --muted: #8ca9c5;
+  /* 看板收起时为 0，画布占满；展开后画布收窄同样的宽度。 */
+  --board-w: 0px;
 }
 
 * {
@@ -37,12 +39,354 @@ button {
     linear-gradient(160deg, #071729 0%, #06101c 55%, #030a13 100%);
 }
 
-#campus-canvas {
+/* 看板展开时画布收窄而不是被盖住：原生回放悬浮窗不认 z-index，
+   叠在 canvas 上会互相打架。 */
+.canvas-stage {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  /* 左侧栏默认是**浮在画布上**的（--rail-push 为 0，画布仍从 0 开始，
+     3D 铺满）。只有把侧栏**拖宽**之后才让出超出默认宽度的那一截 ——
+     否则模型会被盖在侧栏底下，而且因为 canvas 尺寸没变，
+     ResizeObserver 不会响、没有任何征兆。见 app.js 的 applyRailWidth()。 */
+  left: var(--rail-push, 0px);
+  right: var(--board-w);
+  transition: right 300ms cubic-bezier(0.22, 1, 0.36, 1),
+              left 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 房间名：屏幕空间胶囊标签。
+   原来是 3D Sprite + 引线，牌子世界宽度 4.2~10.5m，比一间面试间还大，
+   几十个必然叠成一片黑。改成 DOM 之后字号恒定像素，且能逐帧做碰撞剔除
+   （放不下的按房间大小保大藏小），见 app.js updateRoomLabels()。 */
+.floor-labels {
   position: absolute;
   inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.floor-labels .rlab {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #dff1ff;
+  background: rgba(8, 22, 38, 0.82);
+  border: 1px solid rgba(120, 210, 255, 0.5);
+  will-change: transform;
+}
+
+/* 车位编号。和房间名不是一个量级：一层有上千个，所以样式要**极轻**
+   （无边框、无背景、字号小），并且靠 app.js updateStallLabels() 的三级 LOD
+   控制数量 —— 缩得太远一个不画、只画视口内的、最多 180 个。 */
+.floor-labels .stall-label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  line-height: 1;
+  color: #b6d8f5;
+  text-shadow: 0 0 3px rgba(4, 12, 22, 0.95), 0 0 6px rgba(4, 12, 22, 0.8);
+  will-change: transform;
+}
+
+/* 楼层编辑模式：房间名要能点，所以这一态下开放 pointer events。
+   平时（非编辑态）保持 pointer-events:none —— 否则标签会挡住 3D 的拖动。 */
+.app-shell[data-floor-edit="on"] .floor-labels { pointer-events: none; }
+.app-shell[data-floor-edit="on"] .floor-labels .rlab {
+  pointer-events: auto;
+  cursor: pointer;
+  border-color: rgba(56, 227, 177, 0.75);
+}
+.app-shell[data-floor-edit="on"] .floor-labels .rlab:hover {
+  background: rgba(16, 52, 44, 0.95);
+  border-color: #38e3b1;
+}
+.floor-labels .rlab.rlab-manual {
+  color: #9dffe0;
+  border-color: rgba(56, 227, 177, 0.7);
+  background: rgba(9, 38, 32, 0.86);
+}
+.floor-labels .rlab.rlab-selected {
+  outline: 2px solid #38e3b1;
+  outline-offset: 2px;
+}
+/* 人工上过色的房间名（2026-09-13）。字色和边框由 app.js 写成行内样式
+   （颜色是逐条数据，不是几个固定类），这里只把底色压深一点，
+   免得亮色字落在亮底的图上糊掉。 */
+.floor-labels .rlab[data-tinted] {
+  background: rgba(4, 12, 22, 0.9);
+}
+
+/* 人工标记区的名字牌（2026-09-08）。比房间名重一档：它回答的是"这一片是什么"，
+   和地上的高亮块是同一件事的两半，被普通房间名挤掉就白圈了
+   （碰撞剔除里给了 priorityBoost 9000，永远排在最前）。 */
+/* 电梯厅的楼栋号牌（2026-09-08）。它是**图纸认出来的**，保持青色高亮一档。 */
+.floor-labels .lobby-lab,
+.floor-labels .mark-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 3px 13px;
+  color: #062033;
+  background: rgba(146, 226, 255, 0.94);
+  border: 1.5px solid #bfefff;
+  box-shadow: 0 0 16px rgba(92, 200, 255, 0.5);
+}
+/* 人工圈的标记区（2026-09-13 起是贴地白线框）。牌子跟着线走成白的：
+   白框配青牌会读成两样东西，而它们本来就是同一块标记的框和名字。 */
+.floor-labels .mark-label {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 0 16px rgba(255, 255, 255, 0.45);
+}
+
+/* ── 画布里的东南西北（2026-09-14 重做）────────────────────────────
+   四个字是**屏幕空间 DOM**，不是 3D 物体。世界坐标里没有地方放它们：
+   楼板外面是虚空（贴上去就是用户实拍的"漂浮在建筑之上"），楼板里面是墙
+   （贴上去就是"出现在墙内"）。位置每帧由 app.js 写 transform，见
+   updateOrientMarks()；这里只管长相。
+
+   长相的三条硬要求，都是用户点名的：
+     · **恒定像素** —— 23px，不再跟着楼层跨度胀成 6 米高的大字
+                       （先做的 11.5px，用户看完说"再大一倍"）
+     · **淡**       —— opacity 0.42，压在墙和点位上也只是一层水印
+     · **同色**     —— 四个字一个颜色，北不再是红的
+
+   ⚠ 不要加底板/胶囊/边框：2026-09-08 那版"深色小胶囊摊在画布边框上"就是
+     被这么否掉的（"这种标法我很不喜欢"）。要让淡字在亮楼板上读得出，
+     靠 text-shadow 描一圈暗底，不靠加块底板。 */
+.orient-marks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 3;
+}
+
+.orient-marks .om-t {
+  position: absolute;
+  top: 0;
+  left: 0;
+  /* 2026-09-15 用户："东西南北再大一倍"。11.5 → 23px。
+     字大了一倍，离轮廓的距离也要跟着加（app.js 的 ORIENT_PAD_PX 14 → 22）：
+     那个距离量的是**字的中心**，字高的一半会往回吃，不加就贴到墙上去了。 */
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1;
+  color: #c3dcef;
+  opacity: 0.42;
+  /* 字变大之后描边也要跟着放，否则压在明亮楼板上只剩一圈灰边 */
+  text-shadow:
+    0 0 4px rgba(4, 12, 22, 0.95),
+    0 0 10px rgba(4, 12, 22, 0.8);
+  will-change: transform;
+}
+
+/* 发丝刻度线，只有「边缘刻度」那一种样式会用到（其余样式由 JS 直接藏起来）。 */
+.orient-marks .om-tick {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 16px;
+  background: #c3dcef;
+  opacity: 0.28;
+  will-change: transform;
+}
+
+/* 剧场态整块画布让位给画面，方位字和罗盘一起收起。 */
+.app-shell[data-board="theater"] .orient-marks {
+  display: none;
+}
+
+/* 楼层标注编辑面板。改动写 research/_edits/<scope>.json（非破坏性覆盖，不动产物）。 */
+.floor-edit { margin-top: 10px; }
+.fe-panel {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid rgba(120, 210, 255, 0.28);
+  border-radius: 10px;
+  background: rgba(8, 24, 40, 0.6);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.fe-hint { margin: 0 0 8px; color: #9fc0d8; }
+.fe-hint b { color: #dff1ff; }
+.fe-hint kbd {
+  background: rgba(4, 14, 24, 0.9);
+  border: 1px solid rgba(120, 210, 255, 0.35);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  padding: 0 4px;
+  font-size: 11px;
+}
+.fe-row { margin: 6px 0; color: #9fc0d8; }
+.fe-row label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.fe-status { margin: 8px 0; color: #9fc0d8; }
+.fe-status b { color: #dff1ff; }
+.fe-dirty { color: #ffbf57; }
+/* 「墙改动 N 处」后面那句"只读，改墙请去核查页"。压暗一档：它是旁注不是状态，
+   不该和真正的改动计数抢注意力（2026-09-15 撤掉墙线编辑入口时加的）。 */
+.fe-readonly { color: #6f8ba3; font-size: 11px; margin-left: 4px; }
+/* 房间名标签的调色盘（2026-09-13）。一排小色块，选中的那块套一圈亮边。
+   「默认」那块不给背景色，写字说明它是"不设颜色、跟主题走"，
+   而不是"某个接近背景的深色" —— 两者在数据里是空串和色值的区别。 */
+.fe-lab-colors { display: flex; gap: 6px; flex-wrap: wrap; }
+.fe-swatch {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid rgba(160, 200, 230, 0.45);
+  background: transparent;
+  cursor: pointer;
+}
+.fe-swatch.is-default {
+  width: auto;
+  padding: 0 8px;
+  font-size: 11px;
+  color: #9fc0d8;
+}
+.fe-swatch:hover { border-color: #38e3b1; }
+.fe-swatch.is-on {
+  outline: 2px solid #38e3b1;
+  outline-offset: 1px;
+  border-color: #38e3b1;
+}
+
+.fe-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.fe-actions .secondary-action { flex: 1 1 auto; min-width: 84px; font-size: 12px; padding: 5px 8px; }
+.fe-danger { color: #ff8f8f; border-color: rgba(255, 107, 107, 0.45) !important; }
+.fe-note { margin: 6px 0 0; color: #7f9bb1; font-size: 11px; line-height: 1.65; }
+.fe-note b { color: #b9d4e8; }
+.fe-note kbd {
+  background: rgba(4, 14, 24, 0.9);
+  border: 1px solid rgba(120, 210, 255, 0.3);
+  border-radius: 3px;
+  padding: 0 3px;
+  font-size: 10px;
+}
+
+/* 垂直交通核的字牌。地下上千个车位柱子长得一样，**电梯厅是唯一能辨位的东西**，
+   所以它比普通房间名更重、更亮、字更大，而且在碰撞剔除里优先级最高
+   （app.js attachCoreLabels 的 priorityBoost），永远不会被房间名挤掉。 */
+.floor-labels .core-lab {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 3px 12px;
+  border-width: 1.5px;
+}
+.floor-labels .core-lab.core-elevator_lobby {
+  color: #2a1c00;
+  background: rgba(255, 209, 102, 0.94);
+  border-color: #ffd166;
+  box-shadow: 0 0 14px rgba(255, 209, 102, 0.45);
+}
+.floor-labels .core-lab.core-stair {
+  color: #d6ffe9;
+  background: rgba(12, 48, 36, 0.9);
+  border-color: rgba(126, 224, 168, 0.9);
+}
+/* 交通核字牌第三行：这个核 8 m 内有几台相机（2026-09-13）。
+   有点位用亮青，没有用灰 —— "无点位"是实情，要读得出但不抢眼。 */
+.floor-labels .core-cam-count,
+.floor-labels .core-cam-none {
+  display: inline-block;
+  margin-top: 1px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.floor-labels .core-cam-count { color: #6de1ff; }
+.floor-labels .core-cam-none { color: #8fa6b8; opacity: 0.85; font-weight: 600; }
+
+/* 交通核字牌第二行：这个核对应哪几台电梯（图纸原文编号）。 */
+.floor-labels .core-lift-codes {
+  display: inline-block;
+  margin-top: 1px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  opacity: 0.78;
+  /* 编号串可能很长（P1AD-01~07 · P1AL-01），限宽换行，
+     否则一个牌子横着 300px，逐帧碰撞剔除时会压掉一片邻居。 */
+  max-width: 190px;
+  white-space: normal;
+  line-height: 1.3;
+}
+
+/* 楼栋分区大字牌：回答"我在哪栋楼底下"，比任何单个房间名都重要，
+   所以最大最亮、优先级最高（app.js attachZoneLabels 的 priorityBoost=9000）。 */
+/* 尺寸压到 14px：一层有 6~9 块分区，17px + 大内边距时几块牌子就把车库盖住了。
+   牌子的底色由 JS 按分区配色逐块设（app.js attachZoneLabels），
+   和地面那块区的颜色对上，不然全是绿的分不清谁是谁。 */
+.floor-labels .zone-lab {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 4px 12px;
+  color: #06131f;
+  background: rgba(126, 224, 168, 0.94);
+  border: 2px solid #7ee0a8;
+  box-shadow: 0 0 16px rgba(126, 224, 168, 0.35);
+  text-align: center;
+  line-height: 1.3;
+}
+/* 楼栋号没确认的（P2）：中性灰，不给它一个"身份色"，一眼看出是待定的。 */
+.floor-labels .zone-lab.zone-unconfirmed {
+  color: #e6eef6;
+  background: rgba(46, 60, 74, 0.94);
+  border-color: #8895a6;
+  border-style: dashed;
+  box-shadow: none;
+}
+.floor-labels .zone-lab .zone-sub {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0;
+  opacity: 0.82;
+}
+
+.floor-labels .core-lab.core-vestibule {
+  color: #dae7ff;
+  background: rgba(16, 32, 62, 0.88);
+  border-color: rgba(143, 182, 255, 0.75);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#campus-canvas {
+  display: block;
   width: 100%;
   height: 100%;
   outline: none;
+}
+
+/* 回放态存在原生悬浮窗时，几何变化必须瞬切：窗是操作系统级的，
+   追不上 CSS 过渡的中间帧，动画期间会漂在错误位置。 */
+.app-shell[data-anim="off"] .canvas-stage,
+.app-shell[data-anim="off"] .monitor-board {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas-stage,
+  .monitor-board {
+    transition: none;
+  }
 }
 
 .glass-panel {
@@ -54,18 +398,82 @@ button {
   backdrop-filter: blur(18px);
 }
 
+/* 顶栏 = 一条细条（2026-09-07 重做）。
+   ------------------------------------------------------------------
+   用户："把咱们的这些卡片收缩成一个细条放在页面顶部"。
+
+   ★ 原来堆成一大块的根因**不是内容多，是没有 nowrap 保护**：
+     flex 容器在宽度不够时会压缩子项，中文按字换行，于是"地上园区""复位视角"
+     全部竖排成一列，min-height:74px 被撑到几百 px，盖住半个 3D。
+     所以这里三件事一起做：容器 nowrap、每个控件 nowrap+不压缩、
+     只让标题那一段可压缩（超出给省略号）。 */
 .topbar {
   position: absolute;
   z-index: 5;
-  top: 22px;
-  left: 26px;
-  right: 26px;
+  top: 14px;
+  left: 18px;
+  right: 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 74px;
-  padding: 14px 18px 14px 20px;
-  border-radius: 16px;
+  flex-wrap: nowrap;              /* ← 关键：整条不换行 */
+  gap: 12px;
+  min-height: 0;
+  height: 46px;
+  padding: 0 12px;
+  border-radius: 12px;
+  overflow: hidden;               /* 真的放不下时裁掉，不许把条撑高 */
+}
+
+/* 标题段是唯一可以被压缩的：min-width:0 才允许 flex 项收缩到内容以下。
+   但要给一个下限 —— 第一版没给，空间一紧标题直接被压成 0 宽，
+   细条左边只剩一个状态点，"我现在在哪一层"这个最该看见的信息没了。 */
+.topbar > div:first-child {
+  min-width: 168px;      /* 装得下「5号楼 · 楼层总览」这类最长的标题 */
+  flex: 0 1 auto;
+  overflow: hidden;
+}
+
+.topbar .eyebrow {
+  display: none;                  /* 装饰行，细条里第一个让位 */
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 右侧控件区：一律不换行、不压缩 —— 宁可整体横向裁掉，也不要竖排 */
+.topbar-meta > *,
+.topbar-meta button,
+.topbar-meta span,
+.topbar-meta label {
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.topbar .space-switcher button {
+  padding: 5px 9px;
+  white-space: nowrap;
+}
+
+.topbar #reset-view {
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+
+/* 屏幕不够宽时，按"信息价值"从低到高依次让位，而不是让它换行 */
+@media (max-width: 1180px) {
+  #scene-summary { display: none; }
+}
+
+@media (max-width: 1020px) {
+  .marker-size { display: none; }
 }
 
 .eyebrow,
@@ -94,7 +502,8 @@ h1 {
 .topbar-meta {
   display: flex;
   align-items: center;
-  gap: 16px;
+  flex-wrap: nowrap;
+  gap: 10px;
   color: #b8cde0;
   font-size: 12px;
 }
@@ -123,51 +532,295 @@ h1 {
   background: rgba(24, 94, 131, 0.58);
 }
 
-.detail-panel {
+/* 2026-09-06 瘦身：294→236px、padding 20→12px、标题 22→16px。
+   用户反馈这块盖住了 3D 模型；它是"看图时的辅助信息"，不该占掉右侧一整条。 */
+/* 左侧边栏（2026-09-07 重做）
+   ------------------------------------------------------------------
+   用户："这个卡片也全部删除；返回园区和标注编辑放到左侧边栏；
+         管理员用户和退出那里也是"。
+
+   右下角那张浮动卡片压在 3D 上，越到楼层态越挡事。现在导航与操作统一收进
+   左侧一条边栏，画布中间彻底让出来。整条可以收起，收起后只剩 30px。 */
+.side-rail {
   position: absolute;
   z-index: 5;
-  top: 116px;
-  right: 26px;
-  width: 294px;
-  max-height: calc(100vh - 190px);
-  overflow: auto;
-  border-radius: 16px;
-  padding: 20px;
+  top: 72px;
+  left: 18px;
+  bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  /* 宽度可拖（2026-09-15 用户："目前左侧栏很窄，很难操作和看"）。
+     208px 是原来的写死值，现在只当默认；实际值由 JS 写 --rail-w 并存 localStorage。
+     相机名录那个列表在 208px 下一行要折三行，宽一点才读得出。 */
+  width: var(--rail-w, 250px);
+  padding: 10px;
+  border-radius: 12px;
+  /* overflow 不能是 hidden：拖宽手柄要贴在右边缘外侧 */
+  overflow: visible;
 }
 
-.detail-panel h2 {
-  margin-bottom: 8px;
-  font-size: 22px;
+/* 拖宽手柄：贴在右边缘，平时几乎看不见，指上去才亮 */
+.sr-resize {
+  position: absolute;
+  top: 0;
+  right: -3px;
+  width: 8px;
+  height: 100%;
+  cursor: col-resize;
+  border-radius: 4px;
+  background: transparent;
+  transition: background 0.15s;
+  z-index: 6;
+}
+
+.sr-resize:hover,
+.sr-resize[data-dragging="on"] {
+  background: rgba(109, 225, 255, 0.35);
+}
+
+/* 拖动时禁掉整页选中，否则拖着拖着就把界面文字全选蓝了 */
+.app-shell[data-rail-resizing="on"] {
+  user-select: none;
+  cursor: col-resize;
+}
+
+.side-rail[data-collapsed="on"] .sr-resize { display: none; }
+
+.sr-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.side-rail h2 {
+  margin: 0;
+  min-width: 0;
+  flex: 1 1 auto;
+  font-size: 14px;
   font-weight: 650;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-#detail-description {
-  margin-bottom: 18px;
-  color: var(--muted);
+.sr-collapse {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(8, 20, 34, 0.7);
+  color: #9fc4de;
   font-size: 12px;
-  line-height: 1.7;
+  line-height: 1;
+  cursor: pointer;
 }
 
+.sr-collapse:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+/* 边栏内容整体可滚：8号楼 15 层 + 编辑面板展开时会超过一屏 */
+/* 三个并列入口：相机点位 / 房间名标注 / 历史版本（2026-09-20 加的第三个）。
+   三列在 250px 默认栏宽下每个约 76px，「房间名标注」五个字正好一行放不下 ——
+   所以让它们自己换行：两列一行 + 第三个独占一行，比强塞三列然后每个折两行好读。 */
+.fe-entries {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+/* 第三个（历史版本）占满一整行 */
+.fe-entries > :nth-child(3) { grid-column: 1 / -1; }
+
+.fe-entry {
+  font-size: 12px;
+  padding: 7px 4px;
+  white-space: nowrap;
+}
+
+/* 窄的时候两个按钮挤不下，改成上下排 */
+.side-rail[data-narrow="on"] .fe-entries { grid-template-columns: 1fr; }
+
+/* 面板按模式显示：相机模式不露房间名那套，反之亦然。
+   ★ 共用的部分（状态栏 / 保存撤销 / scope / 历史）两个模式都留着 —— 它们是
+     同一个编辑会话的东西，藏掉会让人以为"这个模式下不用保存"。 */
+.fe-panel[data-mode="camera"] .fe-hint-label,
+.fe-panel[data-mode="camera"] .fe-hint-history,
+.fe-panel[data-mode="camera"] .fe-mark-block,
+.fe-panel[data-mode="camera"] #fe-lab,
+.fe-panel[data-mode="camera"] #fe-history,
+.fe-panel[data-mode="label"] .fe-hint-camera,
+.fe-panel[data-mode="label"] .fe-hint-history,
+.fe-panel[data-mode="label"] #fe-add,
+.fe-panel[data-mode="label"] #fe-mine,
+.fe-panel[data-mode="label"] #fe-cam,
+.fe-panel[data-mode="label"] #fe-history {
+  display: none !important;
+}
+
+/* 历史版本模式（2026-09-20）：整块面板就是历史，别的一概不露。
+   ★ 连「保存修正/撤销一步/撤销全部」和备注框也藏掉 —— 这个模式下人不是在改东西，
+     把保存按钮摆在那里只会让人以为"看一眼历史也要保存"。
+     状态栏 fe-status 留着：它写着这一层现在有多少处改动，是判断"要不要回退"的依据。 */
+.fe-panel[data-mode="history"] .fe-hint-camera,
+.fe-panel[data-mode="history"] .fe-hint-label,
+.fe-panel[data-mode="history"] .fe-mark-block,
+.fe-panel[data-mode="history"] #fe-add,
+.fe-panel[data-mode="history"] #fe-mine,
+.fe-panel[data-mode="history"] #fe-cam,
+.fe-panel[data-mode="history"] #fe-lab,
+.fe-panel[data-mode="history"] .fe-note-input,
+.fe-panel[data-mode="history"] .fe-actions {
+  display: none !important;
+}
+/* 历史模式下这块不用再画上边框和上间距 —— 它已经是面板的主体了 */
+.fe-panel[data-mode="history"] #fe-history {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 0;
+}
+.fe-panel[data-mode="history"] .fe-history-list { max-height: 52vh; }
+
+/* 本层已加的点位 */
+.fe-mine {
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid rgba(109, 225, 255, 0.24);
+  border-radius: 8px;
+  background: rgba(10, 26, 42, 0.45);
+}
+
+.fe-mine-head {
+  color: #9fc4e4;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+#fe-mine-count { color: var(--muted); font-size: 11px; }
+
+.fe-mine-list { max-height: 220px; overflow: auto; }
+
+.fe-mine-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  padding: 5px 7px;
+  border-radius: 6px;
+  background: rgba(8, 20, 34, 0.6);
+  font-size: 11.5px;
+}
+
+.fe-mine-main { color: #eaf6ff; overflow: hidden; text-overflow: ellipsis; }
+.fe-mine-sub { color: var(--muted); font-size: 10.5px; }
+
+.fe-mine-del {
+  border: 1px solid rgba(255, 107, 107, 0.45);
+  border-radius: 5px;
+  background: transparent;
+  color: #ff8f8f;
+  font: inherit;
+  font-size: 11px;
+  padding: 2px 7px;
+  cursor: pointer;
+}
+
+.fe-mine-del:hover { background: rgba(255, 107, 107, 0.16); }
+
+/* 被产物覆盖的那几条：列出来但标灰，说明白"存着、没在显示" */
+.fe-mine-item[data-shadowed="yes"] .fe-mine-main { opacity: 0.5; }
+.fe-mine-item[data-shadowed="yes"] .fe-mine-sub { color: #ffbf57; }
+
+.sr-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 10px 2px 4px 0;
+}
+
+.sr-body::-webkit-scrollbar { width: 6px; }
+.sr-body::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: rgba(109, 225, 255, 0.24);
+}
+
+/* 收起：只剩一条 30px 的竖边，点它展开。不整个隐藏 ——
+   画布上没有别的入口，全藏了用户找不回来。 */
+.side-rail[data-collapsed="on"] {
+  width: 30px;
+  padding: 8px 4px;
+  bottom: auto;
+}
+
+.side-rail[data-collapsed="on"] .sr-body,
+.side-rail[data-collapsed="on"] h2 {
+  display: none;
+}
+
+.side-rail[data-collapsed="on"] .sr-head {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.side-rail #clear-focus {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+/* 自适应列数：1号楼5层与8号楼15层共用一套样式，不写死 5 列。 */
 .floor-actions {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 6px;
-  margin-bottom: 14px;
+  /* 2026-09-06：52→42px，于是 8号楼 15 层从 3 列变 5 列，纵向少占一半。 */
+  grid-template-columns: repeat(auto-fit, minmax(42px, 1fr));
+  gap: 4px;
+  margin-bottom: 10px;
+  max-height: 168px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.floor-actions::-webkit-scrollbar {
+  width: 6px;
+}
+
+.floor-actions::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: rgba(109, 225, 255, 0.24);
 }
 
 .floor-actions button {
-  min-height: 38px;
+  min-height: 28px;
   border: 1px solid rgba(109, 225, 255, 0.22);
-  border-radius: 8px;
+  border-radius: 7px;
   color: #dff7ff;
   background: rgba(14, 56, 81, 0.58);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
   cursor: pointer;
+  transition: border-color 160ms ease, color 160ms ease, background 160ms ease,
+    box-shadow 160ms ease, transform 120ms ease;
 }
 
 .floor-actions button[data-state="pending"] {
   border-style: dashed;
   color: #718da4;
   cursor: not-allowed;
+}
+
+/* 草模层：诚实标示数据来源局限，不与已复核楼层同色。 */
+.floor-actions button[data-state="draft"] {
+  border-color: rgba(255, 212, 122, 0.42);
+  color: #ffd47a;
+  background: rgba(74, 56, 22, 0.42);
 }
 
 .floor-actions button[data-state="active"] {
@@ -180,6 +833,16 @@ h1 {
 .floor-actions button:hover:not([data-state="pending"]) {
   border-color: var(--cyan);
   color: #fff;
+  transform: translateY(-1px);
+}
+
+.floor-actions button:active:not([data-state="pending"]) {
+  transform: translateY(0) scale(0.97);
+}
+
+.floor-actions button:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
 }
 
 .secondary-action {
@@ -235,7 +898,11 @@ h1 {
   right: 26px;
   bottom: 82px;
   display: flex;
-  gap: 12px;
+  /* 加了快捷键说明后条目变多：限宽换行，否则会横向压到左下角的图例上。 */
+  max-width: 300px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 12px;
   border-radius: 11px;
   padding: 11px 14px;
   color: #7896b0;
@@ -287,27 +954,46 @@ h1 {
   color: var(--cyan);
 }
 
+/* 状态信息（2026-09-20 从"底部居中 2.4 秒"改成"屏幕左侧 5 秒"）。
+   用户：「每次保存修正的时候等有状态信息的时候给屏幕左侧要有 5s 的状态信息更新显示」。
+   原来在底部正中、2.4 秒就没 —— 人在左侧面板上点「保存修正」，眼睛在左边，
+   提示闪在屏幕下方正中，很容易整条错过，于是不确定到底存没存上。
+
+   ★ 贴着左侧栏的**右边缘**摆，不压在栏上面：left 跟 `--rail-w` 联动，
+     和罗盘用的是同一套算法（见 .compass 那段的教训——写死值会被拖宽的栏压住）。
+   ★ 竖直位置贴着面板顶部，不放底部：底部左下角是罗盘的地盘。 */
 .toast {
   position: absolute;
   z-index: 20;
-  left: 50%;
-  bottom: 78px;
-  max-width: min(480px, calc(100vw - 48px));
-  transform: translate(-50%, 12px);
-  border: 1px solid rgba(255, 212, 122, 0.25);
+  left: calc(18px + var(--rail-w, 250px) + 12px);
+  top: 84px;
+  max-width: min(420px, calc(100vw - var(--rail-w, 250px) - 90px));
+  transform: translateX(-10px);
+  border: 1px solid rgba(255, 212, 122, 0.3);
+  border-left: 3px solid rgba(255, 212, 122, 0.85);
   border-radius: 10px;
   opacity: 0;
   color: #ffe4a9;
-  background: rgba(29, 24, 13, 0.9);
+  /* 实底而不是半透明：3D 放大后左侧常被亮色楼板铺满，半透明底会糊进背景
+     （和罗盘那次"点进楼栋后就看不见了"是同一个坑）。 */
+  background: rgba(29, 24, 13, 0.95);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
   padding: 10px 14px;
   font-size: 12px;
+  line-height: 1.55;
   pointer-events: none;
-  transition: 180ms ease;
+  transition: opacity 180ms ease, transform 180ms ease, left 240ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .toast.visible {
   opacity: 1;
-  transform: translate(-50%, 0);
+  transform: translateX(0);
+}
+
+/* 侧栏收起时跟着往左靠，和罗盘一致 */
+.app-shell:has(#side-rail[data-collapsed="on"]) .toast {
+  left: 60px;
+  max-width: min(420px, calc(100vw - 120px));
 }
 
 .loading-screen {
@@ -347,20 +1033,18 @@ h1 {
   }
 }
 
+/* 看板四态宽度由 JS 统一计算并写成 #app 的内联 --board-w（同时直接写
+   stage.right / 看板 width，见 app.js 的 applyDockGeometry）。
+   放在 JS 是因为拖宽的钳制、吸附点、localStorage 持久化和剧场态的
+   "留 240px 给小地图"本来就要算数，CSS 表达不了同一套规则。 */
 .app-shell .topbar {
-  right: 340px;
+  right: calc(340px + var(--board-w));
 }
 
-.app-shell .detail-panel {
-  top: 22px;
-  right: 18px;
-  width: 300px;
-  max-height: calc(100vh - 44px);
-  border-radius: 18px;
-}
+/* 边栏在左侧，不受看板宽度影响，这里不用再算 --board-w */
 
 .app-shell .interaction-hint {
-  right: 342px;
+  right: calc(342px + var(--board-w));
 }
 
 @media (max-width: 900px) {
@@ -370,13 +1054,11 @@ h1 {
     display: none;
   }
 
-  .detail-panel,
-  .app-shell .detail-panel {
-    top: auto;
-    right: 12px;
-    bottom: 74px;
-    width: min(280px, calc(100vw - 24px));
-    max-height: 40vh;
+  .side-rail {
+    top: 66px;
+    left: 12px;
+    bottom: 12px;
+    width: 172px;
   }
 
   .topbar,
@@ -389,4 +1071,1623 @@ h1 {
   .space-switcher button {
     padding: 6px 8px;
   }
+}
+
+/* ============================================================
+   监控看板：画布右侧的多分屏画面区（2026-09-03 起统一 imosPlayer 取流，
+   不再区分"实时 / 回放"）。原生播放悬浮窗按 DOM 节点位置挖孔，所以本区块
+   内的画面容器一律是有真实尺寸的普通元素，不用 transform / scale。
+   ============================================================ */
+
+.monitor-board {
+  position: absolute;
+  z-index: 6;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  width: var(--board-w);
+  border-left: 1px solid var(--panel-border);
+  background: rgba(4, 14, 26, 0.96);
+  overflow: hidden;
+  transition: width 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.monitor-board[hidden] {
+  display: none;
+}
+
+.mb-body {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  overflow: hidden;
+}
+
+.mb-body[hidden] {
+  display: none;
+}
+
+/* ---------- 拖动改宽手柄 ---------- */
+
+.mb-resize {
+  flex: 0 0 6px;
+  align-self: stretch;
+  border-right: 1px solid transparent;
+  cursor: ew-resize;
+  touch-action: none;
+  transition: background 140ms ease;
+}
+
+.mb-resize:hover,
+.mb-resize.dragging {
+  background: rgba(109, 225, 255, 0.28);
+}
+
+.mb-resize[hidden] {
+  display: none;
+}
+
+/* 回放态拖动时不实时改宽，只画一条预览线，松手才提交。 */
+.mb-resize-ghost {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--cyan);
+  box-shadow: 0 0 12px rgba(109, 225, 255, 0.6);
+  pointer-events: none;
+}
+
+/* ---------- 收纳边条 ---------- */
+
+.mb-rail {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 4px;
+  overflow: hidden;
+}
+
+.mb-rail[hidden] {
+  display: none;
+}
+
+.mb-rail-toggle {
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(109, 225, 255, 0.3);
+  border-radius: 8px;
+  background: rgba(18, 70, 99, 0.5);
+  color: #cdefff;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+  transition: 0.15s;
+}
+
+.mb-rail-toggle:hover {
+  border-color: var(--cyan);
+  background: rgba(24, 94, 131, 0.7);
+}
+
+.mb-rail-badge {
+  width: 40px;
+  padding: 3px 0;
+  border-radius: 6px;
+  background: rgba(10, 30, 52, 0.7);
+  color: #9fd3f5;
+  font-size: 9px;
+  line-height: 1.35;
+  text-align: center;
+  white-space: pre-line;
+}
+
+.mb-rail-chips {
+  display: flex;
+  width: 100%;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  overflow-y: auto;
+}
+
+.mb-rail-chip {
+  position: relative;
+  width: 34px;
+  height: 30px;
+  flex: 0 0 auto;
+  border: 1px solid var(--panel-border);
+  border-radius: 7px;
+  background: rgba(10, 30, 52, 0.72);
+  color: #cfeeff;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 650;
+  transition: border-color 140ms ease, transform 140ms ease, background 140ms ease;
+}
+
+.mb-rail-chip:hover,
+.mb-rail-chip.hl {
+  border-color: var(--cyan);
+  background: rgba(28, 88, 122, 0.75);
+  transform: translateX(-2px);
+}
+
+.mb-rail-chip .st {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--teal);
+}
+
+.mb-rail-chip[data-state="warn"] .st {
+  background: var(--amber);
+  animation: railPulse 1.6s ease-in-out infinite;
+}
+
+.mb-rail-chip[data-state="idle"] .st {
+  background: #5b7085;
+}
+
+/* 收纳态接入新通道时，对应芯片脉冲一下——不强制展开，
+   让"3D 巡场"和"通道编排"可以解耦进行。 */
+.mb-rail-chip.just-added {
+  animation: railAdded 620ms ease;
+}
+
+@keyframes railPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes railAdded {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(109, 225, 255, 0.7);
+  }
+  40% {
+    transform: scale(1.18);
+    box-shadow: 0 0 0 6px rgba(109, 225, 255, 0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.mb-rail-empty {
+  color: #55708a;
+  font-size: 9px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.mb-rail-empty[hidden] {
+  display: none;
+}
+
+.mb-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mb-headline {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mb-headline strong {
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+#mb-summary {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.mb-dock-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 4px;
+  margin-left: auto;   /* 2026-09-03：原 .mb-modes 的 margin-left:auto 删了，补在这里 */
+}
+
+.mb-dock-actions button {
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(10, 30, 52, 0.6);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+  transition: 0.15s;
+}
+
+.mb-dock-actions button:hover {
+  border-color: rgba(109, 225, 255, 0.5);
+  color: #cfeeff;
+}
+
+#mb-theater.active {
+  border-color: var(--cyan);
+  background: rgba(38, 110, 160, 0.5);
+  color: #eaf6ff;
+}
+
+#mb-close {
+  font-size: 16px;
+}
+
+#mb-close:hover {
+  border-color: rgba(255, 138, 138, 0.5);
+  color: #ff9a9a;
+}
+
+.mb-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.mb-tb-label {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.mb-tb-gap {
+  flex: 1 1 auto;
+}
+
+.mb-splits {
+  display: flex;
+  gap: 4px;
+}
+
+.mb-splits button,
+.mb-toolbar > button {
+  padding: 5px 10px;
+  border: 1px solid var(--panel-border);
+  border-radius: 7px;
+  background: rgba(10, 30, 52, 0.6);
+  color: #cfeeff;
+  cursor: pointer;
+  font-size: 11.5px;
+  transition: 0.15s;
+}
+
+.mb-splits button:hover,
+.mb-toolbar > button:hover {
+  border-color: rgba(109, 225, 255, 0.45);
+}
+
+.mb-splits button.active {
+  border-color: var(--cyan);
+  background: rgba(38, 110, 160, 0.5);
+  color: #eaf6ff;
+  font-weight: 650;
+}
+
+/* 分屏网格。列数和行数都由 JS 写（renderGrid），不再在这里用 sqrt 假设方阵 ——
+   24 路是 6×4，不是方阵。gap 在高分屏下收窄，否则 24 格里 gap 就吃掉一格的宽度。 */
+.mb-grid {
+  display: grid;
+  flex: 1 1 auto;
+  min-height: 0;
+  gap: 6px;
+  grid-template-columns: repeat(var(--mb-cols, 2), 1fr);
+  grid-template-rows: repeat(var(--mb-rows, var(--mb-cols, 2)), 1fr);
+}
+
+/* 9 路以上：每格只剩一两百像素，叠加信息按原尺寸会盖满画面。
+   ★ 只缩字号和内边距，不隐藏国标码/播放状态 —— 那两条是判断"这格是不是在播、
+   播的是谁"的唯一依据，高分屏下反而更需要。 */
+.mb-grid[data-dense="on"] {
+  gap: 3px;
+}
+
+.mb-grid[data-dense="on"] .mb-cell {
+  border-radius: 5px;
+}
+
+.mb-grid[data-dense="on"] .mb-cell-ov {
+  padding: 4px 5px;
+  font-size: 10px;
+  gap: 2px;
+}
+
+.mb-grid[data-dense="on"] .mb-ov-name {
+  font-size: 11px;
+}
+
+.mb-grid[data-dense="on"] .mb-ov-sub,
+.mb-grid[data-dense="on"] .mb-cell-badge {
+  display: none;      /* 位置说明和序号角标是这里唯一可省的两样 */
+}
+
+.mb-grid[data-dense="on"] .mb-cell-msg {
+  font-size: 10px;
+  padding: 0 4px;
+  line-height: 1.35;
+}
+
+/* 密排下"移除该通道"只在悬停的那一格露出来：24 个常驻 ✕ 会盖掉画面本身。 */
+.mb-grid[data-dense="on"] .mb-cell-x {
+  width: 18px;
+  height: 18px;
+  font-size: 11px;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+
+.mb-grid[data-dense="on"] .mb-cell:hover .mb-cell-x,
+.mb-grid[data-dense="on"] .mb-cell:focus-within .mb-cell-x {
+  opacity: 1;
+}
+
+.mb-cell {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: #04101d;
+  cursor: pointer;
+}
+
+.mb-cell.sel {
+  border-color: var(--cyan);
+  box-shadow: inset 0 0 0 1px rgba(109, 225, 255, 0.45);
+}
+
+/* 重复接入同一路时脉冲提示"它已经在这一格"，但不抢走选中位。 */
+.mb-cell.pulse {
+  animation: cellPulse 620ms ease;
+}
+
+@keyframes cellPulse {
+  0% {
+    box-shadow: inset 0 0 0 2px rgba(109, 225, 255, 0.9);
+  }
+  100% {
+    box-shadow: inset 0 0 0 2px rgba(109, 225, 255, 0);
+  }
+}
+
+.mb-cell-surface {
+  position: absolute;
+  inset: 0;
+}
+
+/* 实时画面：主文档内的 <campus-video>（自定义元素默认 display:inline，必须显式给盒） */
+.mb-cell-video {
+  display: block;
+  position: absolute;
+  inset: 0;
+  background: #000;
+  overflow: hidden;
+}
+
+.mb-cell-video > video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+
+/* 作者样式里的 display 会盖掉 UA 的 [hidden]{display:none}，
+   凡是用 .hidden 属性开关的 flex 元素都要显式补一条。 */
+.mb-cell-msg[hidden],
+.mb-cell-ov[hidden] {
+  display: none;
+}
+
+/* 失败提示里的行动链接（目前只有"下载播放插件"）。做成能点的样子 ——
+   格子里默认 pointer-events 交给原生窗，这里必须显式收回来。 */
+.mb-cell-action {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 3px 9px;
+  border: 1px solid var(--cyan, #6de1ff);
+  border-radius: 6px;
+  color: var(--cyan, #6de1ff);
+  font-size: 11px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.mb-cell-action:hover {
+  background: rgba(109, 225, 255, 0.14);
+}
+
+.mb-cell-msg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* 覆盖层只做标注，不吃事件；回放态会被原生悬浮窗遮住，属预期。 */
+.mb-cell-ov {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6px 8px;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(3, 12, 22, 0.74) 0%,
+    transparent 24%,
+    transparent 70%,
+    rgba(3, 12, 22, 0.8) 100%
+  );
+}
+
+.mb-ov-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+}
+
+.mb-ov-code {
+  overflow: hidden;
+  color: #bfe4ff;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mb-ov-rec {
+  flex: 0 0 auto;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.mb-ov-rec.on {
+  background: rgba(224, 69, 63, 0.85);
+  color: #fff;
+}
+
+.mb-ov-rec.off {
+  background: rgba(90, 110, 130, 0.6);
+  color: #d6e6f3;
+}
+
+.mb-ov-name {
+  overflow: hidden;
+  color: #eaf6ff;
+  font-size: 11px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mb-ov-sub {
+  overflow: hidden;
+  color: #93b3cd;
+  font-size: 9.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mb-cell-badge {
+  position: absolute;
+  top: 6px;
+  right: 26px;
+  min-width: 15px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(9, 32, 54, 0.85);
+  color: #9fd3f5;
+  font-size: 9.5px;
+  line-height: 15px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.mb-cell-x {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 17px;
+  height: 17px;
+  border: 0;
+  border-radius: 4px;
+  background: rgba(9, 32, 54, 0.85);
+  color: #9fb8cc;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1;
+}
+
+.mb-cell-x:hover {
+  background: rgba(150, 40, 40, 0.85);
+  color: #fff;
+}
+
+/* ---------- 回放控制条 + 时间轴 ---------- */
+
+.mb-playback {
+  flex: 0 0 auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--panel-border);
+}
+
+.mb-pb-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mb-datebox,
+.mb-transport {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.mb-datebox button,
+.mb-transport button {
+  min-width: 26px;
+  padding: 4px 7px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(10, 30, 52, 0.6);
+  color: #cfeeff;
+  cursor: pointer;
+  font-size: 11px;
+  transition: 0.15s;
+}
+
+.mb-datebox button:hover,
+.mb-transport button:hover {
+  border-color: rgba(109, 225, 255, 0.45);
+}
+
+.mb-transport .mb-play {
+  border-color: rgba(109, 225, 255, 0.5);
+  background: rgba(38, 110, 160, 0.5);
+}
+
+#mb-date {
+  padding: 4px 6px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(10, 30, 52, 0.6);
+  color: #eaf6ff;
+  color-scheme: dark;
+  font-size: 11.5px;
+}
+
+.mb-clock {
+  color: #cfeeff;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 12px;
+}
+
+.mb-speed {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+#mb-speed {
+  padding: 4px 5px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(10, 30, 52, 0.6);
+  color: #eaf6ff;
+  color-scheme: dark;
+  font-size: 11px;
+}
+
+.mb-timeline {
+  margin-top: 9px;
+}
+
+/* 标尺同时是"全部通道一起定位"的拖动区（2026-09-07）。原来这个手势在
+   盖住所有通道行的 .mb-hit 上，而那块盖板让"只拖一路"根本无法实现，
+   所以把同步手势收到标尺、把单路手势下放到每一行。标尺因此要够高能拖得住。 */
+.mb-ruler {
+  position: relative;
+  height: 15px;
+  margin-right: 54px;
+  margin-left: 78px;
+  border-bottom: 1px solid rgba(110, 139, 164, 0.25);
+  color: #6e8ba4;
+  font-size: 9px;
+  cursor: ew-resize;
+}
+
+.mb-ruler:hover {
+  border-bottom-color: rgba(255, 107, 107, 0.55);
+}
+
+.mb-ruler span {
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+}
+
+.mb-track-area {
+  position: relative;
+  max-height: 118px;
+  overflow-y: auto;
+}
+
+/* ⚠ 原来这里有个 `.mb-hit`：绝对定位盖住全部通道行、z-index 2，
+   负责"拖哪儿都是所有通道一起定位"。2026-09-07 删掉了 ——
+   它吃掉落在通道行上的每一个指针事件，**有它在就不可能做出"只拖一路"**。
+   同步手势移到 .mb-ruler，单路手势下放到 .mb-chtrack。 */
+
+.mb-chrow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+}
+
+.mb-chname {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 72px;
+  min-width: 72px;
+  overflow: hidden;
+}
+
+.mb-chbadge {
+  flex: 0 0 auto;
+  width: 14px;
+  border-radius: 3px;
+  background: rgba(38, 110, 160, 0.6);
+  color: #cfeeff;
+  font-size: 9px;
+  line-height: 14px;
+  text-align: center;
+}
+
+.mb-chname .nm {
+  overflow: hidden;
+  color: #a9c6dd;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mb-chtrack {
+  position: relative;
+  height: 12px;
+  flex: 1 1 auto;
+  border-radius: 3px;
+  background: #16293c;
+  cursor: ew-resize;
+}
+
+.mb-chrow:hover .mb-chtrack {
+  background: #1b3348;
+}
+
+.mb-chtrack i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 2px;
+  background: var(--teal);
+}
+
+/* 该路自己的游标。比全局红线细一点、带一个方头，好和"主时刻"区分开。 */
+.mb-chtrack b {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  z-index: 2;
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 1px;
+  background: #ffd166;
+  pointer-events: none;
+}
+
+/* 与主时刻一致时收敛成暗色，一眼能看出"这路没被单独挪过"。 */
+.mb-chtrack b[data-synced="1"] {
+  background: rgba(255, 209, 102, 0.45);
+}
+
+.mb-chtime {
+  width: 48px;
+  min-width: 48px;
+  color: #8fb0c9;
+  font-size: 9.5px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.mb-chrow[data-offset="1"] .mb-chtime {
+  color: #ffd166;
+}
+
+.mb-align {
+  padding: 2px 7px;
+  border: 1px solid rgba(255, 209, 102, 0.45);
+  border-radius: 4px;
+  background: transparent;
+  color: #ffd166;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.mb-align:hover {
+  background: rgba(255, 209, 102, 0.12);
+}
+
+.mb-align[disabled] {
+  border-color: rgba(110, 139, 164, 0.3);
+  color: #5d7a91;
+  cursor: default;
+}
+
+.mb-legend .mb-bar-head {
+  width: 2px;
+  height: 9px;
+  background: #ffd166;
+}
+
+.mb-tl-empty {
+  padding: 10px 0 10px 78px;
+  color: var(--muted);
+  font-size: 10.5px;
+}
+
+.mb-playhead {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 3;
+  width: 1px;
+  background: #ff6b6b;
+  pointer-events: none;
+}
+
+.mb-playhead i {
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #ff6b6b;
+}
+
+.mb-legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 7px;
+  color: #6e8ba4;
+  font-size: 9.5px;
+}
+
+.mb-legend span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.mb-legend i {
+  width: 14px;
+  height: 6px;
+  border-radius: 2px;
+}
+
+.mb-bar-on {
+  background: var(--teal);
+}
+
+.mb-bar-off {
+  background: #16293c;
+}
+
+#mb-legend-note {
+  margin-left: auto;
+}
+
+.mb-note {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--muted);
+  font-size: 10.5px;
+  line-height: 1.55;
+}
+
+.mb-note[data-tone="warn"] {
+  color: var(--amber);
+}
+
+/* 3D↔看板双向高亮：悬停一侧，另一侧同步亮起，
+   让"3D 是索引、看板是内容"的关系被直接看见。 */
+.mb-cell.hl {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 1px rgba(109, 225, 255, 0.55), 0 0 22px rgba(109, 225, 255, 0.22);
+}
+
+/* 剧场态：看板吃满，画布退成左侧小地图但仍可交互。 */
+.app-shell[data-board="theater"] .topbar,
+.app-shell[data-board="theater"] .side-rail,
+.app-shell[data-board="theater"] .interaction-hint,
+.app-shell[data-board="theater"] .legend {
+  display: none;
+}
+
+.app-shell[data-board="theater"] .mb-note {
+  display: none;
+}
+
+.hint-key {
+  color: #5f7c94;
+}
+
+.interaction-hint .hint-key::before {
+  content: "·";
+  margin-right: 6px;
+  opacity: 0.5;
+}
+
+
+/* 标注编辑的历史版本面板（2026-09-01 版本控制） */
+.fe-history { margin-top: 8px; border-top: 1px solid rgba(120,170,220,.18); padding-top: 6px; }
+.fe-history-head { font-size: 12px; color: #9fc4e4; user-select: none; font-weight: 600; }
+.fe-history-list { margin-top: 6px; max-height: 240px; overflow: auto; }
+/* 每行右侧的按钮竖着排（还原 / 删除）。原来只有一个按钮时是 grid-row: 1/span 2，
+   两个就得有自己的容器，否则第二个会被挤到下一行的位置上去。 */
+.fe-ver-ops { grid-row: 1 / span 3; grid-column: 2; display: flex; flex-direction: column; gap: 4px; align-self: start; }
+.fe-ver-ops button { font-size: 11px; padding: 3px 8px; white-space: nowrap; }
+/* 删除是**删备份**，不是撤销 —— 给它红色，和「撤销全部」同一套危险色。 */
+.fe-ver-del { color: #ff9b9b !important; border-color: rgba(255, 107, 107, 0.4) !important; }
+.fe-ver-del:hover { background: rgba(255, 107, 107, 0.16) !important; }
+.fe-ver { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px;
+  align-items: center; padding: 6px 0; border-bottom: 1px dashed rgba(120,170,220,.14); }
+.fe-ver:last-child { border-bottom: 0; }
+.fe-ver-main { font-size: 12px; color: #dbe9f6; }
+.fe-ver-tag { font-size: 10.5px; color: #7fa6c8; margin-left: 4px; }
+.fe-ver-sub { grid-column: 1; font-size: 10.5px; color: #7fa6c8; }
+.fe-ver button { grid-row: 1 / span 2; grid-column: 2; font-size: 11px; padding: 3px 8px; }
+
+/* 车位搜索（地下模式）。放在顶栏里，跟着 data-space 显隐。 */
+.stall-search { position: relative; }
+.stall-search input { width: 190px; background: rgba(8, 20, 34, .78);
+  border: 1px solid rgba(120, 170, 220, .38); border-radius: 8px;
+  padding: 5px 10px; color: #dbe9f6; font: inherit; font-size: 12.5px; }
+.stall-search input:focus { outline: none; border-color: #5cc8ff; }
+.stall-hits { position: absolute; top: calc(100% + 6px); right: 0; width: 320px;
+  max-height: 340px; overflow: auto; z-index: 40;
+  background: rgba(9, 20, 33, .97); border: 1px solid rgba(120, 170, 220, .32);
+  border-radius: 10px; box-shadow: 0 12px 30px rgba(0, 0, 0, .5); padding: 4px; }
+.stall-hit { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px;
+  padding: 7px 9px; border-radius: 7px; cursor: pointer; }
+.stall-hit:hover, .stall-hit.active { background: rgba(92, 200, 255, .14); }
+.stall-hit b { font-size: 13px; color: #eaf4ff; }
+.stall-hit .sub { grid-column: 1 / -1; font-size: 11px; color: #8fb0cc; }
+.stall-hit .floor { font-size: 11px; color: #5cc8ff; align-self: center; }
+.stall-hits .empty { padding: 10px; font-size: 12px; color: #8fb0cc; }
+.stall-hits .cams { grid-column: 1 / -1; margin-top: 4px; display: flex;
+  flex-wrap: wrap; gap: 4px; }
+.stall-hits .cam { font-size: 11px; padding: 2px 7px; border-radius: 999px;
+  border: 1px solid rgba(56, 227, 177, .5); color: #b6f5e0;
+  background: rgba(20, 60, 50, .5); cursor: pointer; }
+.stall-hits .cam:hover { background: rgba(56, 227, 177, .28); }
+.stall-hits .cam.gray { border-color: rgba(240, 168, 60, .5); color: #ffd9a0;
+  background: rgba(70, 50, 20, .5); }
+.stall-hits .cam.far { opacity: .55; border-style: dashed; }
+
+/* 地下单层态的三个视角按钮（与独立核查页一致） */
+#floor-actions button[data-ug-view].active { border-color: #5cc8ff; color: #5cc8ff; }
+
+/* 点位图标大小档位（2026-09-06）。挨着"复位视角"放在顶栏，
+   和车位搜索、导航模式一样属于"看图方式"，不属于数据。 */
+.marker-size {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.marker-size select {
+  padding: 4px 6px;
+  border: 1px solid rgba(120, 170, 220, 0.38);
+  border-radius: 7px;
+  background: rgba(8, 20, 34, 0.78);
+  color: #dbe9f6;
+  font: inherit;
+  font-size: 12px;
+}
+
+.marker-size select:focus {
+  outline: none;
+  border-color: #5cc8ff;
+}
+
+/* 点位校准面板（2026-09-06）。只在编辑模式里选中某个点位后出现。 */
+.fe-cam {
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid rgba(109, 225, 255, 0.32);
+  border-radius: 8px;
+  background: rgba(10, 26, 42, 0.6);
+}
+
+.fe-cam-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.fe-cam-head b {
+  color: #eaf6ff;
+  font-size: 12.5px;
+}
+
+.fe-cam-x {
+  margin-left: auto;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--panel-border);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.fe-cam-turn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 0;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.fe-cam-turn button {
+  width: 26px;
+  height: 24px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(8, 20, 34, 0.8);
+  color: #dbe9f6;
+  cursor: pointer;
+}
+
+.fe-cam-turn input {
+  width: 62px;
+  padding: 3px 6px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(8, 20, 34, 0.8);
+  color: #dbe9f6;
+  font: inherit;
+  font-size: 12px;
+}
+
+/* ── 添加相机点位（2026-09-15）──────────────────────────────────
+   一个可折叠的搜索框 + 候选列表。折叠着不占地方，也不会在每次编辑房间名时
+   都去拉一次名录（展开才请求，见 floor-edit.js 的 toggle 监听）。 */
+.fe-add {
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid rgba(109, 225, 255, 0.24);
+  border-radius: 8px;
+  background: rgba(10, 26, 42, 0.45);
+}
+
+.fe-add > summary {
+  cursor: pointer;
+  font-size: 12px;
+  color: #9fc4e4;
+  user-select: none;
+}
+
+.fe-add > summary::marker { color: #5b90bd; }
+.fe-add-count { color: var(--muted); font-size: 11px; }
+
+.fe-add-q {
+  width: 100%;
+  margin-top: 6px;
+  padding: 5px 8px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(8, 20, 34, 0.85);
+  color: #dbe9f6;
+  font: inherit;
+  font-size: 12px;
+}
+
+.fe-add-row {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.fe-add-list {
+  margin-top: 6px;
+  max-height: 260px;
+  overflow: auto;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+/* 一行一台候选。做成 button 而不是 div：键盘能 Tab 过去，disabled 语义也现成。 */
+.fe-add-item {
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  align-items: baseline;
+  gap: 4px 6px;
+  width: 100%;
+  margin-bottom: 3px;
+  padding: 5px 7px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: rgba(8, 20, 34, 0.6);
+  color: #dbe9f6;
+  font: inherit;
+  font-size: 11.5px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fe-add-item:hover:not(:disabled) {
+  border-color: rgba(109, 225, 255, 0.45);
+  background: rgba(16, 42, 66, 0.9);
+}
+
+/* 加不了的（平台里没有 / 已经在场景里）：灰掉但**仍然列出来**。
+   直接不显示的话，人会反复搜同一台相机然后以为系统坏了 —— title 里写着原因。 */
+.fe-add-item:disabled { opacity: 0.42; cursor: not-allowed; }
+
+/* 选中待放置的那一行 */
+.fe-add-picked {
+  border-color: var(--cyan) !important;
+  background: rgba(20, 60, 88, 0.95) !important;
+}
+
+.fe-add-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  align-self: center;
+}
+
+.fe-add-online { background: #4ad991; box-shadow: 0 0 5px rgba(74, 217, 145, 0.7); }
+.fe-add-offline { background: #6b7d8c; }
+
+/* 手动输入国标码（2026-09-15）。名录是构建期产物，平台新装的相机它不知道，
+   所以必须留一条不依赖名录的路。 */
+.fe-manual {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(120, 170, 220, 0.18);
+}
+
+.fe-manual > summary {
+  cursor: pointer;
+  font-size: 11.5px;
+  color: #9fc4e4;
+  user-select: none;
+}
+
+.fe-manual > summary::marker { color: #5b90bd; }
+.fe-manual .fe-add-q { margin-top: 6px; }
+
+.fe-manual-state {
+  margin-top: 6px;
+  min-height: 15px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.fe-manual-state.ok { color: #4ad991; }
+.fe-manual-state.warn { color: #ffbf57; }
+
+/* 候选列表里的分组标题：把"没有楼层归属"的那批和本层候选隔开。
+   混排不加标记 = 邀请人把电梯轿厢相机放到 8号楼屋顶上（2026-09-15）。 */
+.fe-add-group {
+  margin: 10px 0 5px;
+  padding-top: 7px;
+  border-top: 1px dashed rgba(255, 191, 87, 0.4);
+  color: #ffbf57;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.fe-add-group span {
+  display: block;
+  color: var(--muted);
+  font-size: 10.5px;
+}
+
+/* 无归属的那几条整体压暗一档，扫一眼就知道"这批不一样" */
+.fe-add-item[data-homeless="yes"] { border-left: 2px solid rgba(255, 191, 87, 0.5); }
+
+/* "这几条存着但没在显示" —— 必须显眼到人会去看一眼，又不能像报错 */
+.fe-shadowed { color: #ffbf57; font-size: 11px; }
+
+.fe-add-main { color: #eaf6ff; }
+.fe-add-sub { color: var(--muted); font-size: 11px; }
+/* 原因单独占一整行（跨三列），不挤在名字后面 */
+.fe-add-why { grid-column: 1 / -1; color: #ffbf57; font-size: 10.5px; }
+
+/* 挪位模式进行中：按钮亮起来，同时画布是十字光标（app.js 设 data-camera-calibrate）。 */
+.fe-active {
+  border-color: var(--cyan) !important;
+  color: #062334 !important;
+  background: var(--cyan) !important;
+}
+
+.app-shell[data-camera-calibrate="on"] canvas {
+  cursor: crosshair;
+}
+
+/* 方位罗盘（2026-09-06）。做得很小：44px 的盘 + 半透明，用户明确要求
+   "图标尽量小一点"，它是常驻元素，大了就是又一块挡住 3D 的东西。 */
+.compass {
+  position: absolute;
+  z-index: 6;              /* 它是方位基准，不该被任何常驻块压住 */
+  /* 2026-09-07：左侧边栏来了之后，原来的 left:26px 正好被压在栏下面。
+     跟着栏宽走 —— 栏左距 18 + 栏宽 + 间隙 12。
+     ★ 2026-09-15 改成跟 `--rail-w` 联动：栏宽变成可拖之后，原来写死的
+       238px（按 208 算的）又被压住了 —— 用户实拍，罗盘正好盖在
+       「历史版本」列表的「还原到这一版」按钮上。 */
+  left: calc(18px + var(--rail-w, 250px) + 12px);
+  bottom: 26px;
+  transition: left 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  width: 52px;
+  height: 52px;
+  padding: 4px;
+  border-radius: 50%;
+  /* ★ 不能用 glass-panel 那种半透明底：进到楼栋/楼层后 3D 放大，左下角会被
+     明亮的青色楼板铺满，半透明底跟着变亮，52px 的小盘直接糊进背景 ——
+     用户 2026-09-06 报的"点进楼栋后罗盘就没了"，实测 DOM 一直在、只是看不见。
+     改成**实底深色 + 亮边 + 外阴影**，亮背景暗背景上都立得住。 */
+  background: rgba(5, 14, 25, 0.9);
+  border: 1px solid rgba(140, 200, 240, 0.55);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(0, 0, 0, 0.35);
+  backdrop-filter: none;
+  opacity: 1;
+  transition: border-color 160ms ease;
+}
+
+.compass:hover {
+  border-color: var(--cyan);
+}
+
+/* ── 罗盘尺寸，并且它同时是方位样式的开关（2026-09-14）─────────
+   76px 中文罗盘回答“北在屏幕哪边”；画布里那四个字回答“图上这一头是东还是西”，
+   后者已改成屏幕空间 DOM（见 .orient-marks 与 app.js updateOrientMarks()）。
+   罗盘又充当**样式切换开关**（点一下换一种），所以要给手型光标；
+   不另外摆一排选择器 —— 那又是一块常驻的、压住 3D 的 UI。 */
+.compass { width: 76px; height: 76px; padding: 6px; cursor: pointer; }
+.cp-n { filter: drop-shadow(0 0 4px rgba(255, 110, 110, 0.9)); }
+
+.compass svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.cp-ring {
+  fill: none;
+  stroke: rgba(150, 200, 235, 0.45);
+  stroke-width: 1;
+}
+
+.cp-n { fill: #ff5f5f; }              /* 北：红针，和地图惯例一致 */
+.cp-s { fill: rgba(205, 225, 240, 0.62); }
+
+.cp-l {
+  fill: #d3e4f2;
+  font-size: 7.5px;
+  font-weight: 700;
+  text-anchor: middle;
+  paint-order: stroke;                /* 字先描边再填充，压在任何底色上都读得出 */
+  stroke: rgba(5, 14, 25, 0.9);
+  stroke-width: 1.6;
+}
+
+/* 剧场态整块画布让位给画面，罗盘也一起收起（和图例/提示同一档）。 */
+.app-shell[data-board="theater"] .compass {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  /* 位置交给文件末尾那条"跟随侧栏"的规则，这里只管尺寸 */
+  .compass {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* 室外点位校准（园区总览态）：那里没有房间名、没有标记区，把这些块收起来，
+   只留点位相关的操作。收起来而不是删掉，是因为进到某一层还要用同一块面板。
+
+   ★ 说明段落必须**整类收掉**，不能只收 `:first-of-type`（2026-09-15 用户实拍）。
+     原来只藏了第一段，于是开关被藏了、说明还留着，室外校准页上挂着一串无主的
+     "勾上后墙轴变亮蓝…""点两下画一堵…""点两下圈一块矩形…"——说的全是这个页面
+     根本没有的功能。开关和它的说明是一件东西，要藏一起藏。
+     `#fe-scope`（"存到 _edits/OUTDOOR.json"）留着：它说的是当前这一版存去哪，
+     在室外态同样成立，也是人确认自己没改错地方的唯一凭据。 */
+/* 室外只有"校准点位"这一件事：墙、房间名那几块的提示和行全部收起来。
+   ★ 但**历史版本那条说明要留**（2026-09-20）—— 它讲的是版本机制，
+     和室内室外无关，一起藏掉的话室外进历史模式会是一块没有任何说明的列表。 */
+.app-shell[data-floor-edit-scope="outdoor"] .fe-hint:not(.fe-hint-history),
+.app-shell[data-floor-edit-scope="outdoor"] .fe-row:not(.fe-cam-turn),
+.app-shell[data-floor-edit-scope="outdoor"] #fe-panel > .fe-note:not(#fe-scope) {
+  display: none;
+}
+
+/* 登录态条（2026-09-06）。放在顶栏最右，和"复位视角"同一档视觉重量。 */
+/* 身份条 2026-09-07 从顶栏移到左侧边栏底部 */
+/* 边栏里的普通链接（目前只有"播放插件下载"）。做成和上面那几个操作按钮
+   一样的观感，但它是 <a> —— 要在新标签页打开，不能把 3D 场景顶掉。 */
+.sr-link {
+  display: block;
+  margin-top: 10px;
+  padding: 7px 10px;
+  border: 1px solid rgba(120, 170, 220, 0.34);
+  border-radius: 8px;
+  background: rgba(8, 20, 34, 0.7);
+  color: #a8c6de;
+  font-size: 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.sr-link:hover {
+  border-color: rgba(109, 225, 255, 0.6);
+  color: var(--cyan, #6de1ff);
+}
+
+/* 只在首页（园区总览）露出的两块：播放插件下载、登录态那一排。
+   用户 2026-09-13：「左侧的播放插件下载只可以在首页进行下载，
+   管理员用户退出这里也是」。进了楼栋/楼层/地下单层，边栏只留这一层的事 ——
+   装插件和退登录都不是站在某一层里要做的动作，摆在那儿只会被误点。
+   视图态由 app.js 的 setViewMode 写在 #app 上，四个入口共用一处。 */
+#app[data-view-mode]:not([data-view-mode="campus"]) .sr-link,
+#app[data-view-mode]:not([data-view-mode="campus"]) .session-bar {
+  display: none;
+}
+
+.session-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--panel-border);
+}
+
+.session-user {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  color: #dbe9f6;
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.session-bar button {
+  padding: 5px 9px;
+  border: 1px solid rgba(120, 170, 220, 0.38);
+  border-radius: 7px;
+  background: rgba(8, 20, 34, 0.78);
+  color: #a8c6de;
+  font: inherit;
+  font-size: 11.5px;
+  cursor: pointer;
+}
+
+.session-bar button:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+/* 无权限的楼层按钮：看得见、点不动，并且一眼看出是"没权限"而不是"没数据"。 */
+.floor-actions button[data-state="denied"] {
+  border-style: dashed;
+  border-color: rgba(255, 212, 122, 0.34);
+  color: #9a8a6a;
+  cursor: not-allowed;
+}
+
+.floor-actions button[data-state="denied"]:hover {
+  transform: none;
+  color: #c8b184;
+}
+
+/* 画墙（2026-09-07）：参数行与十字光标。 */
+.fe-wall-params {
+  gap: 10px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.fe-wall-params input {
+  width: 58px;
+  padding: 3px 6px;
+  border: 1px solid var(--panel-border);
+  border-radius: 6px;
+  background: rgba(8, 20, 34, 0.8);
+  color: #dbe9f6;
+  font: inherit;
+  font-size: 12px;
+}
+
+.app-shell[data-wall-draw="on"] canvas {
+  cursor: crosshair;
+}
+
+/* 看板收起 / 展开：把这个能力做得看得见（2026-09-07）
+   ------------------------------------------------------------------
+   用户："监控看板这里可以收缩，这里点击监控看板这里的动态化效果要做好"。
+
+   ★ 过渡本身早就有，而且**故意在有画面在播时被关掉**（app.js 的
+     applyAnimGate → data-anim="off"）：imosPlayer 的原生窗按 DOM 锚点挖孔、
+     不跟 CSS 动画走，过渡期间锚点在动，画面就会飘在半路。
+     所以这里只加"没有原生窗时"的观感，不去碰那道门。 */
+.mb-collapse {
+  width: auto !important;
+  padding: 0 10px;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.mb-collapse:hover {
+  border-color: var(--cyan) !important;
+  color: var(--cyan) !important;
+  background: rgba(24, 94, 131, 0.55) !important;
+}
+
+/* 收纳边条：竖排"看板"两字 + 箭头，让那条 56px 一眼看出是可以点开的 */
+.mb-rail-word {
+  margin-top: 6px;
+  color: #7fa8c4;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.25;
+  text-align: center;
+  writing-mode: horizontal-tb;
+  pointer-events: none;
+}
+
+.mb-rail:hover .mb-rail-toggle {
+  border-color: var(--cyan);
+  background: rgba(24, 94, 131, 0.75);
+  color: #eaf9ff;
+}
+
+/* 整条边条可点：现在只有那个 32px 的小按钮能点，边上一大片是死的 */
+.mb-rail {
+  cursor: pointer;
+}
+
+/* 展开/收起时给格子一个轻微的入场，避免"啪"地一下出现。
+   同样只在动画门开着时生效。 */
+.app-shell:not([data-anim="off"]) .mb-cell {
+  transition: border-color 160ms ease, box-shadow 160ms ease, opacity 220ms ease;
+}
+
+.app-shell:not([data-anim="off"]) .mb-rail-chips .mb-chip {
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+/* 房间名拖动（2026-09-07）：编辑模式下牌子可以拖着挪位置。
+   ★ 类名是 `.rlab`（app.js attachRoomLabels 里写死的），不是 .room-label。 */
+.app-shell[data-floor-edit="on"] .floor-labels .rlab {
+  cursor: grab;
+}
+
+.floor-labels .rlab.rlab-dragging {
+  cursor: grabbing;
+  z-index: 30;
+  border-color: var(--cyan) !important;
+  box-shadow: 0 0 0 1px rgba(109, 225, 255, 0.6), 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+/* 保存备注 + 历史里的备注行（2026-09-07） */
+.fe-note-input {
+  width: 100%;
+  margin: 6px 0;
+  padding: 5px 8px;
+  border: 1px solid var(--panel-border);
+  border-radius: 7px;
+  background: rgba(8, 20, 34, 0.8);
+  color: #dbe9f6;
+  font: inherit;
+  font-size: 11.5px;
+}
+
+.fe-note-input:focus {
+  outline: none;
+  border-color: var(--cyan);
+}
+
+.fe-ver-note {
+  margin: 2px 0 3px;
+  padding-left: 6px;
+  border-left: 2px solid rgba(109, 225, 255, 0.5);
+  color: #cfe4f5;
+  font-size: 11.5px;
+}
+
+/* 历史列表顶部的"当前版本"行：和归档版本区分开，它不能被"还原" */
+.fe-ver-current {
+  border-color: rgba(109, 225, 255, 0.45);
+  background: rgba(20, 60, 92, 0.35);
+}
+
+/* "最初版本"行（2026-09-13）：系统交付时的那一版，客户改乱了就退回它。
+   它不在 _history/ 里，但排在最上面 —— 这是最常被要的那个落点。 */
+.fe-ver-base {
+  border-color: rgba(255, 191, 87, 0.45);
+  background: rgba(74, 56, 20, 0.32);
+}
+.fe-ver-base .fe-ver-tag { color: #ffbf57; }
+
+/* 侧栏收起时罗盘跟着往左靠。:has 不支持的浏览器只是位置偏右一点，不影响功能。 */
+.app-shell:has(#side-rail[data-collapsed="on"]) .compass {
+  left: 60px;
+}
+
+@media (max-width: 900px) {
+  .compass {
+    left: calc(10px + var(--rail-w, 250px) + 8px);
+    bottom: 18px;
+  }
+  .app-shell:has(#side-rail[data-collapsed="on"]) .compass {
+    left: 52px;
+  }
+}
+
+/* 加载浮层（2026-09-07）。淡出 = 场景淡入，比"啪地出现"平滑得多。 */
+.busy-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: grid;
+  place-items: center;
+  background: rgba(4, 12, 22, 0.42);
+  backdrop-filter: blur(1.5px);
+  opacity: 0;
+  transition: opacity 320ms ease;
+  pointer-events: none;
+}
+
+/* ⚠ 上面写了 display:grid，会**压过**浏览器默认的 `[hidden] { display:none }`。
+   以前靠 opacity:0 看不见就没人发现；现在它要拦交互了，不补这一条的话
+   浮层藏着也会把整块画布挡死。 */
+.busy-veil[hidden] { display: none; }
+
+/* 加载期间**拦住交互**（用户 2026-09-15："不要让用户操作"）。
+   几何构建那几秒里主线程本来就顶不住，这时候让人拖拽只会拖出一串卡顿帧，
+   还容易点进错的楼层。淡出阶段要立刻放开，不然会多挡 380ms。 */
+.busy-veil[data-state="in"] { opacity: 1; pointer-events: auto; cursor: progress; }
+.busy-veil[data-state="out"] { opacity: 0; pointer-events: none; }
+
+.busy-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border: 1px solid rgba(120, 170, 220, 0.34);
+  border-radius: 12px;
+  background: rgba(8, 20, 34, 0.92);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
+  color: #dbe9f6;
+  font-size: 13px;
+}
+
+.busy-spin {
+  width: 15px;
+  height: 15px;
+  border: 2px solid rgba(109, 225, 255, 0.28);
+  border-top-color: var(--cyan);
+  border-radius: 50%;
+  animation: busySpin 720ms linear infinite;
+}
+
+@keyframes busySpin { to { transform: rotate(360deg); } }
+
+.busy-detail {
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+/* 看板首次弹出（2026-09-07）
+   ------------------------------------------------------------------
+   用户："刚打开系统点一个监控点位时，看板弹出来很突兀、很卡顿"。
+
+   ★ 实测主线程**零长帧** —— 不是 JS 卡，是"没有过程"：宽度虽然有 300ms 过渡，
+     但里面的格子是瞬间出现的，看起来就像整块面板"啪"地砸出来。
+     所以补的是**内容自己的入场**：格子淡入 + 轻微上浮，错开一点点时间。
+
+   同样只在动画门开着时生效（有原生播放窗时 data-anim="off"，
+   那时候任何过渡都会让挖孔画面飘在半路）。 */
+.app-shell:not([data-anim="off"]) .mb-body {
+  animation: mbBodyIn 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes mbBodyIn {
+  from { opacity: 0; transform: translateX(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.app-shell:not([data-anim="off"]) .mb-grid .mb-cell {
+  animation: mbCellIn 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* 前几格依次错开，之后统一 —— 24 分屏时不能真排 24 段延迟，
+   那会让最后一格晚半秒才出现，反而显得更卡。 */
+.app-shell:not([data-anim="off"]) .mb-grid .mb-cell:nth-child(1) { animation-delay: 20ms; }
+.app-shell:not([data-anim="off"]) .mb-grid .mb-cell:nth-child(2) { animation-delay: 45ms; }
+.app-shell:not([data-anim="off"]) .mb-grid .mb-cell:nth-child(3) { animation-delay: 70ms; }
+.app-shell:not([data-anim="off"]) .mb-grid .mb-cell:nth-child(4) { animation-delay: 95ms; }
+
+@keyframes mbCellIn {
+  from { opacity: 0; transform: scale(0.965); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* 点位接入瞬间给场景里那个点一个回馈，让"点了 → 看板出现"有因果感 */
+@keyframes camPickPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(109, 225, 255, 0.55); }
+  100% { box-shadow: 0 0 0 14px rgba(109, 225, 255, 0); }
 }
