@@ -1,0 +1,82 @@
+:root,
+[data-theme="dark"] {
+  --kd-color-brand-1: 12, 43, 48;
+  --kd-color-brand-2: 15, 60, 68;
+  --kd-color-brand-3: 18, 80, 90;
+  --kd-color-brand-4: 22, 104, 116;
+  --kd-color-brand-5: 27, 132, 148;
+  --kd-color-brand-6: 53, 208, 232;
+  --kd-color-brand-7: 91, 221, 238;
+  --kd-color-brand-8: 133, 231, 243;
+  --kd-color-brand-9: 178, 240, 248;
+  --kd-color-brand-10: 224, 250, 253;
+  --kd-color-public-normal: rgba(53, 208, 232, 1);
+  --kd-color-public-hover: rgba(91, 221, 238, 1);
+  --kd-color-public-pressed: rgba(38, 178, 200, 1);
+  --kd-color-public-light: rgba(53, 208, 232, 0.14);
+  --kd-color-brand-normal: rgba(53, 208, 232, 1);
+  --kd-color-brand-hover: rgba(91, 221, 238, 1);
+  --kd-color-brand-pressed: rgba(38, 178, 200, 1);
+  --kd-color-brand-light: rgba(53, 208, 232, 0.14);
+  --kd-color-text-public: rgba(91, 221, 238, 1);
+  --kd-color-text-brand: rgba(91, 221, 238, 1);
+  --kd-color-icon-public: rgba(91, 221, 238, 1);
+  --kd-color-icon-brand: rgba(91, 221, 238, 1);
+  --kd-color-line-public: rgba(53, 208, 232, 1);
+  --kd-color-line-brand: rgba(53, 208, 232, 1);
+  --kd-color-state-pressed-public: rgba(53, 208, 232, 0.16);
+  --kd-color-success-normal: rgba(52, 211, 153, 1);
+  --kd-color-success-hover: rgba(110, 231, 183, 1);
+  --kd-color-success-pressed: rgba(16, 185, 129, 1);
+  --kd-color-success-light: rgba(52, 211, 153, 0.16);
+  --kd-color-warning-normal: rgba(251, 191, 36, 1);
+  --kd-color-warning-hover: rgba(253, 214, 112, 1);
+  --kd-color-warning-pressed: rgba(217, 155, 15, 1);
+  --kd-color-warning-light: rgba(251, 191, 36, 0.16);
+  --kd-color-error-normal: rgba(255, 90, 60, 1);
+  --kd-color-error-hover: rgba(255, 128, 104, 1);
+  --kd-color-error-pressed: rgba(214, 61, 61, 1);
+  --kd-color-error-light: rgba(255, 90, 60, 0.16);
+  --kd-color-text-success: rgba(52, 211, 153, 1);
+  --kd-color-text-warning: rgba(251, 191, 36, 1);
+  --kd-color-text-error: rgba(255, 90, 60, 1);
+  --kd-color-icon-success: rgba(52, 211, 153, 1);
+  --kd-color-icon-warning: rgba(251, 191, 36, 1);
+  --kd-color-icon-error: rgba(255, 90, 60, 1);
+  --kd-color-line-success: rgba(52, 211, 153, 1);
+  --kd-color-line-warning: rgba(251, 191, 36, 1);
+  --kd-color-line-error: rgba(255, 90, 60, 1);
+  --kd-color-icon-orange-primary: var(--kd-color-icon-primary);
+  --kd-color-icon-orange-quaternary: var(--kd-color-icon-primary);
+  --kd-color-icon-red-primary: var(--kd-color-icon-primary);
+  --kd-color-background-frame: rgba(3, 5, 10, 1);
+  --kd-color-background-base: rgba(5, 8, 15, 1);
+  --kd-color-background-group: rgba(8, 13, 23, 1);
+  --kd-color-background-plate: rgba(10, 16, 28, 1);
+  --kd-color-background-bottom: rgba(10, 16, 28, 1);
+  --kd-color-background-middle: rgba(14, 22, 36, 1);
+  --kd-color-background-top: rgba(18, 28, 46, 1);
+  --kd-color-line-regular: rgba(120, 180, 220, 0.14);
+  --kd-color-line-light: rgba(120, 180, 220, 0.08);
+  --kd-color-line-medium: rgba(120, 180, 220, 0.26);
+  --dt-accent-dim: rgba(53, 208, 232, 0.14);
+  --dt-on-accent: rgba(4, 18, 26, 1);
+  --dt-on-alarm: rgba(5, 8, 15, 1);
+  --dt-status-online: rgba(52, 211, 153, 1);
+  --dt-status-warning: rgba(251, 191, 36, 1);
+  --dt-status-alarm: rgba(255, 90, 60, 1);
+  --dt-status-offline: rgba(100, 121, 143, 1);
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--kd-font-family);
+  background: var(--kd-color-background-base);
+  color: var(--kd-color-text-primary);
+  overflow: hidden;
+}

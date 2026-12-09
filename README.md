@@ -83,3 +83,10 @@ Invoke-WebRequest http://127.0.0.1:8090/api/live/status -UseBasicParsing   # 需
   `docs/项目资料索引.md` 的绝对路径在本机使用或重新生成。
 - 文档、日志、截图和 Git 不得保存密码、Token、Cookie、API Key 或
   Authorization 内容，统一写 `[REDACTED_SECRET]`。
+
+## 子项目：园区数字孪生交互系统（Web 三维大屏）
+
+[`digital-twin-web/`](digital-twin-web/) 是一个基于 React + Three.js 的珠海金山软件园数字孪生大屏，建筑与场景全部程序化生成，含昼夜时间轴、楼层剖切和 AI 告警处置演示。
+
+- 在线预览：<https://3207779628gh.github.io/jinshan-monitor-3d/>
+- 说明与运行方式见 [`digital-twin-web/README.md`](digital-twin-web/README.md)
