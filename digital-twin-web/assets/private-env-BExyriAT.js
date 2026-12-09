@@ -1,1 +1,0 @@
-const c="/wpsgo/";let t,e;function r(){if(typeof window>"u")return;const n=window.location.pathname,i=n.indexOf(c);if(i===-1){e=!1,t="";return}e=!0;const o=n.slice(0,i),a=o.lastIndexOf("/"),s=a>0?o.slice(0,a):"";t=window.location.origin+s}function f(){return e===void 0&&r(),e===!0}function l(){return t===void 0&&r(),t||""}export{l as getGatewayUrl,f as isPrivateDeployed};
